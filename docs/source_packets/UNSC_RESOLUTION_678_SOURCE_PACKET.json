@@ -1,0 +1,115 @@
+{
+  "case_name": "UN Security Council Resolution 678 authorization decision",
+  "research_question": "Why did the UN Security Council on 29 November 1990 authorize force after a deadline rather than continue sanctions against Iraq alone?",
+  "focal_window": "1990-11-29",
+  "outcome": "Adoption of Security Council Resolution 678",
+  "source_candidates": [
+    {
+      "source_id": "unsc_2963_verbatim_record",
+      "title": "Security Council 2963rd meeting verbatim record",
+      "author_or_originator": "United Nations Security Council",
+      "work_id": "S/PV.2963",
+      "text_markers": ["[SOURCE unsc_2963_verbatim_record]"],
+      "source_group": "UN Security Council meeting record",
+      "source_kind": "official verbatim meeting record",
+      "date_coverage": "1990-11-29",
+      "locator": "https://digitallibrary.un.org/search?ln=en&p=S%2FPV.2963",
+      "provenance_note": "Official UN Digital Library record; acquisition must resolve and bind the English PDF URL and symbol metadata.",
+      "reliability_note": "High opportunity for statements, procedural actions, formal proposals raised in the meeting, and the vote; not a record of closed consultations or bilateral diplomacy.",
+      "expected_observability": "Public member statements, formal meeting procedure, draft consideration, any amendment formally raised in the meeting, and the recorded vote.",
+      "relevance_to_question": "Primary formal channel for stated reasons, accommodations visible in the meeting, and voting behavior."
+    },
+    {
+      "source_id": "unsc_draft_21969",
+      "title": "Draft resolution S/21969",
+      "author_or_originator": "Sponsors of draft Security Council resolution S/21969",
+      "work_id": "S/21969",
+      "text_markers": ["[SOURCE unsc_draft_21969]"],
+      "source_group": "UN Security Council filed documents",
+      "source_kind": "official filed draft resolution",
+      "date_coverage": "1990-11-29",
+      "locator": "https://digitallibrary.un.org/search?ln=en&p=S%2F21969",
+      "provenance_note": "Official UN Digital Library symbol record; acquisition must bind sponsors, exact text, and final file URL.",
+      "reliability_note": "Authoritative for the filed draft and sponsors, but not for drafts or bargains never formally filed.",
+      "expected_observability": "Filed text, sponsors, deadline language, legal predicates, authorization language, and reporting provisions.",
+      "relevance_to_question": "Tests the formal design of the proposal presented for Council action."
+    },
+    {
+      "source_id": "unsc_resolution_678",
+      "title": "Security Council Resolution 678 (1990)",
+      "author_or_originator": "United Nations Security Council",
+      "work_id": "S/RES/678(1990)",
+      "text_markers": ["[SOURCE unsc_resolution_678]"],
+      "source_group": "UN Security Council adopted decisions",
+      "source_kind": "official adopted resolution and vote metadata",
+      "date_coverage": "1990-11-29",
+      "locator": "https://digitallibrary.un.org/record/102245",
+      "provenance_note": "Official UN Digital Library catalog record links the resolution, draft, meeting record, and vote summary.",
+      "reliability_note": "Authoritative for adopted text, meeting symbol, and recorded vote; it does not reveal private negotiations.",
+      "expected_observability": "Final adopted text, formal decision, vote summary, associated draft, and meeting record.",
+      "relevance_to_question": "Provides the exact formal outcome and cross-checks the meeting record and filed draft."
+    }
+  ],
+  "rival_interpretations": [
+    {
+      "interpretation": "A coercive deadline and credible enforcement consequence were needed after sanctions failed to produce compliance.",
+      "supporting_sources": ["UN Security Council meeting record", "UN Security Council filed documents", "UN Security Council adopted decisions"],
+      "discriminating_implication": "The formal record should emphasize insufficient prior compliance, a final deadline, and enforceable consequences."
+    },
+    {
+      "interpretation": "Coalition cohesion and multilateral legal authorization made force politically and operationally viable.",
+      "supporting_sources": ["UN Security Council meeting record", "UN Security Council filed documents", "UN Security Council adopted decisions"],
+      "discriminating_implication": "The draft and statements should emphasize Charter authority, collective security, prior resolutions, bounded authorization, or Council reporting."
+    },
+    {
+      "interpretation": "Post-Cold War great-power accommodation removed the veto obstacle.",
+      "supporting_sources": ["UN Security Council meeting record", "UN Security Council adopted decisions", "private diplomatic records"],
+      "discriminating_implication": "Permanent-member statements, formal textual accommodations, and the vote should show permission rather than veto, while private bargaining remains separately unobserved."
+    }
+  ],
+  "observability_notes": [
+    "The official system is high-opportunity for filed text, formal meeting speech, amendments raised in the meeting, and votes.",
+    "It is not positioned to exhaust closed consultations, bilateral assurances, threats, inducements, or draft language never formally filed.",
+    "The draft, meeting record, resolution, and vote are institutionally linked and are not independent sources by default."
+  ],
+  "known_gaps": [
+    {
+      "missing_source_class": "Closed Council consultations and bilateral diplomatic communications",
+      "why_it_matters": "Could establish the bargaining and accommodations that produced the public text and vote.",
+      "expected_location": "National diplomatic archives, memoirs, telephone records, and declassified diplomatic files outside this packet.",
+      "priority": "high"
+    }
+  ],
+  "pre_specified_tests": [
+    {
+      "test_name": "Coercive-deadline formal trace",
+      "target_rival_pair": "coercive enforcement vs continued sanctions",
+      "expected_trace": "Filed and adopted text giving a final opportunity or deadline and authorizing a consequence beyond continued sanctions.",
+      "contrary_trace": "The filed and adopted record continues sanctions without a deadline or additional enforcement authorization.",
+      "source_classes": ["UN Security Council filed documents", "UN Security Council adopted decisions"]
+    },
+    {
+      "test_name": "Permanent-member formal-position trace",
+      "target_rival_pair": "great-power accommodation vs unresolved veto opposition",
+      "expected_trace": "Recorded permanent-member statements and votes, plus any formal textual alternative raised in the meeting.",
+      "contrary_trace": "A blocking permanent-member vote or formally proposed incompatible alternative appears in the complete meeting and vote record.",
+      "source_classes": ["UN Security Council meeting record", "UN Security Council adopted decisions"]
+    },
+    {
+      "test_name": "Private-diplomacy restraint control",
+      "target_rival_pair": "great-power private bargain vs public formal accommodation",
+      "expected_trace": "Closed-consultation or bilateral diplomatic records outside this packet.",
+      "contrary_trace": "No contrary trace is inferable from formal-record silence alone.",
+      "source_classes": ["private diplomatic records", "closed consultation records"]
+    }
+  ],
+  "proposed_next_steps": [
+    "Resolve all three UN symbols through the official Digital Library and bind exact English PDF URLs and metadata.",
+    "Assemble one marker-complete focal corpus containing only the filed draft, meeting record, and adopted resolution.",
+    "Keep all private-diplomacy gaps qualitative."
+  ],
+  "limitations": [
+    "Formal records can establish public positions, text, and votes but not the complete causal bargaining process.",
+    "Human selection used official catalog metadata and high-level knowledge; the later case is model-held-out, not human-blind."
+  ]
+}

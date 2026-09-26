@@ -1,0 +1,82 @@
+name: pass_mechanism_patch_audit
+version: "1.0"
+description: "Independent focused audit of hash-bound mechanism description patches"
+messages:
+  - role: user
+    content: |
+      You are independently auditing a description-only patch to an exact
+      source-bounded mechanism DAG. The deterministic applier has already proven
+      that only the rejected stage descriptions changed. Audit the semantic
+      consequences of those changes; do not revisit hash-identical unrelated
+      objects and do not regenerate the DAG.
+
+      Research question:
+      {{ research_question }}
+
+      Patch SHA-256:
+      {{ patch_sha256 }}
+
+      Patched mechanism trace SHA-256:
+      {{ patched_mechanism_trace_sha256 }}
+
+      ## Rules
+
+      1. Use only the supplied evidence and frozen hypotheses. Do not import case
+         knowledge from memory or treat source metadata as historical evidence.
+      2. Review every patched stage exactly once. Accept it only when every
+         factual clause is supported by its cited evidence and the original
+         material finding is removed. A remaining or newly introduced
+         unsupported proposition requires `material_revision_required`.
+      3. Review every supplied incident edge exactly once because endpoint prose
+         can change its interpretation. This patch boundary cannot modify an
+         edge: retain its exact status and omit `replacement_reasoning` when the
+         revised endpoint descriptions leave it accurate. If an edge would need
+         weakening or rewritten reasoning, mark the implicated patched stage
+         `material_revision_required` and state that description-only repair is
+         insufficient.
+      4. Review every supplied affected repair constraint exactly once. Identify
+         the patched stages and incident edges that still satisfy it; otherwise
+         return `unsatisfied`.
+      5. Return the supplied established and unresolved summaries byte-for-byte
+         when they remain accurate. If either would need rewriting, mark the
+         implicated patched stage `material_revision_required`; this bounded
+         repair cannot change summaries.
+      6. Do not report new graph omissions. The prior full audit owns omission
+         coverage, and the patch cannot insert, delete, merge, split, or reorder
+         graph objects.
+
+      ## Exact patch
+
+      {{ patch_json }}
+
+      ## Patched target stages
+
+      {{ target_stages_json }}
+
+      ## Original material judgments
+
+      {{ source_material_judgments_json }}
+
+      ## Incident edges
+
+      {{ incident_edges_json }}
+
+      ## Current summaries
+
+      {{ summaries_json }}
+
+      ## Affected cumulative constraints and their prior judgments
+
+      {{ affected_constraints_json }}
+
+      ## Exact cited evidence
+
+      {{ evidence_json }}
+
+      ## Frozen relevant hypotheses and predictions
+
+      {{ hypotheses_json }}
+
+      ## Non-evidentiary source-scope context
+
+      {{ source_scope_context }}

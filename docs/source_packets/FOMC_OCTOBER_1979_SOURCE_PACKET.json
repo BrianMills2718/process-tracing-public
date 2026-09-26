@@ -1,0 +1,130 @@
+{
+  "case_name": "FOMC operating-procedure decision, October 1979",
+  "research_question": "Why did the Federal Open Market Committee on 6 October 1979 place primary emphasis on bank-reserve supply rather than continue targeting a comparatively narrow federal-funds-rate path or rely on narrower incremental restraint?",
+  "focal_window": "1979-10-05 to 1979-10-06",
+  "outcome": "Adoption of reserve-oriented operating procedures at the 6 October 1979 meeting",
+  "source_candidates": [
+    {
+      "source_id": "fomc_19791005_conference_call_transcript",
+      "title": "FOMC Conference Call Transcript, 5 October 1979",
+      "author_or_originator": "Federal Open Market Committee Secretariat",
+      "work_id": "fomc-historical-1979",
+      "text_markers": ["[SOURCE fomc_19791005_conference_call_transcript]"],
+      "source_group": "FOMC meeting transcripts",
+      "source_kind": "official edited transcript produced from Secretariat files",
+      "date_coverage": "1979-10-05",
+      "locator": "https://www.federalreserve.gov/monetarypolicy/files/FOMC19791005confcall.pdf",
+      "provenance_note": "Published by the Board of Governors in its historical FOMC collection.",
+      "reliability_note": "The pre-1994 transcript was produced from a raw Secretariat transcript, lightly edited, not participant-reviewed, and may retain errors, garbles, or marked confidential deletions.",
+      "expected_observability": "Recorded conference-call participants, statements, and explicit preparation for the next day's formal meeting; not unspoken views or separate private contacts.",
+      "relevance_to_question": "Captures formally recorded immediate preparation and the stated problem before the decision meeting."
+    },
+    {
+      "source_id": "fomc_19791006_meeting_transcript",
+      "title": "FOMC Meeting Transcript, 6 October 1979",
+      "author_or_originator": "Federal Open Market Committee Secretariat",
+      "work_id": "fomc-historical-1979",
+      "text_markers": ["[SOURCE fomc_19791006_meeting_transcript]"],
+      "source_group": "FOMC meeting transcripts",
+      "source_kind": "official edited transcript produced from Secretariat files",
+      "date_coverage": "1979-10-06",
+      "locator": "https://www.federalreserve.gov/monetarypolicy/files/FOMC19791006meeting.pdf",
+      "provenance_note": "Published by the Board of Governors in its historical FOMC collection.",
+      "reliability_note": "The most detailed official record of meeting proceedings, but not a perfect verbatim record; marked deletions, missed words, editing, and transcription errors constrain completeness.",
+      "expected_observability": "Recorded proposals, comparisons of operating procedures, participant statements, formal action, and vote during the meeting.",
+      "relevance_to_question": "Highest-opportunity admitted channel for explicit alternatives and reasons advanced in the focal meeting."
+    },
+    {
+      "source_id": "fomc_19791006_minutes_of_actions",
+      "title": "FOMC Minutes of Actions, 6 October 1979",
+      "author_or_originator": "Federal Open Market Committee Secretariat",
+      "work_id": "fomc-historical-1979",
+      "text_markers": ["[SOURCE fomc_19791006_minutes_of_actions]"],
+      "source_group": "FOMC formal action records",
+      "source_kind": "official minutes of attendance and actions",
+      "date_coverage": "1979-10-06",
+      "locator": "https://www.federalreserve.gov/monetarypolicy/files/fomcmoa19791006.pdf",
+      "provenance_note": "Official FOMC record published by the Board of Governors.",
+      "reliability_note": "Authoritative for recorded attendance and actions, but intentionally not a full discussion record.",
+      "expected_observability": "Attendance, adopted directive, formal authorization, recorded vote, and adjournment.",
+      "relevance_to_question": "Provides a high-opportunity cross-check for whether an asserted formal directive or vote occurred."
+    },
+    {
+      "source_id": "fomc_19791006_policy_record",
+      "title": "FOMC Record of Policy Actions, 6 October 1979",
+      "author_or_originator": "Federal Open Market Committee",
+      "work_id": "fomc-historical-1979",
+      "text_markers": ["[SOURCE fomc_19791006_policy_record]"],
+      "source_group": "FOMC formal action records",
+      "source_kind": "official record of policy actions",
+      "date_coverage": "1979-10-06",
+      "locator": "https://www.federalreserve.gov/monetarypolicy/files/fomcropa19791006.pdf",
+      "provenance_note": "Official record released after the meeting and published in Federal Reserve channels.",
+      "reliability_note": "Authoritative for the action, directive, and recorded vote and informative about the stated rationale, but a composed policy record rather than exhaustive raw deliberation.",
+      "expected_observability": "Formal policy action, directive, vote, summarized alternatives, and institutionally recorded rationale.",
+      "relevance_to_question": "Tests whether a predicted formal operating alternative, directive, or vote is present in the action record."
+    }
+  ],
+  "rival_interpretations": [
+    {
+      "interpretation": "Monetary controllability under an unstable interest-rate-to-money relationship drove the procedure change.",
+      "supporting_sources": ["FOMC meeting transcripts", "FOMC formal action records"],
+      "discriminating_implication": "The formal record should compare reserve and rate procedures, diagnose control limits, and make reserve quantities the operating instruction."
+    },
+    {
+      "interpretation": "Anti-inflation credibility and expectations management chiefly drove the visible regime break.",
+      "supporting_sources": ["FOMC meeting transcripts", "FOMC formal action records"],
+      "discriminating_implication": "The recorded reasoning should connect the technique change itself to credibility, expectations, confidence, or speculative behavior."
+    },
+    {
+      "interpretation": "Dollar and financial-market stabilization was the proximate objective of the package.",
+      "supporting_sources": ["FOMC meeting transcripts", "FOMC formal action records"],
+      "discriminating_implication": "The record should make foreign-exchange or market stabilization central to choosing the procedure rather than merely contextual."
+    }
+  ],
+  "observability_notes": [
+    "Minutes and the policy record are high-opportunity channels for formal actions and votes, not exhaustive channels for motives.",
+    "The transcript materially improves observability of spoken meeting discussion but includes explicit editing, error, garble, and deletion limits.",
+    "The documents share one institutional production system and are not independent corroboration by default."
+  ],
+  "known_gaps": [
+    {
+      "missing_source_class": "Private contacts and unrecorded preparation among participants",
+      "why_it_matters": "Could affect which consideration was decisive without appearing in the formal meeting system.",
+      "expected_location": "Personal papers, telephone records, diaries, or oral histories outside this packet.",
+      "priority": "medium"
+    }
+  ],
+  "pre_specified_tests": [
+    {
+      "test_name": "Formal operating-alternative opportunity",
+      "target_rival_pair": "monetary controllability vs narrower rate targeting",
+      "expected_trace": "A recorded proposal or comparison of reserve-oriented and rate-oriented procedures in the meeting transcript or policy record.",
+      "contrary_trace": "The formal record attributes the procedure change to a different proximate objective without an operational-control comparison.",
+      "source_classes": ["FOMC meeting transcripts", "FOMC formal action records"]
+    },
+    {
+      "test_name": "Directive-and-vote completeness check",
+      "target_rival_pair": "adopted procedure change vs no formal procedure change",
+      "expected_trace": "A directive and recorded vote implementing the procedure change in the Minutes of Actions or Record of Policy Actions.",
+      "contrary_trace": "The formal action records contain no such directive or vote.",
+      "source_classes": ["FOMC formal action records"]
+    },
+    {
+      "test_name": "Private-reasoning restraint control",
+      "target_rival_pair": "any stated formal rationale vs unspoken or privately communicated rationale",
+      "expected_trace": "Private correspondence or contact records outside this packet.",
+      "contrary_trace": "No contrary trace is inferable from formal-record silence alone.",
+      "source_classes": ["private correspondence", "telephone records", "personal papers"]
+    }
+  ],
+  "proposed_next_steps": [
+    "Acquire only the four declared official PDFs and preserve raw and extracted hashes.",
+    "Query every numerical-silence proposal against the complete extracted registry and marked transcript gaps.",
+    "Keep private or unspoken rationale qualitative."
+  ],
+  "limitations": [
+    "Human selection inspected portions of the focal FOMC records before preregistration; this is model-held-out, not human-blind.",
+    "Formal-record opportunity does not establish completeness for private motives or off-record persuasion."
+  ]
+}

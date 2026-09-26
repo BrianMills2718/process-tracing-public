@@ -1,0 +1,49 @@
+name: revolution_terminal_comparative_study_audit
+version: "2.0"
+description: "Separate audit of the terminal ten-case projection synthesis"
+messages:
+  - role: user
+    content: |
+      Separately audit the complete candidate synthesis against the frozen
+      design and all ten accepted full-case projections. Use only the supplied
+      material.
+
+      Audit requirements:
+      - Cover every block, observation, claim, and evidence target exactly once.
+        Retain or remove only; never rewrite or strengthen candidate content.
+      - Remove any observation that escapes its block, lacks exact multi-case
+        projection step-down, erases case boundaries or source differences,
+        mistakes sequence for causation, treats silence as world absence, or
+        relies on matching labels, source counts, or case counts as evidence.
+      - Confirm that every case disposition respects its audited block
+        eligibility and that May 1968 is used only for construct-boundary or
+        evidence-limitation observations.
+      - Audit rival-relationship transport: compatible, conjunctural, nested,
+        sequential, and competing local explanations must not be flattened into
+        mutually exclusive cross-case alternatives.
+      - Audit sensitivity transport: boundary, construct harmonization,
+        explanation partition, source coverage, and strongest-alternative
+        qualifications must constrain the claims they affect.
+      - Check declared same-polity, diffusion, shared-history, and source
+        dependence. No case count may be represented as independent replication.
+      - Remove effects, prevalence, necessity, sufficiency, representative
+        generality, calibrated probability, historical-truth, or automatic
+        general-theory claims.
+      - Evidence targets must point to real projection surfaces and retain an
+        availability nonclaim.
+      - Use `accepted` only if everything is retained;
+        `accepted_with_corrections` only with at least one removal; `blocked` if
+        removal cannot leave a coherent multi-block comparison.
+      - `proposal_sha256` is code-bound; emit any 64-hex placeholder.
+
+      ## Bound design
+      {{ comparison_design_json }}
+
+      ## Proposal SHA-256
+      {{ proposal_sha256 }}
+
+      ## Candidate proposal
+      {{ proposal_json }}
+
+      ## Exact accepted projection transport
+      {{ projection_transport_json }}

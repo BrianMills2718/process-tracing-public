@@ -1,0 +1,117 @@
+{
+  "schema_version": "revolution-ncase-study-adoption-specification/v1",
+  "study_id": "revolution_ten_case_mvp_v1",
+  "frozen_at": "2026-08-14T01:56:37Z",
+  "accepted_selection": {
+    "data_uri": "data://revolution_study/v1/selection/plan044_ten_case_v6/selected_set.json",
+    "file_sha256": "1db41d47da902669d22309b86b1b82147d8b2ed83c8a09e86209a5a1a170cc53",
+    "semantic_sha256": "ccfa0e91b8a79180314b03bed26e444d7e1bb3972495b5962749fc53e9b86a47"
+  },
+  "case_inventory": {
+    "data_uri": "data://revolution_study/v1/reconciliation/plan038_identity_v1/case_inventory.json",
+    "file_sha256": "0b8819d969dd642e45a23fe091a88921acc07ba11ab056eec18cdc2ae6ef229c",
+    "semantic_sha256": null
+  },
+  "inherited_trace_manifest": {
+    "data_uri": "data://revolution_study/v1/case_traces/plan041_slice_c_v1/manifest.json",
+    "file_sha256": "9751e12c471b252141fd49150b6d3f5641e10d75c5d6941f31c0a1879310d174",
+    "semantic_sha256": null
+  },
+  "inherited_case_traces": [
+    {
+      "case_id": "case_10ab0a304e6c740a3a19",
+      "artifact": {
+        "data_uri": "data://revolution_study/v1/case_traces/plan041_slice_c_v1/cases/case_10ab0a304e6c740a3a19/case_trace.json",
+        "file_sha256": "e32d4eebaca0eaef57125cf151220157e447aa012a1cdf6a06117f09cee58da7",
+        "semantic_sha256": "fdc35f5b28c854b7ad72bb4c54fe78f2ce379460b51490a27892be30564127db"
+      },
+      "inherited_selected_set_sha256": "7ce411a4cb647d26308c56a3c096f535df52c018e1bdcd97420fada90bcccd10",
+      "lineage_note": "The immutable Romanian trace remains bound to the accepted Plan 038 pair selected set; the N-case layer references it without rewriting that lineage."
+    },
+    {
+      "case_id": "case_0dd48cb9920ee1627483",
+      "artifact": {
+        "data_uri": "data://revolution_study/v1/case_traces/plan041_slice_c_v1/cases/case_0dd48cb9920ee1627483/case_trace.json",
+        "file_sha256": "6ccba753efa87e6fd2a89304a0f3632aebedf75f65acb91bff3ce0d8043ab487",
+        "semantic_sha256": "09df4e3c9fb30deb8d5b815125e4259de34f41845f99b544c07d1f258a161239"
+      },
+      "inherited_selected_set_sha256": "7ce411a4cb647d26308c56a3c096f535df52c018e1bdcd97420fada90bcccd10",
+      "lineage_note": "The immutable Myanmar trace remains bound to the accepted Plan 038 pair selected set; the N-case layer references it without rewriting that lineage."
+    }
+  ],
+  "stable_anchor_case_ids": [
+    "case_10ab0a304e6c740a3a19",
+    "case_0dd48cb9920ee1627483"
+  ],
+  "first_source_cohort": {
+    "cohort_id": "france_hungary_source_cohort_v1",
+    "execution_order": 1,
+    "case_ids": [
+      "case_829e1f5a806ecf64cd5d",
+      "case_df5e5dd293f3bf14155c"
+    ],
+    "rationale": "France and Hungary provide the first new transformation/non-transformation execution cohort while exercising radically different source regimes. Cohort membership batches source development; it does not assert that this pair alone identifies a causal contrast.",
+    "shared_questions": [
+      "When did incumbent coercive cohesion, defection, or external reinforcement change relative to mass mobilization and the bounded authority outcome?",
+      "Which contemporaneous traces distinguish domestic institutional breakdown from foreign intervention, and which transitions remain unobservable in the admitted corpus?",
+      "How do source genre, audience, purpose, access, survival, translation, and dependence limit rival-relative judgments in each case?"
+    ],
+    "case_questions": {
+      "case_829e1f5a806ecf64cd5d": [
+        "Across 1789-1799, which sequences connect fiscal and institutional crisis, popular mobilization, coercive reorganization, elite fracture, and successive transfers of governing authority?",
+        "Does the long episode boundary combine distinct transformation mechanisms that must remain separate in the trace?"
+      ],
+      "case_df5e5dd293f3bf14155c": [
+        "Which domestic military, police, party, worker-council, and governmental traces show temporary authority displacement before Soviet intervention and restoration?",
+        "What evidence distinguishes failure caused by domestic coercive cohesion from failure caused by external military intervention?"
+      ]
+    },
+    "required_source_roles": [
+      "incumbent_official",
+      "challenger_participant",
+      "external_observer",
+      "scholarly_historiography"
+    ],
+    "stopping_rule": "Freeze no CaseTrace until every role is represented or explicitly unavailable, every admitted proposition resolves to exact retained source text with contextual criticism, and unresolved boundary or mechanism questions remain visible rather than being inferred away.",
+    "non_claims": [
+      "A source-development cohort is an execution batch, not an independent matched pair.",
+      "Equal source counts are not required and would not establish equal observability.",
+      "Wikipedia discovery material is orientation and cannot become confirmatory evidence without separate admission.",
+      "A completed cohort does not license a ten-case causal conclusion or numerical average."
+    ]
+  },
+  "completed_first_cohort_trace": {
+    "cohort_id": "france_hungary_source_cohort_v1",
+    "trace_manifest": {
+      "data_uri": "data://revolution_study/v1/case_traces/plan044_france_hungary_v1/manifest.json",
+      "file_sha256": "60a78a8c92d7ccfc58e8487c5da9376d449ee82d3b6166c1916f5a22b4d6b611",
+      "semantic_sha256": null
+    },
+    "case_traces": [
+      {
+        "case_id": "case_829e1f5a806ecf64cd5d",
+        "artifact": {
+          "data_uri": "data://revolution_study/v1/case_traces/plan044_france_hungary_v1/cases/case_829e1f5a806ecf64cd5d/case_trace.json",
+          "file_sha256": "efd1d746bab714b689c67aef8c2e6ba927765ad266faeb063ffe67758d4172b8",
+          "semantic_sha256": "e1ca6c733472494b9043ae3ff65fb697d0dba0cfa01ae6d0b1d17df9e17c33c7"
+        }
+      },
+      {
+        "case_id": "case_df5e5dd293f3bf14155c",
+        "artifact": {
+          "data_uri": "data://revolution_study/v1/case_traces/plan044_france_hungary_v1/cases/case_df5e5dd293f3bf14155c/case_trace.json",
+          "file_sha256": "329d11af24fe7279df6bf5e1f479be33280fff68f17598520276d4710064a600",
+          "semantic_sha256": "b530db31876c96934a3fc10f492795fb3b4d8c994fc2a5a252f33228d53b1b12"
+        }
+      }
+    ]
+  },
+  "numerical_inference_status": "experimental_post_mvp_calibration",
+  "non_claims": [
+    "The ten cases form a purposive mechanism-oriented design, not a representative sample.",
+    "The N-case layer does not average case-local evidentiary scores or treat cases as independent replications.",
+    "Inherited Romania and Myanmar traces retain their original pair-selected-set lineage and are not retroactively rebound to the ten-case selection.",
+    "Cases without source-developed traces remain selected design objects, not evidence for cross-case conclusions.",
+    "Automated numerical updating remains experimental and calibration is post-MVP."
+  ]
+}

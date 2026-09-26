@@ -1,0 +1,107 @@
+{
+  "schema_version": "mechanism-defect-inventory-v1",
+  "base_mechanism_trace_sha256": "41b778d91227470c2d36772f511ed2b856f500290522439d045bfe337acfdbc0",
+  "source_critique_sha256": "e216078fb6d1955786dcf0f1f8416d3843ef664053143d41a5f72fa0b9d8137a",
+  "defects": [
+    {
+      "defect_id": "md_9fd75dfcc22e63e15597615a",
+      "kind": "stage_revision",
+      "source_ref": "stage:s1",
+      "target_type": "stage",
+      "target_id": "s1",
+      "requirement": "Retain the observed barrier-identification proposition and remove the unsupported category enumeration unless additional accepted evidence is added.",
+      "reasoning": "The evidence supports a 2022 commentary identifying sharing barriers, but the cited evidence does not enumerate every listed barrier category.",
+      "evidence_ids": [
+        "c01_evi_open_sharing_resistance",
+        "c01_evi_six_barriers"
+      ],
+      "prediction_ids": [
+        "pred_h1_01"
+      ],
+      "missing_test": null,
+      "target_snapshot": {
+        "stage_id": "s1",
+        "sequence_index": 1,
+        "label": "Barriers to psychiatric speech-data sharing identified",
+        "description": "A 2022 commentary identified regulatory, public, privacy, consent, deidentification, misuse, credit, workload, and jurisdictional barriers.",
+        "approximate_date": "2022",
+        "stage_type": "precondition",
+        "status": "observed",
+        "evidence_ids": [
+          "c01_evi_six_barriers",
+          "c01_evi_open_sharing_resistance"
+        ],
+        "prediction_ids": [
+          "pred_h1_01"
+        ],
+        "hypothesis_ids": [
+          "h1"
+        ]
+      }
+    },
+    {
+      "defect_id": "md_72674b6afa6a8f66c371a314",
+      "kind": "omission",
+      "source_ref": "omission:omit_01",
+      "target_type": "stage",
+      "target_id": "omit_01",
+      "requirement": "Add the dated infrastructure stage if it is used to assess h3, without assuming that it predates or caused the PsychosisBank assignment.",
+      "reasoning": "TalkBank's AdminView access-control infrastructure and its 2023 NIH FAIR funding are not represented as a distinct infrastructure stage relevant to the stable-workflow rival.",
+      "evidence_ids": [
+        "c01_evi_adminview_access_control"
+      ],
+      "prediction_ids": [
+        "pred_h3_01"
+      ],
+      "missing_test": "Obtain chronology showing when the access categories and AdminView infrastructure existed relative to the PsychosisBank decision.",
+      "target_snapshot": {}
+    }
+  ],
+  "protected_stages": [
+    {
+      "source_stage_id": "s2",
+      "stage_sha256": "f2f7249356ef95ee603ae6f2855f02dad0e6b3c2685b24d7cf5a7fb0bf8a7938",
+      "label": "Graduated access and governance safeguards documented",
+      "description": "TalkBank documented four access levels, IRB and consent requirements, participant removal rights, researcher verification, and additional protections for sensitive data and media.",
+      "evidence_ids": [
+        "c01_evi_talkbank_four_levels",
+        "c01_evi_approved_access_conditions",
+        "c02_evi_irb_and_consent_required",
+        "c02_evi_participant_removal_right",
+        "c02_evi_sensitive_data_additional_restrictions",
+        "c02_evi_video_consent_or_committee_protection"
+      ],
+      "prediction_ids": [
+        "pred_h2_01",
+        "pred_h3_01"
+      ]
+    },
+    {
+      "source_stage_id": "s3",
+      "stage_sha256": "ced27c4ce221d2f9e3571764fa5c114a1d9fe80d2af7181ddd06fa26256969db",
+      "label": "Pre-access agreement method not used",
+      "description": "TalkBank stated that it did not use the pre-access data-use-agreement method because of extra administrative burden and lack of NIH approval.",
+      "evidence_ids": [
+        "c02_evi_alternative_not_used_burden_nih"
+      ],
+      "prediction_ids": [
+        "pred_h1_01",
+        "pred_h2_01"
+      ]
+    },
+    {
+      "source_stage_id": "s4",
+      "stage_sha256": "dc6d8511a8d9dccc4fa23ef5fb8a7cb6759dc5045f3d874a063066c49e1bf8d8",
+      "label": "PsychosisBank assigned controlled access",
+      "description": "PsychosisBank required controlled access, a special interview, and proof of CITI training.",
+      "evidence_ids": [
+        "c01_evi_psychosisbank_controlled_rule"
+      ],
+      "prediction_ids": [
+        "pred_h1_01",
+        "pred_h2_01",
+        "pred_h3_01"
+      ]
+    }
+  ]
+}

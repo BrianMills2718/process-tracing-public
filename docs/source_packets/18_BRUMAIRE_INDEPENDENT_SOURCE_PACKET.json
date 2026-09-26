@@ -1,0 +1,145 @@
+{
+  "case_name": "18 Brumaire: four-source independent-acquisition trial",
+  "research_question": "How did authority move from the Directory to the provisional Consuls and then to the Year VIII constitutional offices, and which parts of that transition can these four texts actually explain?",
+  "focal_window": "1799-11-09 to 1799-12-13; the memoir was written later",
+  "outcome": "The Directory was replaced by provisional Consuls and the Year VIII constitutional settlement",
+  "source_candidates": [
+    {
+      "source_id": "brumaire_decree",
+      "title": "Law of 19 Brumaire, Year VIII",
+      "author_or_originator": "French legislative bodies, as represented in Anderson's 1904 translation",
+      "work_id": "anderson_1904_brumaire_law",
+      "source_group": "formal transition law",
+      "source_kind": "translated primary legal text",
+      "date_coverage": "1799-11-10",
+      "locator": "https://upload.wikimedia.org/wikipedia/commons/a/aa/The_Constitutions_and_other_select_documents_illustrative_of_the_history_of_France%2C_1789-1907_-_%28IA_constitutionsoth01ande_0%29.pdf#page=301",
+      "provenance_note": "Independently extracted from the Anderson 1904 scan, pages 301-302, checked against page images. Workbench input: examples/sources/brumaire-independent-20260923/decree.txt; SHA-256 562fbc29d2e8944bf071ba263ffdc3b19ea561452e4f5bb04e3c0303d8058bb4.",
+      "reliability_note": "A translated formal enactment records authorized offices and legal claims, not the unrecorded bargaining or whether coercion made enactment possible.",
+      "expected_observability": "The stated legal transition and provisional institutional arrangements; no direct observation of hidden intent, public demand, or independent legislative consent.",
+      "relevance_to_question": "Tests the formal first step in the institutional transfer.",
+      "text_markers": ["Source A: Law of 19 Brumaire"]
+    },
+    {
+      "source_id": "consuls_proclamation",
+      "title": "Proclamation of the Provisional Consuls",
+      "author_or_originator": "Provisional Consuls",
+      "work_id": "annual_register_1799_proclamation",
+      "source_group": "official public proclamation",
+      "source_kind": "translated primary proclamation",
+      "date_coverage": "1799-11-12",
+      "locator": "https://archive.org/details/s25id13211630/page/n583/mode/1up",
+      "provenance_note": "Transcribed from The Annual Register for 1799, volume 41, scan page 584 / printed page 254. Workbench input: examples/sources/brumaire-independent-20260923/proclamation.txt; SHA-256 c8eca7523b4303b05169c918a23ed0e130a6568f449d75228779a14049785590.",
+      "reliability_note": "An interested public justification by the new rulers; its claims of necessity or popular support are assertions, not independent observations.",
+      "expected_observability": "The Consuls' stated rationale and promises; not their private plans or an independent measure of public assent.",
+      "relevance_to_question": "Tests how the new authority represented its legitimacy while keeping the genre distinct from the legal texts.",
+      "text_markers": ["Source B: Proclamation of the Provisional Consuls"]
+    },
+    {
+      "source_id": "year_viii_constitution",
+      "title": "Constitution of the Year VIII",
+      "author_or_originator": "French constitutional authorities, in Anderson's translated edition",
+      "work_id": "anderson_1908_year_viii_constitution",
+      "source_group": "constitutional settlement",
+      "source_kind": "translated primary constitutional text",
+      "date_coverage": "1799-12-13",
+      "locator": "https://en.wikisource.org/wiki/Constitution_of_the_Year_VIII",
+      "provenance_note": "All 95 numbered articles independently extracted from the Wikisource rendering of Anderson's 1908 second edition. Workbench input: examples/sources/brumaire-independent-20260923/constitution.txt; SHA-256 f9b4b6da73a353ce07ab32cef88df40b4cf25b9c350722773996de14f35f7670. Wikisource contributor transcription is attributed in the Workbench packet README.",
+      "reliability_note": "Prescribes a later institutional design; it does not prove how the November confrontation occurred or whether provisions operated as written.",
+      "expected_observability": "Formal executive, legislative, appointment, and review powers at the constitutional endpoint; no direct private planning trace.",
+      "relevance_to_question": "Tests the observable institutional endpoint against rival descriptions of executive concentration and retained checks.",
+      "text_markers": ["Source C: Constitution of the Year VIII"]
+    },
+    {
+      "source_id": "bourrienne_chapter_xxiv",
+      "title": "Bourrienne, Memoirs of Napoleon Bonaparte, volume III, chapter XXIV",
+      "author_or_originator": "Louis Antoine Fauvelet de Bourrienne",
+      "work_id": "gutenberg_3553_bourrienne_chapter_xxiv",
+      "source_group": "retrospective insider memoir",
+      "source_kind": "memoir",
+      "date_coverage": "Retrospective account of events around 18-19 Brumaire, Year VIII",
+      "locator": "https://www.gutenberg.org/ebooks/3553",
+      "provenance_note": "Fresh extraction from Project Gutenberg volume III reproduced the earlier chapter bytes. Workbench input: examples/sources/brumaire-independent-20260923/memoir_chapter_xxiv.txt; SHA-256 7cc1e4659fb45c1b97e53ba40a58474e3c5132fb7dabe1dadd8d96b4d9949645.",
+      "reliability_note": "Later interested recollection with possible self-positioning and reconstruction. Its dialogue and sequence require external corroboration before publication-strength claims about private motives or decisive coercion.",
+      "expected_observability": "The author's reported sequence and conversations; no contemporaneous independent corroboration of those reports.",
+      "relevance_to_question": "Provides a fallible narrative trace to compare with the formal documents without treating retrospective testimony as a second official record.",
+      "text_markers": ["Source D: Bourrienne memoir, chapter XXIV"]
+    }
+  ],
+  "rival_interpretations": [
+    {
+      "interpretation": "The transition was principally a civilian-led constitutional revision with Bonaparte as a military instrument.",
+      "supporting_sources": ["Law of 19 Brumaire, Year VIII", "Bourrienne, Memoirs of Napoleon Bonaparte, volume III, chapter XXIV"],
+      "discriminating_implication": "Independent, dated planning and authorization by civilians would need to precede Bonaparte's decisive intervention; these four texts may not establish that sequence."
+    },
+    {
+      "interpretation": "Military action converted a troubled civilian revision into a settlement concentrating power around Bonaparte.",
+      "supporting_sources": ["Bourrienne, Memoirs of Napoleon Bonaparte, volume III, chapter XXIV", "Constitution of the Year VIII"],
+      "discriminating_implication": "Independent eyewitness or legislative records of coercion would need to connect the November rupture to the later constitutional design; endpoint provisions alone do not prove that causal link."
+    },
+    {
+      "interpretation": "The legal transition and constitutional endpoint are observable, but the available sources do not distinguish the rival causal accounts of how the change happened.",
+      "supporting_sources": ["Law of 19 Brumaire, Year VIII", "Proclamation of the Provisional Consuls", "Constitution of the Year VIII"],
+      "discriminating_implication": "If the packet lacks independent process traces, the result must remain indeterminate rather than converting formal sequence into causal proof."
+    }
+  ],
+  "observability_notes": [
+    "The decree and Constitution document different legal moments; they should not be counted as independent confirmation of how the coup unfolded.",
+    "The proclamation states the new rulers' case; it cannot validate its own claims of public assent.",
+    "Bourrienne supplies later interested testimony; exact passage anchors and source dependence matter.",
+    "The handoff from the same four QC documents is hypothesis context, not held-out corroboration."
+  ],
+  "known_gaps": [
+    {
+      "missing_source_class": "Contemporaneous private correspondence and dated planning records among civilian and military principals",
+      "why_it_matters": "Needed to distinguish civilian initiation from military conversion and test private intent.",
+      "expected_location": "Contemporary correspondence collections and French archival holdings for Sieyes, Bonaparte, Roederer, Lucien, and allied principals.",
+      "priority": "high"
+    },
+    {
+      "missing_source_class": "Independent proceedings and eyewitness accounts of the 18-19 Brumaire council confrontations",
+      "why_it_matters": "Needed to test coercion and voluntary legislative assent independently of a later memoir and official legal products.",
+      "expected_location": "Council of Five Hundred and Council of Ancients proceedings, contemporary press, military orders, and independently transmitted eyewitness accounts.",
+      "priority": "high"
+    },
+    {
+      "missing_source_class": "Independent evidence of public response and later operation of the Year VIII offices",
+      "why_it_matters": "A proclamation and constitutional provisions cannot establish popular demand or how written checks worked in practice.",
+      "expected_location": "Contemporary local reports, referendum records with source criticism, appointment records, and early Consulate proceedings.",
+      "priority": "medium"
+    }
+  ],
+  "pre_specified_tests": [
+    {
+      "test_name": "Civilian initiation sequence",
+      "target_rival_pair": "civilian-led revision versus military conversion",
+      "expected_trace": "Dated civilian planning and a request for a military backer precede Bonaparte's control of the outcome.",
+      "contrary_trace": "Dated independent records show Bonaparte controlled the proposed institutional replacement before civilian planners recruited him.",
+      "source_classes": ["private correspondence", "dated planning records"]
+    },
+    {
+      "test_name": "Legislative confrontation",
+      "target_rival_pair": "military conversion versus voluntary parliamentary revision",
+      "expected_trace": "Independent council or eyewitness records place troop pressure before effective legislative assent.",
+      "contrary_trace": "Independent records show meaningful uncoerced assent before troops affected the decision.",
+      "source_classes": ["council proceedings", "eyewitness accounts", "military orders"]
+    },
+    {
+      "test_name": "Constitutional allocation",
+      "target_rival_pair": "concentrated executive endpoint versus meaningful shared checks",
+      "expected_trace": "Specific Year VIII articles allocate decisive appointment or decision power to the First Consul.",
+      "contrary_trace": "Specific articles establish independently effective collective or legislative veto and review powers.",
+      "source_classes": ["constitutional text"]
+    }
+  ],
+  "proposed_next_steps": [
+    "Admit a QC handoff only after the fresh four-document project passes its independent synthesis support gate.",
+    "Assemble PT input with the exact four Workbench files, source markers above, and verified hashes; add the supported QC handoff as same-case context, not independent evidence.",
+    "Run native PT only with a separately authorized budget, preserve source coverage and an indeterminate result if the missing source classes prevent discrimination."
+  ],
+  "limitations": [
+    "This is a prepared packet, not a PT result. No fresh QC handoff or PT run has yet been completed from these four independent inputs.",
+    "The independently acquired corpus replaces the earlier Napoleon Series site-extracted trial for any review candidate; the older QC coding cannot be relabeled as this corpus.",
+    "The four texts may support a bounded institutional account while leaving the decisive causal process indeterminate.",
+    "The source packet's reuse assessment is U.S.-scoped and does not authorize public worldwide deployment."
+  ]
+}

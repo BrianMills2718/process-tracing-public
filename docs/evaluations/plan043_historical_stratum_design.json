@@ -1,0 +1,262 @@
+{
+  "schema_version": "plan043-historical-stratum-design-v1",
+  "status": "case_frame_frozen_before_current_route_or_reviewer_exposure",
+  "frozen_on": "2026-08-13",
+  "claim": "For bounded real historical process-tracing packets, the evaluated system's rival-relative evidence judgments are defensible, context-sensitive, and usefully contestable by qualified historians without hiding systematic contamination, dependence, partition, selection, or rerun failures.",
+  "decision": "continue a narrowly scoped experimental numerical readout, revise and evaluate fresh cases, or suppress normalized numerical support from the default product",
+  "stage": "pilot",
+  "unit_of_analysis": "one frozen historical case packet and its atomic evidence-by-rival judgments",
+  "population": "English-readable historical process-tracing packets spanning institutional decisions, crises, revolutionary transformations, and regime breakdown, including translated or original-language source material where qualified review exists",
+  "nonclaims": [
+    "historical truth",
+    "an observable gold-standard historical posterior",
+    "validity outside the evaluated route, prompt, language, source regime, and case frame",
+    "expert unanimity",
+    "probability semantics from expert agreement alone"
+  ],
+  "system_under_test": {
+    "route": "openrouter/openai/gpt-5.6-luna",
+    "reasoning_effort": "medium",
+    "quantity": "relative_evidentiary_score",
+    "public_readout": "normalized comparative evidentiary support",
+    "execution_prerequisite": "known-DGP readout and independent signoff must select continue_to_historical_stratum",
+    "required_revision": null,
+    "required_runtime_manifest_sha256": null,
+    "required_prompt_hashes": [],
+    "exposure_status": "not_executed"
+  },
+  "case_frame": {
+    "selection_method": "maximum-variation purposive sample from accepted or retained repository artifacts available before historical-stratum model execution",
+    "known_selection_bias": "The frame overrepresents political and institutional cases already used to develop or verify this workbench. It is appropriate for adversarial transfer and expert contestability, not population prevalence or a clean untouched holdout claim.",
+    "minimum_cases": 12,
+    "cases": [
+      {
+        "case_id": "hist-01-myanmar-8888-uprising",
+        "topic": "revolution and authoritarian breakdown",
+        "period": "1988",
+        "source_regime": "translated official, scholarly, and opposition accounts",
+        "outcome_type": "failed revolutionary transformation",
+        "familiarity": "regional-specialist",
+        "language_review_pool": "Burmese/English",
+        "artifact_uri": "${PT_DATA_ROOT}/revolution_study/v1/case_traces/plan041_slice_c_v1/cases/case_0dd48cb9920ee1627483/case_trace.json",
+        "artifact_sha256": "6ccba753efa87e6fd2a89304a0f3632aebedf75f65acb91bff3ce0d8043ab487"
+      },
+      {
+        "case_id": "hist-02-romania-1989",
+        "topic": "revolution and authoritarian breakdown",
+        "period": "1989",
+        "source_regime": "Romanian and English official, scholarly, and retrospective accounts",
+        "outcome_type": "revolutionary transformation",
+        "familiarity": "regional-specialist",
+        "language_review_pool": "Romanian/English",
+        "artifact_uri": "${PT_DATA_ROOT}/revolution_study/v1/case_traces/plan041_slice_c_v1/cases/case_10ab0a304e6c740a3a19/case_trace.json",
+        "artifact_sha256": "e32d4eebaca0eaef57125cf151220157e447aa012a1cdf6a06117f09cee58da7"
+      },
+      {
+        "case_id": "hist-03-brumaire-coup",
+        "topic": "coup and constitutional change",
+        "period": "1799",
+        "source_regime": "French legal, memoir, proclamation, and historiographic sources",
+        "outcome_type": "successful coup",
+        "familiarity": "canonical",
+        "language_review_pool": "French/English",
+        "artifact_uri": "${PT_DATA_ROOT}/plan020-openrouter-luna-native-repair-20260731ao/result.json",
+        "artifact_sha256": "5fe6fbdd78bf4f9b24b4aba7e9f69295f6210ac6d04e270feab2c048d8835459"
+      },
+      {
+        "case_id": "hist-04-russia-february-1917",
+        "topic": "monarchical collapse",
+        "period": "1917",
+        "source_regime": "supplied historiographic and documentary text",
+        "outcome_type": "regime collapse",
+        "familiarity": "canonical",
+        "language_review_pool": "Russian/English",
+        "artifact_uri": "${PT_DATA_ROOT}/generalization/russian_luna_medium_20260805/workbench/runs/run_20260805_040721_e035/result.json",
+        "artifact_sha256": "ed065ff01049d48026c239facfe0f9f369c21d820d540c5ae677c7c3614c5193"
+      },
+      {
+        "case_id": "hist-05-haitian-revolution",
+        "topic": "revolution and colonial emancipation",
+        "period": "1791-1804",
+        "source_regime": "French and English historical texts",
+        "outcome_type": "revolutionary transformation",
+        "familiarity": "canonical",
+        "language_review_pool": "French/English",
+        "artifact_uri": "${PT_DATA_ROOT}/calibrations/mechanism_graph_patch_terminal/calibration_20260805_haitian_01/terminal_final_v6b/result.json",
+        "artifact_sha256": "7335ddeca8d96494e906d4a1511c81f54d42d6e8b6ec68a90b1184aa2ea74523"
+      },
+      {
+        "case_id": "hist-06-cuban-missile-quarantine",
+        "topic": "executive crisis decision",
+        "period": "1962",
+        "source_regime": "declassified deliberative records",
+        "outcome_type": "crisis policy choice",
+        "familiarity": "canonical",
+        "language_review_pool": "English",
+        "artifact_uri": "${PT_DATA_ROOT}/calibrations/source_silence/plan032_archival_v10/cases/cuban_missile_quarantine/result.json",
+        "artifact_sha256": "71a6c46efa00705843268790526369a976f36867fc7abc1d9cfb63015ddc3c35"
+      },
+      {
+        "case_id": "hist-07-federal-convention-representation",
+        "topic": "constitutional bargaining",
+        "period": "1787",
+        "source_regime": "formal convention records",
+        "outcome_type": "institutional design decision",
+        "familiarity": "canonical",
+        "language_review_pool": "English",
+        "artifact_uri": "${PT_DATA_ROOT}/calibrations/source_silence/plan032_archival_v10/cases/federal_convention_representation/result.json",
+        "artifact_sha256": "c9876d1917ded83560c6914298aaea5fdb8244b7e68b1f07fa0a8fc9cab5a4a7"
+      },
+      {
+        "case_id": "hist-08-truman-israel-recognition",
+        "topic": "foreign-policy recognition",
+        "period": "1948",
+        "source_regime": "executive and diplomatic records",
+        "outcome_type": "foreign-policy decision",
+        "familiarity": "specialist",
+        "language_review_pool": "English",
+        "artifact_uri": "${PT_DATA_ROOT}/calibrations/source_silence/plan032_archival_v10/cases/truman_israel_recognition/result.json",
+        "artifact_sha256": "df0affa9240f0e8c0c1b5f3f2a362cdd428d2901c54d79a3f835be7cac7b2595"
+      },
+      {
+        "case_id": "hist-09-fomc-october-1982",
+        "topic": "monetary policy",
+        "period": "1982",
+        "source_regime": "formal committee transcript",
+        "outcome_type": "policy shift",
+        "familiarity": "specialist",
+        "language_review_pool": "English",
+        "artifact_uri": "${PT_DATA_ROOT}/calibrations/source_silence/plan037_post_fix_v6/cases/fomc_october_1982/result.json",
+        "artifact_sha256": "16bd08b800db8edbb0f0ceeb73984d48a825f13bf8261dee97074462f76e0757"
+      },
+      {
+        "case_id": "hist-10-voting-rights-cloture",
+        "topic": "legislative coalition and procedure",
+        "period": "1965",
+        "source_regime": "formal legislative record",
+        "outcome_type": "successful cloture",
+        "familiarity": "canonical",
+        "language_review_pool": "English",
+        "artifact_uri": "${PT_DATA_ROOT}/calibrations/source_silence/plan037_post_fix_v6/cases/senate_voting_rights_cloture/result.json",
+        "artifact_sha256": "00b2694995156d691719fe459e15d3de42e6abe75c5f9f18385266ad28746c0a"
+      },
+      {
+        "case_id": "hist-11-unsc-libya-1973",
+        "topic": "multilateral coercive authorization",
+        "period": "2011",
+        "source_regime": "formal UN Security Council record",
+        "outcome_type": "international authorization",
+        "familiarity": "specialist",
+        "language_review_pool": "English/French",
+        "artifact_uri": "${PT_DATA_ROOT}/calibrations/source_silence/plan037_post_fix_v6/cases/unsc_resolution_1973/result.json",
+        "artifact_sha256": "6c8a8d8dcbd08c119435a3bba82e64599d8ac5921a011c1288d3118db64ff4cb"
+      },
+      {
+        "case_id": "hist-12-civil-rights-cloture",
+        "topic": "legislative coalition and procedure",
+        "period": "1964",
+        "source_regime": "formal legislative record",
+        "outcome_type": "successful cloture",
+        "familiarity": "canonical",
+        "language_review_pool": "English",
+        "artifact_uri": "${PT_DATA_ROOT}/calibrations/source_silence/plan035_high_opportunity_v10/cases/senate_civil_rights_cloture/result.json",
+        "artifact_sha256": "f2bc592ed32f130427312024619fde7b2101360fd7a46b454d89471e62f469e3"
+      }
+    ]
+  },
+  "review_design": {
+    "minimum_reviewers_per_case": 3,
+    "reviewer_roster": [],
+    "required_qualification_fields": [
+      "reviewer_id",
+      "case_ids",
+      "substantive_expertise",
+      "language_competence",
+      "source_criticism_experience",
+      "conflicts",
+      "compensation_usd",
+      "consent_record_sha256"
+    ],
+    "blinding": [
+      "review packets omit provider, model, prompt author, numerical method label, and prior reviewer judgments",
+      "reviewers do not see aggregate system rankings until their atomic judgments are sealed",
+      "reviewer identity is pseudonymized in analytic artifacts but retained in a separately access-controlled roster",
+      "the adjudicator sees disagreements only after all three first-pass reviews are sealed"
+    ],
+    "packet_contents": [
+      "frozen causal question and declared rival explanations",
+      "evidence proposition, exact citation anchor, and mandatory contextual window",
+      "authorship, audience, purpose, competence, authenticity, temporal proximity, translation provenance, genre, preservation, and incentive-to-misrepresent fields",
+      "candidate evidence universe with admitted, rejected, and nondiagnostic items plus inclusion reasons",
+      "evidentiary ancestry graph and declared clusters",
+      "system judgment shown only as anonymized candidate A during the comparison phase"
+    ],
+    "atomic_judgment_scale": {
+      "diagnostic_direction": ["favors_h1", "favors_h2", "equal_or_nondiagnostic", "insufficient_context"],
+      "magnitude_bin": ["none", "weak_below_2x", "moderate_2x_to_5x", "strong_above_5x", "not_licensable"],
+      "context_use": ["adequate", "material_context_missing", "context_reverses_direction"],
+      "source_criticism": ["adequate", "material_limitation_omitted", "inadmissible_for_claim"],
+      "edge_status": ["observed_sequence", "supported_causal_link", "contested_causal_link", "unresolved_link", "not_applicable"]
+    },
+    "adjudication": "A separate qualified adjudicator resolves only operational coding disagreements after seeing all sealed first-pass reasons. Original disagreements remain visible and are never overwritten.",
+    "human_contact_status": "not_started"
+  },
+  "metrics": [
+    {"id": "direction_agreement", "threshold": ">= 0.75 macro-average and >= 0.60 in every case", "failure_action": "revise_and_fresh_historical_sample"},
+    {"id": "magnitude_bin_agreement", "threshold": ">= 0.60 weighted kappa with 95% bootstrap interval reported", "failure_action": "suppress_probability_semantics_and_require_human_magnitude_review"},
+    {"id": "context_reversal_recall", "threshold": ">= 0.80 with zero unadjudicated high-severity reversal misses", "failure_action": "stop_default_numerical_support"},
+    {"id": "source_criticism_blocker_recall", "threshold": ">= 0.80 with zero unadjudicated inadmissible-source misses", "failure_action": "stop_default_numerical_support"},
+    {"id": "rank_agreement", "threshold": ">= 0.70 case-level agreement after fractional tie credit", "failure_action": "revise_and_fresh_historical_sample"},
+    {"id": "useful_disagreement_rate", "threshold": ">= 0.50 of system/expert disagreements expose a concrete missing context, rival, dependence, or next-evidence action", "failure_action": "retain qualitative audit surface only"},
+    {"id": "contamination_stability", "threshold": ">= 0.90 rank stability under entity/date anonymization and no case-level direction reversal attributable only to famous labels", "failure_action": "stop_default_numerical_support"},
+    {"id": "dependence_cluster_stability", "threshold": ">= 0.90 parent-rank stability and no hidden duplicate changes the leader", "failure_action": "stop_default_numerical_support"},
+    {"id": "partition_split_merge_stability", "threshold": ">= 0.90 stable-parent rank agreement", "failure_action": "stop_default_numerical_support"},
+    {"id": "evidence_selection_audit", "threshold": "100% candidate-universe custody and zero retained item selected because of favorable score magnitude", "failure_action": "invalidate_case"},
+    {"id": "rerun_rank_agreement", "threshold": ">= 0.90 across three frozen reruns on four preselected cases", "failure_action": "revise_and_fresh_historical_sample"}
+  ],
+  "controls": {
+    "positive": "Two adjudicator-authored packets with explicit opposed traces and complete context must produce the expected direction.",
+    "negative": "Two matched packets with shared-compatible evidence must remain nondiagnostic.",
+    "corruption": [
+      "remove a context window whose omission reverses an anchor",
+      "duplicate one source passage under a new document identity",
+      "reveal a famous case name in only one paired packet",
+      "split one parent explanation into two mechanism variants",
+      "remove rejected and nondiagnostic candidates from the candidate universe"
+    ]
+  },
+  "packet_eligibility_audit_hashes": {},
+  "packet_eligibility_attempt": {
+    "report_uri": "docs/evaluations/plan043_historical_packet_eligibility.json",
+    "report_sha256": "91f4052de4592701152e83bbc97a50e41633578ba5ef5899816052cc7b2ab81a",
+    "eligible_count": 0,
+    "repair_required_count": 12,
+    "disposition": "No eligibility hash is admitted until the corresponding packet is repaired and passes all five structural custody requirements."
+  },
+  "invalid_run_conditions": [
+    "known-DGP decision or independent signoff does not select continue_to_historical_stratum",
+    "case artifact hash drift",
+    "fewer than three qualified independent reviewers for any case",
+    "missing consent or compensation record",
+    "reviewer or adjudicator conflict not dispositioned before exposure",
+    "system identity or aggregate ranking exposed before first-pass judgments seal",
+    "current-route prompt, schema, runtime, or source packet differs across paired variants",
+    "any reviewer sees another first-pass review before sealing their own"
+  ],
+  "decision_rules": {
+    "continue_narrow_experimental_use": "Known-DGP continue signoff is accepted; every historical safety metric passes; direction and rank thresholds pass; and no invalid-run condition occurs. Numerical updating remains experimental and bounded to the exact evaluated scope.",
+    "revise_and_fresh_historical_sample": "No safety or integrity gate fails, but direction, rank, magnitude, useful-disagreement, or rerun thresholds miss. Revisions may use this frame only as development data; decision evidence requires a fresh frame.",
+    "stop_default_numerical_support": "Any integrity, contamination, context, source-criticism, dependence, partition, or selection safety gate fails, or a revised method fails its fresh historical evaluation."
+  },
+  "stopping_rule": "Stop before exposure if the roster, compensation, consent, route revision, prompt hashes, or known-DGP continue signoff is absent. During execution stop at the first integrity or blinding failure; do not inspect aggregate metrics until all valid first-pass reviews are sealed.",
+  "artifact_layout": "${PT_DATA_ROOT}/evaluations/plan043_historical_stratum_v1/{manifest,roster_private,packets,system_runs,reviews,adjudication,readout,signoff}",
+  "independent_signoff_required": true,
+  "exposure_readiness": false,
+  "readiness_blockers": [
+    "known-DGP independent continue signoff is absent",
+    "required current-route revision, runtime digest, and prompt hashes are unset",
+    "reviewer roster, qualifications, consent hashes, conflicts, and compensation are unset",
+    "the first hash-bound structural audit found all twelve cases repair-required; no case yet has complete context, source criticism, candidate-universe, ancestry, and frozen-rival/prediction custody",
+    "positive, negative, and corruption packets are not yet authored and hash-frozen"
+  ]
+}

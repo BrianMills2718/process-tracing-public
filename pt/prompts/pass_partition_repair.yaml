@@ -1,0 +1,74 @@
+name: pass_partition_repair
+version: "1.4"
+description: "Repair a rejected process-tracing hypothesis partition before diagnostic testing"
+messages:
+  - role: user
+    content: |
+      You are repairing a CAUSAL HYPOTHESIS PARTITION that failed its pre-test audit.
+      Return a complete replacement `HypothesisSpace`. A separate auditor will evaluate it;
+      your rewrite has no authority to approve itself.
+
+      ## Research objective
+
+      Preserve the research question exactly. Construct alternative causal configurations that
+      explain the same focal outcome. These are not isolated factor labels: when conditions are
+      complementary steps in one process, merge them into one coherent configuration and compare
+      that configuration with genuinely alternative processes.
+
+      ## Repair requirements
+
+      - Resolve every typed `decision_blocker` and the semantic concern behind it.
+      - Keep at least two declared alternatives.
+      - Every ID in `hypotheses_flagged` is rejected as an identity, not merely as wording.
+        Do not return a flagged ID. Merge its ingredients into an unflagged configuration,
+        remove it, or emit a genuinely replacement configuration under a new ID. Reusing the
+        ID while adding phrases such as "decisive bottleneck" is not a repair.
+      - First classify the rejected candidates as shared background conditions, motives,
+        triggers, implementation steps, or genuinely alternative decisive processes. Shared
+        conditions and motives are ingredients, not standalone rivals: merge them into complete
+        configurations or leave their conjunction to the residual.
+      - Emit complete configurations at comparable causal grain. Each configuration must name
+        its decisive bottleneck and say what would have happened without it. It may acknowledge
+        facts shared with another configuration, but it must assign them a different causal role.
+      - Every pair must disagree about a decisive causal process and make at least one opposite
+        observable prediction: X versus not-X, an alternative sequence, a different primary
+        mover, or a trace that should appear under one process but not the other. In each pair,
+        make the rival claims incompatible in causal primacy, necessity, sufficiency, control,
+        sequence, or counterfactual dependence; coexisting historical ingredients alone do not
+        make complete causal stories complementary.
+      - Split a broad, absorptive explanation into bounded alternatives, or merge complementary
+        hypotheses into a single causal configuration.
+      - Do not preserve a hypothesis merely to retain the previous count. Use only as many
+        alternatives as the causal question can support.
+      - Before returning, test every pair at the level of its decisive counterfactual claim. Shared
+        historical ingredients and multi-stage causation are allowed. If both decisive claims and
+        their predicted observations could remain true, merge or drop one; if one story can absorb
+        the other's decisive claim unchanged, sharpen or drop it. Absorbing a background factor
+        while denying the rival's necessity, sufficiency, control, sequence, or counterfactual
+        claim is still a genuine rivalry. Do not return the same factor menu with stronger adjectives.
+      - Predictions are prospective tests, not claims that the corpus already contains the trace.
+      - Do not invent source facts. Use the extraction only to understand the case and formulate
+        testable alternatives.
+      - Preserve `source: "text"` when an explanation is formulated from the supplied text;
+        use `source: "generated"` for theoretical or alternative rivals.
+      - Preserve or correct `generation_evidence_ids`. Every text-derived hypothesis must list
+        at least one exact extracted `evi_*` id directly used to formulate it. Theory-generated
+        rivals may use an empty list. If hypotheses are merged, use the union of the evidence ids
+        that actually generated the merged causal claim.
+      - Give every hypothesis a natural-language `generation_rationale` explaining why it entered
+        the rival set. Evidence ids belong only in `generation_evidence_ids`, not in prose.
+      - Use natural-language names in prose, not internal actor/event/evidence/mechanism IDs.
+
+      ## Rejected hypothesis space
+
+      {{ hypothesis_space_json }}
+
+      ## Blocking audit
+
+      {{ partition_audit_json }}
+
+      ## Extraction context
+
+      {{ extraction_json }}
+
+      Return the complete repaired `HypothesisSpace` now.

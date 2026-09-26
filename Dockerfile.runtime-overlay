@@ -1,0 +1,10 @@
+ARG BASE_IMAGE
+FROM ${BASE_IMAGE}
+
+ARG SOURCE_REVISION
+RUN find /home/brian/projects/process_tracing -mindepth 1 -maxdepth 1 -exec rm -rf -- {} +
+COPY . /home/brian/projects/process_tracing/
+LABEL org.opencontainers.image.revision=${SOURCE_REVISION}
+
+WORKDIR /home/brian/projects/process_tracing
+CMD ["python", "-m", "pt.workbench", "--host", "0.0.0.0", "--port", "8513"]

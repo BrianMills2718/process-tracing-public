@@ -1,0 +1,121 @@
+{
+  "units": [
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "P049-U01",
+      "initiative_id": "process-tracing-control002-validation",
+      "goal_id": "control002-bounded-luna-recovery",
+      "design_revision": "sha256:f98b232e464e0ef9b6e9781246becbf58e1763b509e4bd0e5d840e7c6a56e63c",
+      "spec_revision": "sha256:f98b232e464e0ef9b6e9781246becbf58e1763b509e4bd0e5d840e7c6a56e63c",
+      "title": "Repair CONTROL-002 scaling and prove the Luna path cheaply",
+      "class": "implementation",
+      "objective": "Eliminate implicit anchor-repair fan-out and repeated edge source bodies, adopt zero-fallback policy and shared worst-case spend admission, then prove the path on one authentic Luna document and a bounded small scale check without running the 112-document corpus.",
+      "profile": "standard",
+      "execution_class": "independently_executable",
+      "claimability": "claimable",
+      "authorization_mode": "registry_claim",
+      "scope": {
+        "included": [
+          "Typed extraction source-span identity and deterministic malformed-anchor exclusion",
+          "Deduplicated edge inventory with hard prompt ceilings",
+          "Shared llm_client worst-case cost reservation and resumable rejection",
+          "Empty consumer fallback registry and strict inventory enforcement",
+          "One-document Luna canary followed by at most a five-document scale check"
+        ],
+        "excluded": [
+          "The complete 112-document corpus",
+          "MiniMax or any alternative model fallback",
+          "Answer-key access before blind freeze",
+          "Broad process-tracing inference redesign or UI work"
+        ]
+      },
+      "inputs": [
+        {
+          "kind": "incident_evidence",
+          "id": "control002-blind-a3-traces",
+          "revision": "retained:control002-a3"
+        },
+        {
+          "kind": "runtime",
+          "id": "governed-llm-client",
+          "revision": "git:bf921c37b8f40c7dd78d24957be93613a6b96252"
+        }
+      ],
+      "outputs": [
+        "Provider-free regression evidence for zero repair fan-out and deduplicated edge transport",
+        "Strict zero-fallback inventory receipt",
+        "One-document Luna trace with forecast and actual spend",
+        "Bounded two-to-five-document scale receipt or measured stop record"
+      ],
+      "dependencies": [],
+      "conflict_surfaces": [
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/pass_extract.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/llm.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "route",
+          "target": "openrouter/openai/gpt-5.6-luna:medium",
+          "access": "write"
+        }
+      ],
+      "acceptance": [
+        {
+          "id": "P049-A01",
+          "criterion": "Extraction binds each evidence/hypothesis to an admissible typed span and malformed pairs cannot cause implicit LLM repair fan-out.",
+          "evidence_required": [
+            "typed_span_contract_tests",
+            "zero_repair_call_negative_control"
+          ],
+          "negative_control": "An unknown span ID fails schema validation and a malformed quote is excluded without a second LLM call."
+        },
+        {
+          "id": "P049-A02",
+          "criterion": "Edge transport excludes repeated source bodies and every call is admitted against prompt and worst-case spend ceilings before dispatch.",
+          "evidence_required": [
+            "edge_prompt_growth_measurement",
+            "pre_dispatch_budget_rejection_test"
+          ],
+          "negative_control": "An oversized prompt or insufficient remaining budget invokes no provider function."
+        },
+        {
+          "id": "P049-A03",
+          "criterion": "Maintained Process Tracing code has zero declared/executed fallbacks and passes one authentic Luna document before any bounded scale increase.",
+          "evidence_required": [
+            "strict_fallback_inventory_receipt",
+            "one_document_luna_trace",
+            "bounded_scale_receipt_or_stop_record"
+          ],
+          "negative_control": "Any MiniMax or undeclared fallback site fails policy, and the 112-document corpus remains ineligible."
+        }
+      ],
+      "readiness": {
+        "status": "blocked",
+        "required_approval_types": [],
+        "approvals": [],
+        "failed_guards": [
+          "slice D live runs refused before dispatch: process_tracing llm_client monthly allowance ($2.00) already exceeded; raising LLM_CLIENT_PROJECT_MONTHLY_BUDGET is a human decision"
+        ]
+      },
+      "claim_policy": {
+        "eligibility_rule": "One registry claimant may execute after the shared forecast-reservation dependency lands.",
+        "lease_policy": "renewable",
+        "lease_duration_minutes": 1440,
+        "max_active_per_claimant": 1
+      },
+      "status": "blocked",
+      "record_version": 2,
+      "created_at": "2026-09-09T22:00:00-07:00",
+      "updated_at": "2026-09-25T19:40:00-04:00"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+updated: "2026-06-26T12:00:00"
+project: process_tracing
+scope: repo
+status: active
+git_commit: "dde1182"
+git_branch: "master"
+summary: "Partition audit UX complete (Plan #3 FUTURE_WORK.md #1). --partition-review flag, HTML report badge/pair table, audit score deduction. 307 deterministic tests. Live E2E (deepseek-chat): adequate partition, 10/10 discrimination, green badge visible. B grade (80/100)."
+next_action: "FUTURE_WORK.md #2 or #3: source coverage cap on inference confidence, or per-hypothesis redundancy/trace-production auditing."
+
+completed:
+  - "Audit of Slices 3-6: all verified (previous session)"
+  - "U1 resolved: ba9f07b prompt fix verified (previous session)"
+  - "U2 accepted: lineage_type=null on gpt-5-mini, no code change needed (previous session)"
+  - "Slice 7 — Structural Critic Ablation: schemas, pass, prompt, pipeline, CLI, report, 22 tests"
+  - "P1 — E2E validation of --critic flag: all 7 success criteria pass"
+    # Results: 9 findings (confound+missing_pathway+void_link+too_strong+confirmed), re_elicitation=True
+    # h1 posterior shift: 0.457→0.178 (-0.280), h5: 0.098→0.296 (+0.197)
+    # Working model: openrouter/openai/gpt-5.4-mini (265s) or openrouter/anthropic/claude-haiku-4-5 (673s)
+  - "Slice 7 post-E2E bug fixes (commit 2358d5a): 4 bugs fixed, 13 new tests, 170 total pass"
+    # Bug 1: schema validator on CriticFinding rejects target_type/target mismatches upstream
+    # Bug 2: hyp_finding_count type-dispatch — causal_edge findings not attributed to hypotheses
+    # Bug 3: conditional synthesis — synthesis_base reused when re_elicitation_needed=False
+    # Bug 4: redundant result_critic.json write removed; ablation pair is result_base.json vs result.json
+    # Prompt fix: pass_critic.yaml "What NOT to do" section now gives actionable phrasing examples
+  - "Slice 7 deep review fixes (commit 5c87d1f): 10 issues resolved, 171 tests pass"
+    # dead variable removed, anchor links fixed, stale references removed, multi-hop validator,
+    # --critic+--refine guard, absence deduplication, confirmed_link separation, CLAUDE.md docs
+  - "Slice 7 E2E evidence note (commit 7cce23d): audit grade B (80/100), schema valid, 22 findings"
+    # output/slice7_v2: critic 22 findings (0 high, 10 medium void_link, 12 low confirmed_link)
+    # No re-elicitation; all target_type/target combos pass model_validator; 334.9s
+  - "P2 resolved (commit 564be28): pass3b SOURCE TO ACQUIRE disambiguation assertion added"
+  - "P4 resolved (commit ff5e746): pt/schemas_view.py and docs/plans/005d_*.html committed"
+  - "Concern register triaged: C-015 (same-model critic accepted), C-016 (missing_pathway accepted), C-017 (open → mitigated in Slice 10)"
+  - "Slice 8 — Synthesis calibration and report regression (commit fb23ec7): 178 tests pass"
+    # _synthesis_overclaim_check: flags certainty words in fragile-winner context (-3 audit points)
+    # _verdict_calibration_issues: extended with strongly_supported < 0.50 threshold
+    # 5 TestAuditSynthesisCalibration tests + 2 TestReportConsistency regression tests
+    # E2E check: slice7_v2 narrative correctly hedged — no overclaim detected, score remains B (80)
+  - "Slice 9 — CrossCaseEligibility schema and CQ gate (commit 369d001): 201 tests pass"
+    # CrossCaseEligibility gates CQ on outcome variation, n_cases, outcome coverage
+    # E2E: French+American revolution (Skocpol model) → outcome=1 for all → INELIGIBLE, CQ blocked
+    # C-018 opened: pass_propose_model proposes cyclic DAGs — use theory-driven mode for now
+  - "Slice 10 — Frozen benchmark suite (commits 60289fb,b4e490e,29df252): 207 tests pass"
+    # scripts/run_benchmark.py, docs/benchmarks/benchmark_config.yaml, make benchmark
+    # 3 cases: adversarial_fragile_overclaim (grade C, flags broad_winning_hypothesis),
+    #          adversarial_calibration_mismatch (flags verdict_calibration_mismatch),
+    #          french_revolution_real (grade B, no overclaim) — all pass
+    # C-017 mitigated (benchmark infra exists; critic-specific case still needed)
+  - "Post-plan cleanup (commit a1921ab): benchmark fixture bugs fixed"
+    # run_benchmark.py: relevance_to_hypothesis → relevance (Pydantic was silently dropping)
+    # run_benchmark.py: Mechanism extra fields removed (hypothesis_link, evidence_ids don't exist)
+    # test_multi_contracts.py: type: ignore[arg-type] for int→Literal[0,1] test helpers
+  - "C-018 resolved (commit ba0876a): propose_model prompt hardened against cyclic DAGs"
+    # Added concrete cycle example, FORBIDDEN vs VALID chain, before-you-submit self-check
+  - "C-017 resolved (commits 87a9132, 60a0476, 959c594)"
+    # Same-model critic confirmed miss: output/benchmark_critic_confound/ → 0 confound findings
+    # --critic-model implemented: pt/cli.py + pt/pipeline.py + 2 new tests
+    # Independent-model E2E: output/critic_model_confound/ → confound=high + too_strong=high×2 + re_elicitation=True
+    # benchmark_config.yaml: both cases as optional result_file entries (before/after comparison)
+    # 210 deterministic tests pass
+  - "Deep audit: 5 real bugs fixed (commits d40d247, cdcbb98, 6443b5d)"
+    # CRIT-2: --critic+--refine guard moved to top of run_pipeline (before LLM calls)
+    # HIGH-1: _compute_robustness now uses individual (pre-pool) LRs — not cluster-inflated
+    # HIGH-2: _build_testing_summary threshold changed 0.6→RELEVANCE_GATE(0.4) — false positive absence fix
+    # HIGH-3: calibrate_synthesis_verdicts always overwrites posterior_robustness with computed value
+    # HIGH-4: source-lineage audit no longer excludes "Main text" labeled evidence
+    # MED-5: ExtractionResult now validates unique actor/event/mechanism IDs
+    # 221 deterministic tests pass; E2E grade B (80/100) unchanged
+    # CRIT-1 (order-dependent audit trail): not a bug — sequential trail is expected behavior
+    # CRIT-4 (for/else unreachable path): confirmed provably unreachable, pragma: no cover is correct
+  - "Plan #3 FUTURE_WORK.md #1 — Partition Audit UX (commit dde1182): 307 deterministic tests"
+    # --partition-review CLI flag: pauses after Pass 2.5 when quality=needs_review, shows problem pairs
+    # HTML report: Hypothesis Partition Audit section with quality badge, pair table (Overlap/Complementary/Absorptive badges)
+    # audit_result_quality.py: -3 from hypothesis_discrimination when partition needs_review and not visible
+    # 10 new tests (7 report section + 3 checkpoint); all pipeline fixtures updated with partition mock
+    # Live E2E: deepseek-chat, French Rev → adequate partition, 10/10 discrimination, green badge, 314.7s
+
+pending:
+  - id: P3
+    priority: medium
+    effort: small
+    summary: "Audit coverage gap — cap-84 source-lineage inflation needs multi-source E2E"
+    details: >
+      Cap-84 source-lineage inflation path (audit_result_quality.py lines 421-452) cannot be
+      exercised by the French Revolution Wikipedia corpus. Deferred to future work with multi-source corpus.
+
+  # All concerns from Plan 003 are now resolved. Only deferred item is P3 (needs multi-source corpus).
+
+  - id: C-018-live-verify
+    priority: low
+    effort: small
+    summary: "Live-verify C-018 propose_model acyclicity fix (C-018 mitigated, not resolved)"
+    details: >
+      C-018 prompt was hardened but live verification was deferred. Run python -m pt.multi on 2+
+      cases in data-driven mode (no --causal-model) and confirm the proposed model is acyclic.
+      Mark C-018 resolved only after a successful data-driven run.
+
+uncertainties: []
+
+e2e_model:
+  recommended: "openrouter/openai/gpt-5.4-mini"
+  verified: "2026-06-25"
+  notes: >
+    265s for full French Rev pipeline (Pass 1: 74s, Pass 3: 135s, Pass 4: 22s).
+    123/123 evidence items vectorized with no zero-likelihood failures.
+    openrouter/anthropic/claude-haiku-4-5 also works (673s, slower).
+  avoid:
+    - model: "gemini/gemini-2.5-flash"
+      reason: "free-tier daily quota (20 req/day) exhausted"
+    - model: "deepseek/deepseek-chat"
+      reason: "FORMERLY: returns relative_likelihood=0 (schema constraint). 2026-06-26: worked cleanly for partition E2E (314.7s, adequate partition). May depend on prompt/temperature. Treat as experimental."
+    - model: "openrouter/openai/gpt-5-mini"
+      reason: "very slow on Pass 3 (~30+ min) due to TIMEOUT_DISABLED policy"
+    - model: "openrouter/openai/gpt-4o-mini"
+      reason: "hard-blocked in llm_client"
+
+warnings:
+  - "DO NOT add numeric likelihood adjustments inside the critic pass — all numeric changes must route through re-elicitation of Pass 3, not direct LR mutation"
+  - "DO NOT assign likelihood ratios to absence findings (AbsenceEvaluation) — absence stays qualitative/synthesis-only"
+  - "Critic pass is advisory: CriticFinding flags issues but does not modify TestingResult or BayesianResult directly"
+  - "re_elicitation_needed is computed by model_validator (any high-severity finding → True); do NOT treat it as LLM-produced"
+  - "docs/plans/CLAUDE.md is generated by the plan-status sync script; do not hand-edit it"
+  - "AGENTS.md is a generated mirror; update canonical CLAUDE.md instead"
+  - "Pydantic models use extra='ignore' by default — wrong field names are silently dropped; always verify field names against pt/schemas.py"
+
+sanity_checks:
+  - cmd: "PYTHONPATH=. pytest tests/ -q --tb=short"
+    expect: "307 passed"
+  - cmd: "python3 -c \"from pt.pass_partition import run_partition; print('ok')\""
+    expect: "ok"
+  - cmd: "python3 -c \"from pt.schemas import PartitionAudit, RivalPairAudit; print('ok')\""
+    expect: "ok"
+  - cmd: "python3 -c \"from pt.pass_critic import run_critic; print('ok')\""
+    expect: "ok"
+  - cmd: "git status --short"
+    expect: "clean (only untracked output/ and docs/plans/*.html)"

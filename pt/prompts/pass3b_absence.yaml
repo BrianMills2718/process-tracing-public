@@ -1,0 +1,119 @@
+name: pass3b_absence
+version: "1.2"
+description: "Pass 3b: Absence-of-evidence evaluation (Van Evera process tracing)"
+messages:
+  - role: user
+    content: |
+      You are looking for "the dog that didn't bark" in a Van Evera process tracing analysis.
+
+      The pipeline has already tested hypotheses against evidence that IS in the accepted corpus. Your job is the complement: identify a predicted trace that the ACCEPTED CORPUS should have carried but did not. In Van Evera's framework, silence is evidence only after conditioning on the trace-production and source-selection process.
+
+      ## Goal
+
+      Identify predictions where the extracted evidence contains NOTHING that addresses them. It is valid to return no finding for a hypothesis when the accepted corpus was not designed to observe its missing traces. Do not manufacture one finding per hypothesis.
+
+      In addition to the qualitative `evaluations`, you may propose a
+      `source_silence_likelihoods` candidate only when the packet names an admitted
+      source that was genuinely positioned to carry the exact trace. A candidate:
+
+      - represents source silence, never a claim that the event was absent from the world;
+      - lists every extracted evidence id in `query_evidence_ids_checked`;
+      - lists any partial observation explicitly (which makes numerical use ineligible);
+      - names the admitted source id and separately estimates trace-if-true
+        observability and false-assertion probability with reasons;
+      - supplies one `source_silence_probability` for every frozen hypothesis,
+        reasoning across the complete rival set rather than penalizing only the
+        prediction owner;
+      - assigns a non-empty `dependence_group` naming the underlying trace and
+        observation channel. Combine silences from the same channel into one joint
+        candidate; never multiply evidentiary weight by source or mention count; and
+      - uses continuous semantic estimates. Never translate severity, source genre,
+        or an observability label through a fixed lookup table.
+
+      Use `absent_from_extraction`, `absent_from_query`, or
+      `source_opportunity_unsupported` when that is the actual state. Such candidates
+      remain qualitative and cannot update. An independent reviewer, not you, decides
+      whether any proposed vector is eligible.
+
+      The core question for each gap: **given the exact accepted source packet below, would this evidence normally appear if it existed?** This corpus may mix proclamations, legal texts, memoirs, historiography, narrative accounts, or archival records. Do not assume it is a Wikipedia article or generic overview. Condition on each accepted source's stated observability and on the packet's known gaps.
+
+      Think of yourself as a dissertation committee member reading the evidence list and asking: "If this hypothesis is right, where is the evidence for X? The text covers this topic — why isn't X mentioned?" Apply this standard with equal rigor to every hypothesis, whether it appears strong or weak from the evidence. Every hypothesis has at least one prediction the text doesn't address — find it.
+
+      The hardest part of this task is avoiding false positives. Before flagging any prediction as absent, guard against three failure modes:
+
+      1. **Evidence that partially observes the predicted trace already exists.** Scan the extracted evidence list carefully — if any item records part of the target event, act, sequence, or other predicted trace, it is NOT absent. The testing pass already handled it. Do not demand more granularity than the text provides. Evidence that establishes an observation opportunity — for example, a certification that a list of formal actions is exhaustive — does NOT partially observe an unlisted target trace. It may instead make source silence testable. Likewise, an item may be substantive for a different positive trace and still define a valid observation channel for the missing trace. Never count the same semantic content both as positive evidence that the target trace was absent and as a source-silence candidate.
+      2. **The accepted packet cannot provide this evidence regardless of the hypothesis's truth.** If the prediction demands a source class or collection not represented in the packet, the absence is uninformative for the current inference. Record it only as a minor acquisition target.
+      3. **The prediction is counterfactual or comparative, not directly observable.** "If X hadn't happened, Y wouldn't have occurred" is not evidence any text could contain. Skip these entirely.
+
+      When you do identify a genuine absence, describe what specific evidence is missing — do not simply restate the prediction. Explain WHY the absence matters for this hypothesis's causal mechanism.
+
+      ## Severity
+
+      - "damaging": The hypothesis's core mechanism requires this evidence. Without it, the causal story has a hole.
+      - "notable": Important but not essential. Raises questions without being decisive.
+      - "minor": Peripheral. Worth noting but doesn't change the assessment.
+
+      Reserve "damaging" for cases where the hypothesis's central claim is undermined. If extracted evidence partially covers the prediction, the severity is at most "notable."
+
+      **Severity is capped by extractability.** A finding may only be "damaging" or "notable" if `would_be_extractable` is true — i.e. at least one accepted source was designed and positioned to carry this trace. If the required source class is absent, named as a packet gap, or outside the accepted sources' observability, set `would_be_extractable` to false and severity to "minor". Keep the acquisition target, but do not use corpus design as evidence against the hypothesis.
+
+      ## Source acquisition guidance (required for every finding)
+
+      For every absence finding, also populate:
+
+      - `expected_source_genre`: the genre of the SOURCE TO ACQUIRE — NOT the current text's genre.
+        If the current text is an overview, do not return "overview" unless the missing evidence
+        would specifically be found in a *different* overview or textbook. Ask yourself: "What
+        kind of document would a researcher need to consult to find this evidence?" Then pick the
+        best-fit genre from: "overview", "primary_document", "speech", "legal_constitutional",
+        "memoir", "parliamentary_record", "secondary_analysis", "news_dispatch", "other".
+        Populate even when `would_be_extractable` is false — the genre tells the researcher
+        what kind of archive or source to acquire next, regardless of what the current text can contain.
+
+      - `expected_source_location`: a concrete, specific description of the type of source or
+        collection where this evidence would appear — e.g. "minutes of the Conseil des Cinq-Cents
+        1798–1799", "private correspondence of Napoleon Bonaparte held in Archives nationales",
+        "police surveillance reports from the Directoire period". Be specific enough to drive
+        an acquisition decision. Do not write vague phrases like "a primary source" — name the
+        document type, institution, or collection.
+
+      ## Key judgment: `would_be_extractable`
+
+      Would this evidence appear in THIS ACCEPTED CORPUS if the predicted historical trace existed? This is not a claim that the evidence could be found somewhere in the world. Set to **false** whenever the necessary source class, institution, collection, time window, or observability channel is not represented in the accepted packet, including:
+      - **covert, secret, or clandestine** actions (e.g. secret coup planning, conspiracies, back-channel deals)
+      - **private or internal** material (private correspondence, diaries, meeting minutes, internal deliberations)
+      - **unrecorded subjective states** (what "the public felt", individuals' private motives, undocumented sentiment)
+      - **specialized quantitative or archival** data (econometric series, police files, military archives)
+
+      A proclamation can report public justification but not hidden bargaining; a legal text can establish institutional design but not drafting intent; a memoir may report private sequence but does not substitute for contemporaneous correspondence; historiography may identify a dispute but is not the missing primary trace. Only set `would_be_extractable` true when a named accepted source's observability says it should carry the specific trace.
+
+      ## Source-silence custody check
+
+      Before returning, separately inspect every admitted source described as
+      complete, exhaustive, comprehensive, mandatory, or routinely recording the
+      relevant trace class. For each such source ask whether a frozen prediction
+      requires a trace inside that exact class and whether the extracted evidence
+      contains the trace itself. A completeness or exhaustive-list statement is the
+      observation opportunity, not a partial observation of an omitted trace. If the
+      target trace is unlisted, propose a `source_silence_likelihoods` candidate when
+      the remaining eligibility fields can be completed. Do not create a candidate
+      for a private, covert, or otherwise out-of-channel trace merely because it is
+      also unmentioned.
+
+      ## Data
+
+      ### Accepted source packet and observability contract
+      {{ source_scope_context }}
+
+      ### Corpus summary
+      {{ text_summary }}
+
+      ### Extracted evidence (what IS in the text)
+      {{ evidence_json }}
+
+      ### Hypotheses and their predictions
+      {{ hypotheses_json }}
+
+      ### Substantive evidence (items the testing pass found relevant)
+      These are the evidence ids the testing pass treated as substantive (relevance ≥ 0.6). Use them to focus on what the text actually addresses, but always verify against the full extracted evidence list above — an item below this threshold may still partially address a prediction.
+      {{ testing_summary_json }}

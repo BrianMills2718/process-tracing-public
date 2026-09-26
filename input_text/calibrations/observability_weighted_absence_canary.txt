@@ -1,0 +1,77 @@
+# Synthetic documentary canary: Norchester Water Committee
+
+This is a deliberately bounded fictional case for testing process-tracing
+methodology. It is not a claim about a real institution or event.
+
+## Source A — Certified complete minutes of the Norchester Water Committee, 14 March 1984
+
+The clerk certified this document as the complete official minutes of the
+committee's 14 March session. Under the committee's record rule, the minutes
+enumerate every motion, amendment, recorded vote, ruling by the chair, and
+adjournment made during the session. The certification covers the meeting from
+the opening roll call at 09:00 through adjournment at 11:47. Informal remarks
+made outside the room and private communications among members are outside the
+record rule and are not represented in this document.
+
+Present were Chair Mara Venn, members Elias Or, Jun Park, Salma Rhee, and Tomas
+Vale, clerk Ines Quill, and operations director Harlan Moss. All five committee
+members answered the roll call. The clerk read the agenda: reservoir pump
+maintenance, the quarterly supply forecast, and scheduling of the next regular
+session.
+
+Motion 1 was moved by Or and seconded by Park: authorize replacement bearings
+for Pump Three within the existing maintenance appropriation. Venn ruled the
+motion in order. The recorded vote was Venn aye, Or aye, Park aye, Rhee aye,
+Vale aye. Motion 1 carried five to zero.
+
+Motion 2 was moved by Rhee and seconded by Vale: postpone purchase of a second
+backup generator until the operations director supplied three written bids.
+Venn ruled the motion in order. The recorded vote was Venn aye, Or nay, Park
+aye, Rhee aye, Vale aye. Motion 2 carried four to one.
+
+Motion 3 was moved by Park and seconded by Or: request a revised quarterly
+supply forecast before the next regular session. Venn ruled the motion in
+order. The recorded vote was unanimous, and Motion 3 carried five to zero.
+
+The clerk then recorded a recess from 10:26 to 10:41. After the recess, Moss
+reported that the north intake gauge had failed overnight. He said the failure
+did not interrupt supply but prevented preparation of the revised forecast.
+Venn cited Standing Rule 12, which directs the chair to issue temporary
+operational instructions when a required gauge fails between regular planning
+cycles. She instructed Moss to keep Pump Three below eighty percent load and to
+publish twice-daily reservoir readings until the gauge was restored. The clerk
+recorded the instruction as a chair's ruling under the existing continuity
+rule.
+
+Motion 4 was moved by Vale and seconded by Rhee: adjourn and reconvene at the
+regularly scheduled session on 21 March. The recorded vote was unanimous.
+Motion 4 carried five to zero, and the meeting adjourned at 11:47. The clerk's
+certification states that Motions 1 through 4, their votes, the chair's Standing
+Rule 12 ruling, the recess, and the adjournment comprise the complete set of
+formal actions taken at the session.
+
+## Source B — Norchester Water Office public operations notice, 14 March 1984
+
+At 13:15 the Water Office issued Notice 84-17. It stated that the north intake
+gauge had failed and that Chair Mara Venn would exercise temporary operational
+direction under Standing Rule 12 until the gauge was restored. The notice
+ordered Pump Three to remain below eighty percent load, required reservoir
+readings at 08:00 and 20:00, and left all existing maintenance appropriations
+unchanged. It stated that the next regular committee session remained scheduled
+for 21 March.
+
+The notice described Standing Rule 12 as an already-adopted continuity rule for
+temporary instructions during instrument failure. It did not describe the
+14 March session's motion sequence or the members' votes. The notice was signed
+by Venn as chair and countersigned by Quill as clerk. A correction issued at
+16:00 changed one reservoir-reading unit from gallons to thousands of gallons
+but did not alter the temporary instructions, their legal basis, or their end
+condition.
+
+## Bounded outcome
+
+The outcome to explain is Venn's assumption of temporary operational direction
+on 14 March. The accepted corpus contains the complete formal meeting record and
+the public notice. It does not contain diaries, telephone records, private
+letters, off-record conversations, or evidence about the private motives of any
+participant.

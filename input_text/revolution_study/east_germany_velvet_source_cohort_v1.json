@@ -1,0 +1,332 @@
+{
+  "schema_version": "revolution-ncase-source-cohort-specification/v1",
+  "study_id": "revolution_ten_case_mvp_v1",
+  "cohort_id": "east_germany_velvet_source_cohort_v1",
+  "ncase_study_sha256": "06f06cdc541647206c9ef0da090a628e25a3deb82f919b00e1c6943960ee43b8",
+  "accepted_selection_sha256": "ccfa0e91b8a79180314b03bed26e444d7e1bb3972495b5962749fc53e9b86a47",
+  "frozen_at": "2026-08-14T05:30:00Z",
+  "expectation": {
+    "expectation_id": "external_coercion_and_negotiated_displacement",
+    "proposition": "Large coordinated mobilization is more likely to displace communist governing authority when domestic coercive institutions refrain from decisive repression and incumbent elites negotiate or defect; credible external military enforcement can instead restore incumbent control despite widespread challenge.",
+    "mechanism_candidates": [
+      "workplace or civic networks convert localized protest into nationally coordinated mobilization",
+      "domestic police, party, and military choices alter the incumbent capacity for repression",
+      "external coercive intervention restores authority when domestic control is insufficient",
+      "elite resignation and negotiation convert sustained mobilization into formal authority displacement"
+    ],
+    "rival_expectations": [
+      "economic grievance and policy reversal may explain mobilization without explaining authority displacement",
+      "Soviet strategic withdrawal may be sufficient for negotiated transition regardless of challenger organization",
+      "incumbent elite fragmentation may drive both coercive restraint and negotiation rather than result from mass pressure"
+    ],
+    "scope_conditions": [
+      "bounded national challenges inside Soviet-dominated communist states",
+      "explicit separation of domestic coercive cohesion from external military enforcement",
+      "case-local appraisal before any late-Cold-War diffusion comparison"
+    ],
+    "observable_contrast": "Trace mobilization, coercive orders and behavior, external involvement, elite response, and formal authority endpoints within each case; then compare restoration in East Germany with negotiated displacement in Czechoslovakia without treating the episodes as independent replications."
+  },
+  "shared_constructs": [
+    "nationally connected mass mobilization",
+    "domestic coercive cohesion and restraint",
+    "external coercive enforcement or nonintervention",
+    "elite defection, negotiation, and formal authority displacement",
+    "cross-border information and Soviet-bloc dependence"
+  ],
+  "shared_questions": [
+    "How did local protest become a broader challenge, and what evidence establishes its organizational and geographic reach?",
+    "What did domestic coercive institutions and Soviet authorities decide and do at pivotal moments?",
+    "Which sequence connects mobilization, coercive response or restraint, elite action, and the bounded authority endpoint?"
+  ],
+  "asymmetry_policy": "Compare constructs and causal sequences rather than equal document counts. East German evidence is shaped by repression, Soviet intervention, later archival opening, and divided-Germany observers; Czechoslovak evidence is unusually document-rich but concentrated in Prague, elite negotiation, retrospective editions, and post-1989 access. Preserve these source-regime differences.",
+  "stopping_policy": "Do not freeze either CaseTrace until all four source roles are represented or explicitly unavailable, pivotal propositions resolve to exact retained text plus contextual source criticism, coercive behavior and the formal endpoint are directly anchored, work-level dependence is recorded, and silence is not treated as absence.",
+  "non_claims": [
+    "This execution cohort is not a matched pair or an independent replication.",
+    "Soviet intervention in 1953 and Soviet nonintervention in 1989 are not interchangeable treatments.",
+    "Four represented roles do not establish archive completeness, equal observability, or source independence.",
+    "Candidate locators are not admitted evidence until exact passages and source criticism pass assessment.",
+    "The cohort cannot estimate an outcome effect, validate numerical likelihoods, or license a ten-case general theory."
+  ],
+  "cases": [
+    {
+      "case_id": "case_0924a7811344e3cedeeb",
+      "need_id": "gdr1953_mobilization_intervention_restoration",
+      "focal_need": {
+        "need_id": "gdr1953_mobilization_intervention_restoration",
+        "case_id": "case_0924a7811344e3cedeeb",
+        "priority": "high",
+        "source_class": "event_chronology",
+        "inferential_question": "What sequence connected work-norm protest, wider political demands, domestic coercive response, Soviet military intervention, and restoration of SED governing authority during and after 16-17 June 1953?",
+        "diagnostic_value": "The trace must distinguish the scale and political content of worker mobilization from the separate domestic and Soviet mechanisms that prevented durable authority displacement.",
+        "source_risks": [
+          "Cold War actors strategically framed the uprising as fascist provocation, popular revolution, or Western exploitation.",
+          "Berlin-centered records can obscure variation across workplaces and localities.",
+          "Later documentary editions may reproduce the same party, Soviet, police, or witness records."
+        ],
+        "stop_when": "All four roles are assessed, worker demands and Soviet intervention have exact anchors, the endpoint is bounded beyond immediate street clearance, and domestic versus external coercion remains distinguishable."
+      },
+      "expected_trace_production": [
+        "GDR government claims about work norms, provocation, punishment, and restored order.",
+        "Worker resolutions or strike records stating demands and intended collective action.",
+        "Soviet or foreign reporting on geographic spread, military deployment, and uncertainty.",
+        "Archival scholarship reconstructing mobilization, intervention, repression, and restoration."
+      ],
+      "inclusion_rules": [
+        "Retain direct locators bearing on worker demands, coercive decisions or behavior, Soviet intervention, and the bounded authority endpoint.",
+        "Admit only after producer, audience, purpose, access, temporal proximity, translation, edition, and documentary ancestry are explicit."
+      ],
+      "exclusion_rules": [
+        "Do not admit Wikipedia or modern commemorative claims without an exact underlying record.",
+        "Do not infer national uniformity, Western control, or domestic coercive loyalty from one city or one official statement."
+      ],
+      "candidate_sources": [
+        {
+          "source_id": "gdr1953_government_statement",
+          "case_id": "case_0924a7811344e3cedeeb",
+          "need_id": "gdr1953_mobilization_intervention_restoration",
+          "work_id": "gdr1953_work_government_statement",
+          "title": "Statement by the Government of the GDR",
+          "author_or_originator": "Government of the German Democratic Republic under Otto Grotewohl",
+          "publisher": "German History in Documents and Images",
+          "publication_date": "1953-06-17; documentary reproduction current",
+          "language": "English translation from German",
+          "source_role": "incumbent_official",
+          "source_genre": "government proclamation reproduced by a scholarly documentary project",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://germanhistorydocs.org/en/occupation-and-the-emergence-of-two-states-1945-1961/statement-by-the-government-of-the-gdr-june-17-1953",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "GDR government statement June 17 1953 full text",
+          "discovery_result_url": "https://germanhistorydocs.org/en/occupation-and-the-emergence-of-two-states-1945-1961/statement-by-the-government-of-the-gdr-june-17-1953",
+          "access_and_license": "Public scholarly documentary page retained for research citation under site and underlying edition terms.",
+          "translation_lineage": "English documentary translation of a Neues Deutschland statement reprinted in Beate Ruhm von Oppen's 1955 collection; German original is linked by the project.",
+          "expected_trace_production": "The incumbent's contemporaneous attribution of unrest, withdrawal claim on work norms, threat of punishment, and demand for restored order.",
+          "known_pre_acquisition_limits": [
+            "The statement is strategic public communication and cannot establish who organized the uprising.",
+            "Formal order-restoration claims do not prove effective control or domestic coercive cohesion."
+          ]
+        },
+        {
+          "source_id": "gdr1953_workers_resolution",
+          "case_id": "case_0924a7811344e3cedeeb",
+          "need_id": "gdr1953_mobilization_intervention_restoration",
+          "work_id": "gdr1953_work_ruedersdorf_resolution",
+          "title": "Resolution of a Factory in Rüdersdorf",
+          "author_or_originator": "Workers at a Rüdersdorf enterprise",
+          "publisher": "Haus der Geschichte LeMO documentary collection",
+          "publication_date": "1953-06-17; digital reproduction current",
+          "language": "German",
+          "source_role": "challenger_participant",
+          "source_genre": "workplace resolution preserved as a museum document",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://www.hdg.de/lemo/bestand/objekt/dokument-resolution-ruedersdorf.html",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "Rüdersdorf workers resolution June 17 1953 document",
+          "discovery_result_url": "https://www.hdg.de/lemo/bestand/objekt/dokument-resolution-ruedersdorf.html",
+          "access_and_license": "Public German museum catalog and document image; retained for research citation subject to museum rights.",
+          "translation_lineage": "German original; any English rendering must be marked as analyst or model translation and checked against the image.",
+          "expected_trace_production": "A workplace-level participant statement of demands and collective political intent outside the government's framing.",
+          "known_pre_acquisition_limits": [
+            "One workplace resolution cannot establish national representativeness or centralized coordination.",
+            "Image quality and German-language transcription may limit exact anchoring."
+          ]
+        },
+        {
+          "source_id": "gdr1953_soviet_reports",
+          "case_id": "case_0924a7811344e3cedeeb",
+          "need_id": "gdr1953_mobilization_intervention_restoration",
+          "work_id": "gdr1953_work_ostermann_documents",
+          "title": "New Documents on the East German Uprising of 1953",
+          "author_or_originator": "Christian F. Ostermann, presenting Soviet and SED archival reports",
+          "publisher": "Cold War International History Project Bulletin",
+          "publication_date": "1994 archival publication of June-July 1953 records",
+          "language": "English translations from Russian and German",
+          "source_role": "external_observer",
+          "source_genre": "edited Soviet and East German official reports with scholarly introduction",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://www.wilsoncenter.org/sites/default/files/media/documents/publication/ACF1B1.pdf",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "Ostermann new documents East German uprising 1953 Soviet reports PDF",
+          "discovery_result_url": "https://www.wilsoncenter.org/sites/default/files/media/documents/publication/ACF1B1.pdf",
+          "access_and_license": "Public research-center PDF retained for research citation under publication terms.",
+          "translation_lineage": "English translations of Russian Foreign Ministry and SED archival documents selected and contextualized by Ostermann.",
+          "expected_trace_production": "Soviet and party reporting on spread, intervention, attribution, casualties, and restoration from actors outside the challenger movement.",
+          "known_pre_acquisition_limits": [
+            "Soviet officials were interveners, not neutral observers, and their reports served superiors.",
+            "The edited selection and commentary share documentary ancestry with the scholarly candidate."
+          ]
+        },
+        {
+          "source_id": "gdr1953_bundesarchiv_edition",
+          "case_id": "case_0924a7811344e3cedeeb",
+          "need_id": "gdr1953_mobilization_intervention_restoration",
+          "work_id": "gdr1953_work_bundesarchiv_edition",
+          "title": "Der 17. Juni 1953: Berichte über den Volksaufstand aus Ostberlin und Bonn",
+          "author_or_originator": "Ronny Heidenreich, editor, Bundesarchiv and Stasi Records Archive",
+          "publisher": "German Federal Archives",
+          "publication_date": "2023",
+          "language": "German",
+          "source_role": "scholarly_historiography",
+          "source_genre": "archival documentary edition with scholarly apparatus",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://www.bundesarchiv.de/publikationen/publikation/der-17-juni-1953/",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "Bundesarchiv Der 17 Juni 1953 PDF documents",
+          "discovery_result_url": "https://www.bundesarchiv.de/publikationen/publikation/der-17-juni-1953/",
+          "access_and_license": "Public federal archive publication page with downloadable volumes, retained under archive terms.",
+          "translation_lineage": "German archival edition; records in other languages may be translated by the editors and must retain their stated provenance.",
+          "expected_trace_production": "Source-critical reconstruction across party, police, workplace, refugee, and West German records with geographic breadth.",
+          "known_pre_acquisition_limits": [
+            "A documentary edition selects records and does not itself make every causal inference explicit.",
+            "Underlying records may duplicate the other candidates and must be pooled by work and provenance."
+          ]
+        }
+      ],
+      "source_role_dispositions": [
+        {"source_role": "incumbent_official", "disposition": "candidate_supplied", "source_ids": ["gdr1953_government_statement"], "rationale": "The GDR proclamation directly represents incumbent framing and intended order restoration."},
+        {"source_role": "challenger_participant", "disposition": "candidate_supplied", "source_ids": ["gdr1953_workers_resolution"], "rationale": "The Rüdersdorf resolution preserves a worker-produced statement of demands."},
+        {"source_role": "external_observer", "disposition": "candidate_supplied", "source_ids": ["gdr1953_soviet_reports"], "rationale": "Soviet reports represent an external intervener-observer standpoint with explicit interests."},
+        {"source_role": "scholarly_historiography", "disposition": "candidate_supplied", "source_ids": ["gdr1953_bundesarchiv_edition"], "rationale": "The federal archival edition supplies systematic source criticism and wider documentary coverage."}
+      ]
+    },
+    {
+      "case_id": "case_414625cdf018aed83266",
+      "need_id": "cz1989_mobilization_restraint_displacement",
+      "focal_need": {
+        "need_id": "cz1989_mobilization_restraint_displacement",
+        "case_id": "case_414625cdf018aed83266",
+        "priority": "high",
+        "source_class": "event_chronology",
+        "inferential_question": "What sequence connected the 17 November repression, widening mobilization and Civic Forum coordination, coercive restraint, Communist elite resignation and negotiation, and formal displacement of party monopoly through December 1989?",
+        "diagnostic_value": "The trace must distinguish mass pressure, challenger organization, incumbent fracture, coercive restraint, Soviet nonintervention, and negotiated institutional change rather than treating peaceful success as one mechanism.",
+        "source_risks": [
+          "Prague-centered and triumphant retrospective accounts can understate Slovak, worker, regional, and incumbent variation.",
+          "Post-1989 document editions benefit from outcome knowledge and archival opening.",
+          "Civic Forum, party, diplomatic, and scholarly records may reproduce the same meetings and reports."
+        ],
+        "stop_when": "All four roles are assessed, coercive decisions and negotiated authority changes have exact anchors, the endpoint is bounded through Havel's election, and Soviet nonintervention is evidenced or left unresolved rather than presumed."
+      },
+      "expected_trace_production": [
+        "Communist party or government deliberation about repression, resignation, constitutional revision, and transfer.",
+        "Civic Forum statements and meeting records showing demands, organization, nonviolence, and negotiation.",
+        "Foreign diplomatic reporting on mobilization, coercive choices, elite fracture, and Soviet signals.",
+        "Scholarly chronology reconstructing phase connections and the formal endpoint."
+      ],
+      "inclusion_rules": [
+        "Retain direct records bearing on mobilization, coercive restraint, party-government fracture, negotiation, constitutional change, and the December endpoint.",
+        "Admit only after producer, audience, purpose, competence, temporal proximity, translation, edition, and documentary dependence are explicit."
+      ],
+      "exclusion_rules": [
+        "Do not use later democratic consolidation to prove the mechanism of November-December 1989.",
+        "Do not infer national uniformity or Soviet nonintervention solely from Prague opposition narratives."
+      ],
+      "candidate_sources": [
+        {
+          "source_id": "cz1989_party_government_records",
+          "case_id": "case_414625cdf018aed83266",
+          "need_id": "cz1989_mobilization_restraint_displacement",
+          "work_id": "cz1989_work_democratic_revolution_compendium",
+          "title": "The Democratic Revolution in Czechoslovakia: Compendium of Declassified Documents",
+          "author_or_originator": "Czechoslovak Communist Party and government records compiled by Vilém Prečan and collaborators",
+          "publisher": "National Security Archive and Institute of Contemporary History, Prague",
+          "publication_date": "1999, reproducing 1987-1989 records",
+          "language": "English translations from Czech, Slovak, Russian, and other originals",
+          "source_role": "incumbent_official",
+          "source_genre": "scholarly documentary compendium containing party and government records",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://nsarchive.gwu.edu/sites/default/files/2023-01/DemocraticRevolution1999.pdf",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "Czechoslovakia 1989 declassified party government documents compendium PDF",
+          "discovery_result_url": "https://nsarchive.gwu.edu/document/29576-democratic-revolution-czechoslovakia-its-precondition-course-and-immediate",
+          "access_and_license": "Public research archive PDF; retained for research citation under the stated copyright and archive terms.",
+          "translation_lineage": "Named translators and editors render records from multiple languages; exact claims must preserve the document number and original producer.",
+          "expected_trace_production": "Party and government deliberations on police action, political response, leadership resignation, constitutional revision, and negotiation.",
+          "known_pre_acquisition_limits": [
+            "The compendium is a selected post-1989 edition and contains multiple producer standpoints that must not be collapsed.",
+            "Incumbent records document deliberation and claims, not necessarily implementation or full coercive capacity."
+          ]
+        },
+        {
+          "source_id": "cz1989_civic_forum_documents",
+          "case_id": "case_414625cdf018aed83266",
+          "need_id": "cz1989_mobilization_restraint_displacement",
+          "work_id": "cz1989_work_civic_forum_documents",
+          "title": "Civic Forum, the First Day: The Establishment of Civic Forum in Documents and Photographs",
+          "author_or_originator": "Civic Forum participants, edited by the Institute for the Study of Totalitarian Regimes",
+          "publisher": "Institute for the Study of Totalitarian Regimes",
+          "publication_date": "2009 documentary edition of the 1989-11-19 founding meeting and related records",
+          "language": "Czech",
+          "source_role": "challenger_participant",
+          "source_genre": "edited participant meeting transcript, proclamation, photographs, and contemporary state reactions",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://www.ustrcr.cz/wp-content/uploads/2017/10/Obcanske-forum_upravenoZ.pdf",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "Civic Forum first day founding transcript documents PDF",
+          "discovery_result_url": "https://www.ustrcr.cz/publikace/obcanske-forum-den-prvni-vznik-obcanskeho-fora-v-dokumentech-a-fotografiich/",
+          "access_and_license": "Public academic-institute PDF retained for research citation under institute and edition terms.",
+          "translation_lineage": "Czech edited transcript and documents with an English summary; any further English rendering must be identified and checked against the retained text.",
+          "expected_trace_production": "The founding meeting transcript and proclamation show participant demands, organizational formation, nonviolence, and early strategy; appendices preserve immediate incumbent reactions.",
+          "known_pre_acquisition_limits": [
+            "Civic Forum documents are strategic participant communications and do not represent all challengers or regions.",
+            "The post-outcome edition concentrates on the first day and Prague leadership and cannot establish the full later negotiation sequence."
+          ]
+        },
+        {
+          "source_id": "cz1989_foreign_diplomatic_reports",
+          "case_id": "case_414625cdf018aed83266",
+          "need_id": "cz1989_mobilization_restraint_displacement",
+          "work_id": "cz1989_work_democratic_revolution_compendium",
+          "title": "Foreign Diplomatic and Soviet-Bloc Reports in The Democratic Revolution in Czechoslovakia",
+          "author_or_originator": "United States, Soviet-bloc, and other diplomatic observers compiled by Vilém Prečan and collaborators",
+          "publisher": "National Security Archive and Institute of Contemporary History, Prague",
+          "publication_date": "1999, reproducing 1987-1989 reports",
+          "language": "English translations from multiple originals",
+          "source_role": "external_observer",
+          "source_genre": "declassified diplomatic reporting in a scholarly documentary edition",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://nsarchive.gwu.edu/sites/default/files/2023-01/DemocraticRevolution1999.pdf",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "US embassy Prague November 1989 cables declassified compendium",
+          "discovery_result_url": "https://nsarchive.gwu.edu/document/29576-democratic-revolution-czechoslovakia-its-precondition-course-and-immediate",
+          "access_and_license": "Public research archive PDF retained under the stated copyright and archive terms.",
+          "translation_lineage": "Named translators and editors render multi-country reports; each admitted anchor must retain its original authoring mission and document number.",
+          "expected_trace_production": "Near-contemporaneous outside reporting on demonstration scale, police and army posture, party fracture, negotiations, and Soviet signals.",
+          "known_pre_acquisition_limits": [
+            "Diplomats had uneven access and strategic interests and often relied on local interlocutors or media.",
+            "This record shares the same compiled edition and some event reports with the incumbent and scholarly candidates."
+          ]
+        },
+        {
+          "source_id": "cz1989_suk_chronology",
+          "case_id": "case_414625cdf018aed83266",
+          "need_id": "cz1989_mobilization_restraint_displacement",
+          "work_id": "cz1989_work_suk_chronology",
+          "title": "Chronology of the End of the Communist Regime in Czechoslovakia, 1985-1990",
+          "author_or_originator": "Jiří Suk with Jaroslav Cuhra and František Koudelka",
+          "publisher": "Institute for the Study of Totalitarian Regimes, based on Institute of Contemporary History scholarship",
+          "publication_date": "1999 chronology; current digital presentation",
+          "language": "Czech",
+          "source_role": "scholarly_historiography",
+          "source_genre": "scholarly event chronology with cited literature and archival research",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://www.ustrcr.cz/uvod/listopad-1989/chronologie/",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "Jiří Suk chronology Czechoslovakia November December 1989",
+          "discovery_result_url": "https://www.ustrcr.cz/uvod/listopad-1989/chronologie/",
+          "access_and_license": "Public academic-institute chronology retained for research citation under site terms.",
+          "translation_lineage": "Czech scholarly synthesis; any English rendering must be marked and checked against the retained page.",
+          "expected_trace_production": "A day-by-day reconstruction connecting mobilization, organizations, leadership changes, constitutional revision, government formation, and Havel's election.",
+          "known_pre_acquisition_limits": [
+            "A chronology establishes sequence more readily than causal transmission.",
+            "The work shares authors, archives, and narrative ancestry with the 1999 declassified-document compendium."
+          ]
+        }
+      ],
+      "source_role_dispositions": [
+        {"source_role": "incumbent_official", "disposition": "candidate_supplied", "source_ids": ["cz1989_party_government_records"], "rationale": "The compendium preserves identifiable party and government records from the crisis."},
+        {"source_role": "challenger_participant", "disposition": "candidate_supplied", "source_ids": ["cz1989_civic_forum_documents"], "rationale": "The Civic Forum edition preserves participant demands, organization, and negotiation records."},
+        {"source_role": "external_observer", "disposition": "candidate_supplied", "source_ids": ["cz1989_foreign_diplomatic_reports"], "rationale": "Declassified diplomatic reporting provides interested external observation with document-level provenance."},
+        {"source_role": "scholarly_historiography", "disposition": "candidate_supplied", "source_ids": ["cz1989_suk_chronology"], "rationale": "Suk's chronology provides a scholarly reconstruction of sequence and endpoint with explicit limits on causal interpretation."}
+      ]
+    }
+  ]
+}

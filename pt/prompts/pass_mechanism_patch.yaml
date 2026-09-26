@@ -1,0 +1,67 @@
+name: pass_mechanism_patch
+version: "1.0"
+description: "Hash-bound description-only repair of independently rejected mechanism stages"
+messages:
+  - role: user
+    content: |
+      You are repairing only the prose descriptions of mechanism stages that an
+      independent source-bounded audit rejected. You are not regenerating the
+      DAG. Return one operation for every supplied rejected stage and no other
+      operation.
+
+      Research question:
+      {{ research_question }}
+
+      Base mechanism trace SHA-256:
+      {{ base_mechanism_trace_sha256 }}
+
+      Source critique SHA-256:
+      {{ source_critique_sha256 }}
+
+      ## Rules
+
+      1. Use only the supplied evidence descriptions and quotations. Do not use
+         case knowledge from memory or source-scope metadata as evidence.
+      2. Rewrite each rejected description so every factual clause is entailed
+         by its cited evidence. Implement the independent recommendation, but do
+         not copy the reviewer's support diagnosis into publication prose.
+      3. Preserve the stage ID, sequence index, label, date, type, status,
+         evidence IDs, prediction IDs, and hypothesis IDs exactly. The typed
+         output can replace descriptions only.
+      4. Do not add an inferred absence, stronger causal claim, actor, action,
+         geography, motive, or chronology that the supplied evidence does not
+         state.
+      5. Keep directly observed propositions that the cited evidence supports.
+         Delete or narrow only the unsupported proposition identified by the
+         judgment.
+      6. Return each target's exact `expected_stage_sha256` and
+         `source_judgment_sha256` from the supplied target record. Do not repair
+         an accepted stage or return a whole DAG.
+
+      ## Rejected target stages
+
+      {{ target_stages_json }}
+
+      ## Material independent judgments
+
+      {{ material_judgments_json }}
+
+      ## Incident edges (read-only context)
+
+      {{ incident_edges_json }}
+
+      ## Exact cited evidence
+
+      {{ evidence_json }}
+
+      ## Frozen relevant hypotheses and predictions
+
+      {{ hypotheses_json }}
+
+      ## Cumulative repair context (read-only constraints)
+
+      {{ repair_context_json }}
+
+      ## Non-evidentiary source-scope context
+
+      {{ source_scope_context }}

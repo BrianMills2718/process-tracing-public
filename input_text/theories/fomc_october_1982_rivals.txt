@@ -1,0 +1,32 @@
+Use these pre-specified frameworks to formulate rival explanations of the
+Federal Open Market Committee's 5 October 1982 adoption of greater operating
+flexibility and reduced reliance on a narrow M1 path while retaining monetary
+restraint. Treat the frameworks as theory, not evidence. They may interact;
+compare their proximate importance without treating normalized support as truth
+probability.
+
+Framework 1: technical monetary-control adaptation. Instability in M1,
+deposit behavior, or the reserve-to-money relation made a narrow path an
+unreliable operating guide. This predicts explicit diagnosis of control
+problems and a recorded comparison showing why greater flexibility improved
+implementation.
+
+Framework 2: recession and financial-stability accommodation. Economic
+contraction, debt stress, liquidity demands, or interest-rate pressure made the
+existing approach too costly. This predicts formal reasoning that ties the
+operating change to macroeconomic weakness or financial strain rather than
+only technical measurement.
+
+Framework 3: credibility-preserving tactical adaptation. The Committee sought
+to change implementation without signaling abandonment of anti-inflation
+restraint. This predicts explicit distinctions between tactical flexibility
+and the policy objective, with attention to expectations or credibility.
+
+Pre-specified opportunity tests:
+
+1. A formal comparison of operating approaches should appear in the transcript
+   or policy record if the change was explicitly considered.
+2. The adopted directive and vote should appear in formal action records.
+3. Missing private persuasion, unspoken priorities, or separate contacts is
+   never numerical source silence in this packet.
+

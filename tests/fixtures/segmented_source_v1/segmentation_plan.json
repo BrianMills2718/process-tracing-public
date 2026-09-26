@@ -1,0 +1,47 @@
+{
+  "logical_call_id": "provider-free",
+  "plan_digest": "aa00774ecec9fb447165119b029c1e5dde37472d67995f7436c03434335c41ad",
+  "plan_id": "segplan1_aa00774ecec9fb447165119b",
+  "preprocessing_profile_digest": "86768cb648db0774698bb3d8683826a87f0fedbfdef97a7e66fda82a8a630cdb",
+  "preprocessing_profile_name": "official_report",
+  "primary_atom_ids": [
+    "satom1_186a4ea8754f3d21158bcc97",
+    "satom1_60f29143626f0dd94f0c375e",
+    "satom1_a98a790fb159f4294890958f",
+    "satom1_788546baa9c96b90a241aee1",
+    "satom1_e76d34138b766ca97fd593f4"
+  ],
+  "requested_model": "provider-free",
+  "resolved_model": "provider-free",
+  "schema_version": "document-segmentation-plan-v1",
+  "segments": [
+    {
+      "atom_ids": [
+        "satom1_186a4ea8754f3d21158bcc97",
+        "satom1_60f29143626f0dd94f0c375e",
+        "satom1_a98a790fb159f4294890958f",
+        "satom1_788546baa9c96b90a241aee1",
+        "satom1_e76d34138b766ca97fd593f4"
+      ],
+      "boundary_before": "document_start",
+      "continues_previous_segment": false,
+      "dependency_atom_ids": [],
+      "exact_text": "The Collapse of the Veldoran Regime, 1847\n\n\nThe Veldoran regime fell in the spring of 1847 after a decade of mounting tensions. Historians have debated whether the collapse resulted from elite defection triggered by fiscal crisis, or whether it was primarily driven by popular mobilization. The two explanations have proven difficult to disentangle because economic hardship and popular unrest arose simultaneously in every documented instance.\n\n\nThe crisis began in 1837 when the regime's grain tax policy produced shortfalls across all five provinces simultaneously. In each province, fiscal stress and popular protests emerged at exactly the same time — they were never observed independently. In Veldora-North, treasury accounts showed a deficit in March while street demonstrations began in April. In Veldora-South, the deficit was recorded in February; the protests began in late February. In the western provinces, the pattern repeated exactly: fiscal distress and popular mobilization arrived together, separated by only weeks.\n\n\nMinister Arkov's private correspondence confirms that the regime's advisors saw the fiscal crisis and popular unrest as a single compound event. \"We cannot speak of one without the other,\" Arkov wrote in June 1841. \"Every province that runs short of grain sees crowds in the streets within a fortnight.\" The military commanders who eventually switched allegiances in 1847 cited both factors: General Terlov's memoirs mention fiscal chaos and popular pressure in the same paragraph, never ranking one above the other. Colonel Messin similarly described the regime as collapsing under \"the weight of empty treasuries and full streets.\"\n\n\nThe outcome — regime collapse and the transfer of power to the Provincial Councils in October 1847 — was thus preceded by a combination of fiscal distress and popular pressure that never varied independently across any of the documented cases. Whether fiscal crisis caused popular unrest, whether popular unrest caused fiscal crisis, or whether both were driven by the underlying grain shortage, cannot be determined from the available record. The two mechanisms were perfectly confounded in the historical evidence.\n",
+      "narrator": {
+        "candidates": [],
+        "selected_candidate_id": "",
+        "status": "not_applicable"
+      },
+      "ordinal": 1,
+      "rationale": "Provider-free seed preserves exact bounded focus ownership; semantic boundaries and dependencies require later review.",
+      "section_label": "source window",
+      "segment_id": "seg1_1431858ec7d141bd77a00afe",
+      "segment_label": "bounded source window 1",
+      "text_sha256": "df20fd9af5546f03dff5b0b971e21be4af2e87e200674349ff5a113ece7bc19a"
+    }
+  ],
+  "source_digest": "1fb36462a638771724cba78498b1ff1d29879a03398010cfc0fe6b551118af32",
+  "source_document_id": "srcdoc1_1fb36462a638771724cba784",
+  "summaries_present": false,
+  "trace_id": "plan0165.provider-free-plain-text"
+}

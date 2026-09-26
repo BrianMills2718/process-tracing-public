@@ -1,0 +1,725 @@
+{
+  "units": [
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "plan041-slice-a-paired-source-canary",
+      "initiative_id": "process-tracing-multi-case-revolution-study",
+      "goal_id": "comparable-revolution-source-development-and-case-traces",
+      "design_revision": "git:87a77e1bf8cb314720fde0f6174e61c42bbbfb37",
+      "spec_revision": "sha256:cd4341107ea8c7a7dcb8c7c2522b230c27e6e3e2e7fc2c1fc093157ca4ed30da",
+      "title": "Run the paired coercive-command source-development canary",
+      "class": "implementation",
+      "objective": "Freeze the comparative and case source contracts, retain exact source custody, produce one integrated source assessment per selected case and one independent paired review on Luna Medium, and expose the persisted source-ready or source-limited result through the existing revolution-study path.",
+      "profile": "standard",
+      "execution_class": "independently_executable",
+      "claimability": "not_applicable",
+      "authorization_mode": "registry_claim",
+      "scope": {
+        "included": [
+          "Strict comparative source design, case source plan, acquired source, source assessment, case source packet, paired review, and run-manifest contracts",
+          "Exact binding to accepted selected-set SHA-256 7ce411a4cb647d26308c56a3c096f535df52c018e1bdcd97420fada90bcccd10",
+          "Paired ro_security_cohesion and mm_security_cohesion source acquisition and custody",
+          "One integrated Luna Medium source assessment per case bundle and one independent paired review",
+          "Source-ready or truthful source-limited lifecycle with checkpoint/resume",
+          "Existing revolution-study API and reviewer page extension",
+          "Focused contracts, corruption, source-custody, API, and desktop-journey evidence"
+        ],
+        "excluded": [
+          "Completing the other four inherited source needs",
+          "Running either full within-case process-tracing pipeline",
+          "Building CaseTrace, ComparativeStudy, QCA, CausalQueries, or statistical outputs",
+          "Treating Wikipedia orientation as admitted case evidence",
+          "Fixed source quotas, historical-truth claims, or cross-case causal conclusions"
+        ]
+      },
+      "inputs": [
+        {
+          "kind": "design",
+          "id": "plan041-comparable-revolution-source-development",
+          "revision": "git:87a77e1bf8cb314720fde0f6174e61c42bbbfb37"
+        },
+        {
+          "kind": "selected_set",
+          "id": "plan038-slice-d-v4-selected-set",
+          "revision": "sha256:7ce411a4cb647d26308c56a3c096f535df52c018e1bdcd97420fada90bcccd10"
+        },
+        {
+          "kind": "runtime",
+          "id": "governed-llm-client",
+          "revision": "config:config/llm_client_runtime.json"
+        }
+      ],
+      "outputs": [
+        "Strict native Plan 041 Slice A contracts and deterministic runner",
+        "Frozen comparative source design and two case source plans",
+        "Immutable paired source custody, assessments, and independent review",
+        "Persisted draft, blocked, source-limited, or accepted canary manifest under the configured Process Tracing data root",
+        "Hash-bound revolution-study API and reviewer rendering",
+        "Exact model route, prompt/schema, tokens, cost, latency, retry, and checkpoint evidence"
+      ],
+      "dependencies": [],
+      "conflict_surfaces": [
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/schemas_study.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/revolution_source_development.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/prompts/revolution_source_assessment.yaml",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/prompts/revolution_source_pair_review.yaml",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "scripts/run_revolution_source_canary.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/workbench.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/templates/workbench.html",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "tests/test_revolution_source_development.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "tests/test_workbench.py",
+          "access": "write"
+        },
+        {
+          "kind": "data",
+          "target": "process_tracing/revolution_study/v1/source_development/plan041_slice_a_v1",
+          "access": "exclusive"
+        },
+        {
+          "kind": "route",
+          "target": "openrouter/openai/gpt-5.6-luna:medium",
+          "access": "write"
+        }
+      ],
+      "acceptance": [
+        {
+          "id": "plan041-a-contracts",
+          "criterion": "Strict contracts bind the accepted selected set to one comparative design, two case plans, acquired sources, complete source assessments, paired review, and resumable lifecycle without conflating retrieval with evidence.",
+          "evidence_required": [
+            "focused_contract_tests",
+            "round_trip_fixtures",
+            "selected_set_drift_negative_control",
+            "missing_exact_span_negative_control"
+          ],
+          "negative_control": "Digest drift, an orientation-only source, duplicate work presented as independent, or a source without an exact relevant span fails admission."
+        },
+        {
+          "id": "plan041-a-authentic-canary",
+          "criterion": "Both selected cases produce an exact-custody source-ready or truthful source-limited artifact after two case assessments and one independent pair review on the governed Luna Medium route.",
+          "evidence_required": [
+            "three_successful_or_truthfully_blocked_traced_calls",
+            "source_custody_manifest",
+            "pair_review_coverage",
+            "exact_cost_and_latency_receipt"
+          ],
+          "negative_control": "A late call failure retains accepted custody and completed case assessments and resumes only the missing stage."
+        },
+        {
+          "id": "plan041-a-reviewer-path",
+          "criterion": "The existing revolution-study UI and API render the exact persisted design, cases, source assessments, asymmetries, limits, and artifact hashes without implying a completed case trace or causal comparison.",
+          "evidence_required": [
+            "focused_api_parity_tests",
+            "governed_desktop_browser_receipt",
+            "zero_console_or_request_errors",
+            "exact_artifact_hash_replay"
+          ],
+          "negative_control": "Missing or blocked canary artifacts render a truthful state rather than fixture or stale accepted data."
+        }
+      ],
+      "readiness": {
+        "status": "ready",
+        "required_approval_types": [],
+        "approvals": [],
+        "failed_guards": []
+      },
+      "claim_policy": {
+        "eligibility_rule": "One registry claimant may implement the exact Plan 041 Slice A surfaces after this graph is canonical on the default branch.",
+        "lease_policy": "renewable",
+        "lease_duration_minutes": 720,
+        "max_active_per_claimant": 1
+      },
+      "status": "accepted",
+      "record_version": 2,
+      "created_at": "2026-08-12T17:48:12Z",
+      "updated_at": "2026-08-12T18:58:00Z"
+    },
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "plan041-slice-b-complete-source-packets",
+      "initiative_id": "process-tracing-multi-case-revolution-study",
+      "goal_id": "comparable-revolution-source-development-and-case-traces",
+      "design_revision": "sha256:ecf9bbbb21b8f61e15a685f823dd41aca8d0a373759baba2b516f7321779d359",
+      "spec_revision": "sha256:ecf9bbbb21b8f61e15a685f823dd41aca8d0a373759baba2b516f7321779d359",
+      "title": "Complete both selected-case source packets",
+      "class": "implementation",
+      "objective": "Acquire and assess the four remaining inherited Plan 038 source needs, bind them to the accepted Slice A packets, explicitly disposition all four source roles for both cases, independently review packet completeness and asymmetry on Luna Medium, and expose trace-ready or truthful source-limited packets without starting a CaseTrace.",
+      "profile": "standard",
+      "execution_class": "independently_executable",
+      "claimability": "not_applicable",
+      "authorization_mode": "registry_claim",
+      "scope": {
+        "included": [
+          "Exact binding to selected-set SHA-256 7ce411a4cb647d26308c56a3c096f535df52c018e1bdcd97420fada90bcccd10 and accepted Slice A manifest SHA-256 24026bf29496d7c71e1ed1a80be1f10c6cd671a8a1d481a4a7eb24302e567f93",
+          "Researcher-reviewed direct-source plans for ro_chronology, ro_external_context, mm_chronology, and mm_challenger_organization",
+          "Deterministic acquisition, exact raw/normalized custody, full-document anchor construction, and typed source criticism through the Slice A owner",
+          "One integrated Luna Medium assessment per remaining inherited need and one independent packet-completeness/asymmetry review",
+          "Complete incumbent-official, challenger-participant, external-observer, and scholarly-historiography role dispositions for both cases",
+          "Separate resumable plan041_slice_b_v1 manifest retaining every completed expensive boundary",
+          "Existing revolution-study API and reviewer page extension for all six needs, source regimes, exact spans, limits, and next evidence",
+          "Focused contract, corruption, custody, resume, API, and governed desktop-journey evidence"
+        ],
+        "excluded": [
+          "Mutating or rerunning accepted Slice A artifacts",
+          "Fixed document quotas or identical source genres across cases",
+          "Per-source generate-and-critic call chains",
+          "Building or executing either CaseTrace",
+          "Typed rival relationships, mechanism DAGs, ComparativeStudy, QCA, CausalQueries, or statistical outputs",
+          "Historical-truth, source-equivalence, population, effect, or cross-case causal claims"
+        ]
+      },
+      "inputs": [
+        {
+          "kind": "design",
+          "id": "plan041-comparable-revolution-source-development",
+          "revision": "sha256:ecf9bbbb21b8f61e15a685f823dd41aca8d0a373759baba2b516f7321779d359"
+        },
+        {
+          "kind": "selected_set",
+          "id": "plan038-slice-d-v4-selected-set",
+          "revision": "sha256:7ce411a4cb647d26308c56a3c096f535df52c018e1bdcd97420fada90bcccd10"
+        },
+        {
+          "kind": "accepted_source_canary",
+          "id": "plan041-slice-a-paired-source-canary",
+          "revision": "sha256:24026bf29496d7c71e1ed1a80be1f10c6cd671a8a1d481a4a7eb24302e567f93"
+        },
+        {
+          "kind": "implementation",
+          "id": "plan041-slice-a-source-development-owner",
+          "revision": "git:41731f518adfe9766cf97118a9c5fa4a08a17b1d"
+        },
+        {
+          "kind": "runtime",
+          "id": "governed-llm-client",
+          "revision": "config:config/llm_client_runtime.json"
+        }
+      ],
+      "outputs": [
+        "Four immutable need-specific source plans, custody records, effective assessments, and role dispositions",
+        "Two complete case-source packet summaries that compose accepted Slice A with all remaining inherited needs",
+        "One independent paired packet-completeness and source-asymmetry review",
+        "Persisted draft, blocked, trace-ready, or source-limited Slice B manifest under the Process Tracing data root",
+        "Hash-bound revolution-study API and reviewer rendering for all six inherited needs",
+        "Exact route, prompt/schema, tokens, cost, latency, retry, and checkpoint evidence for the five-call topology"
+      ],
+      "dependencies": [
+        {
+          "unit_id": "plan041-slice-a-paired-source-canary",
+          "type": "hard",
+          "gate": {
+            "type": "unit_status",
+            "required_status": "accepted"
+          },
+          "rationale": "Slice B must bind the exact accepted Slice A packets and observed source-regime limitations rather than recreate them."
+        },
+        {
+          "unit_id": "plan041-slice-a-paired-source-canary",
+          "type": "evidence",
+          "gate": {
+            "type": "artifact_exists",
+            "artifact_id": "plan041-slice-a-manifest",
+            "revision": "sha256:24026bf29496d7c71e1ed1a80be1f10c6cd671a8a1d481a4a7eb24302e567f93",
+            "satisfied": true,
+            "evidence_ref": "data://revolution_study/v1/source_development/plan041_slice_a_v1/manifest.json"
+          },
+          "rationale": "The exact accepted manifest and packet hashes are the immutable upstream evidence boundary."
+        }
+      ],
+      "conflict_surfaces": [
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/schemas_study.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/revolution_source_development.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/prompts/revolution_source_assessment.yaml",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/prompts/revolution_source_packet_review.yaml",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "scripts/run_revolution_source_packets.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/workbench.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/templates/workbench.html",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "tests/test_revolution_source_development.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "tests/test_workbench.py",
+          "access": "write"
+        },
+        {
+          "kind": "data",
+          "target": "process_tracing/revolution_study/v1/source_development/plan041_slice_b_v1",
+          "access": "exclusive"
+        },
+        {
+          "kind": "route",
+          "target": "openrouter/openai/gpt-5.6-luna:medium",
+          "access": "write"
+        }
+      ],
+      "acceptance": [
+        {
+          "id": "plan041-b-upstream-and-contracts",
+          "criterion": "The Slice B manifest and every new need artifact bind the accepted selected set, Slice A manifest and packet hashes, exact case/need identity, acquired source bytes, source work/dependence identity, prompt/schema/model configuration, and resumable lifecycle.",
+          "evidence_required": [
+            "focused_contract_tests",
+            "slice_a_digest_and_packet_binding",
+            "round_trip_four_need_fixture",
+            "corruption_and_partial_checkpoint_controls"
+          ],
+          "negative_control": "Selected-set or Slice A drift, duplicate work presented as independent, cross-need source substitution, or a partial checkpoint fails before semantic dispatch or acceptance."
+        },
+        {
+          "id": "plan041-b-source-packets",
+          "criterion": "All four remaining inherited needs and all four source roles per case receive exact, source-criticized trace-ready or truthful source-limited dispositions without fixed quotas, silent source substitution, or inference from missing records.",
+          "evidence_required": [
+            "exact_custody_and_source_criticism",
+            "four_need_assessment_traces",
+            "complete_role_disposition",
+            "case_source_regime_and_claim_limits"
+          ],
+          "negative_control": "An unavailable or non-fit source remains deferred or rejected, and a high-priority need cannot become trace-ready solely from document count or successful repression."
+        },
+        {
+          "id": "plan041-b-independent-review",
+          "criterion": "One independent Luna Medium review evaluates packet completeness, dependence, missing counter-perspectives, source opportunity, and cross-case asymmetry and may retain either case as source-limited without erasing accepted need assessments.",
+          "evidence_required": [
+            "independent_packet_review_trace",
+            "complete_need_and_role_coverage",
+            "source_asymmetry_and_nonclaims",
+            "exact_cost_latency_and_resume_receipt"
+          ],
+          "negative_control": "A late review failure leaves all four completed assessments inspectable and resumes only the missing review; review cannot emit a mechanism or causal comparison."
+        },
+        {
+          "id": "plan041-b-reviewer-path",
+          "criterion": "The existing revolution-study UI and read-only API render all six inherited needs, exact source spans and criticism, packet lifecycle, source-regime asymmetry, limits, next evidence, and authentic run receipt without implying a completed CaseTrace.",
+          "evidence_required": [
+            "focused_api_parity_tests",
+            "governed_desktop_browser_receipt",
+            "zero_console_or_request_errors",
+            "exact_artifact_hash_replay"
+          ],
+          "negative_control": "Missing, partial, or blocked Slice B artifacts render a truthful state while the accepted Slice A result remains independently inspectable."
+        }
+      ],
+      "readiness": {
+        "status": "ready",
+        "required_approval_types": [],
+        "approvals": [],
+        "failed_guards": []
+      },
+      "claim_policy": {
+        "eligibility_rule": "One registry claimant may implement the exact Plan 041 Slice B surfaces after this graph revision is canonical on the default branch.",
+        "lease_policy": "renewable",
+        "lease_duration_minutes": 720,
+        "max_active_per_claimant": 1
+      },
+      "status": "accepted",
+      "record_version": 2,
+      "created_at": "2026-08-12T18:58:00Z",
+      "updated_at": "2026-08-12T20:03:30Z"
+    },
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "plan041-slice-c-case-traces",
+      "initiative_id": "process-tracing-multi-case-revolution-study",
+      "goal_id": "comparable-revolution-source-development-and-case-traces",
+      "design_revision": "git:b405e52c2f37295e2a7080e9254f7019079cecdd",
+      "spec_revision": "git:b405e52c2f37295e2a7080e9254f7019079cecdd",
+      "title": "Build two immutable source-grounded CaseTrace artifacts",
+      "class": "implementation",
+      "objective": "Freeze one pre-evidence mechanism-focused design with typed rival relationships and observable implications, independently audit it, produce one qualitative non-simplex trace from each accepted case packet, independently audit both traces, and retain two immutable accepted or honestly source-limited CaseTrace artifacts without beginning cross-case causal inference.",
+      "profile": "standard",
+      "execution_class": "independently_executable",
+      "claimability": "not_applicable",
+      "authorization_mode": "registry_claim",
+      "scope": {
+        "included": [
+          "Exact binding to accepted Slice B manifest SHA-256 739876771bca32004348942ed384cfe1af3b87fdde7add50a986450748069d77 and its two complete packet hashes",
+          "Strict shared design, typed complete rival-pair relationship graph, observable implication, qualitative evidence appraisal, temporal mechanism, case trace, terminal audit, and resumable manifest contracts",
+          "One Luna Medium pre-evidence design proposal and one independent pre-evidence design audit before either complete case packet is exposed",
+          "One isolated Luna Medium case-trace proposal per accepted packet and one independent paired terminal audit",
+          "Mechanism-focused explaining-outcome research mode with qualitative non-simplex appraisal of compatible, complementary, conjunctural, sequential, nested, equifinal, or mutually exclusive explanations",
+          "Exact source-span and source-assessment bindings for every material appraisal, stage, and edge",
+          "Conservative terminal correction that may retain, remove, or weaken but cannot add evidence or strengthen causal status",
+          "Exact five-call preflight, checkpoint/resume identity, artifact hashes, route, token, cost, latency, retry, and trace receipts",
+          "Focused contract, drift, relationship-coverage, evidence-binding, conservative-audit, and authentic vertical evidence"
+        ],
+        "excluded": [
+          "Running the legacy normalized closed-partition single-case pipeline",
+          "Normalized whole-story support, posterior probabilities, likelihood-ratio caps, or arbitrary rival ranking",
+          "Mutating accepted Slice A or Slice B artifacts",
+          "A generated prose report or a new standalone demo surface",
+          "ComparativeStudy, configuration comparison, population, effect, external-validity, QCA, CausalQueries, or cross-case causal conclusions",
+          "Inferring world absence from packet silence or treating source-limited cases as source-equivalent"
+        ]
+      },
+      "inputs": [
+        {
+          "kind": "design",
+          "id": "plan041-comparable-revolution-source-development",
+          "revision": "git:b405e52c2f37295e2a7080e9254f7019079cecdd"
+        },
+        {
+          "kind": "selected_set",
+          "id": "plan038-slice-d-v4-selected-set",
+          "revision": "sha256:7ce411a4cb647d26308c56a3c096f535df52c018e1bdcd97420fada90bcccd10"
+        },
+        {
+          "kind": "accepted_source_packets",
+          "id": "plan041-slice-b-complete-source-packets",
+          "revision": "sha256:739876771bca32004348942ed384cfe1af3b87fdde7add50a986450748069d77"
+        },
+        {
+          "kind": "runtime",
+          "id": "governed-llm-client",
+          "revision": "config:config/llm_client_runtime.json"
+        }
+      ],
+      "outputs": [
+        "One immutable accepted pre-evidence CaseTrace design and independent design audit",
+        "Two immutable case-isolated trace proposals with exact qualitative evidence and mechanism bindings",
+        "One exhaustive independent paired terminal audit with conservative correction lineage",
+        "Two accepted or honestly source-limited CaseTrace artifacts and one resumable Slice C manifest under the Process Tracing data root",
+        "Exact route, prompt/schema, tokens, cost, latency, retry, checkpoint, and replay evidence for the five-call topology"
+      ],
+      "dependencies": [
+        {
+          "unit_id": "plan041-slice-b-complete-source-packets",
+          "type": "hard",
+          "gate": {
+            "type": "unit_status",
+            "required_status": "accepted"
+          },
+          "rationale": "Slice C must consume the exact complete accepted source packets rather than recreate or extend source acquisition while tracing."
+        },
+        {
+          "unit_id": "plan041-slice-b-complete-source-packets",
+          "type": "evidence",
+          "gate": {
+            "type": "artifact_exists",
+            "artifact_id": "plan041-slice-b-manifest",
+            "revision": "sha256:739876771bca32004348942ed384cfe1af3b87fdde7add50a986450748069d77",
+            "satisfied": true,
+            "evidence_ref": "data://revolution_study/v1/source_development/plan041_slice_b_v1/manifest.json"
+          },
+          "rationale": "The accepted manifest, packet hashes, exact source custody, and source limitations form the immutable upstream evidence boundary."
+        }
+      ],
+      "conflict_surfaces": [
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/schemas_study.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/revolution_case_trace.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/prompts/revolution_case_trace_design.yaml",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/prompts/revolution_case_trace_design_audit.yaml",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/prompts/revolution_case_trace.yaml",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/prompts/revolution_case_trace_audit.yaml",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "scripts/run_revolution_case_traces.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "tests/test_revolution_case_trace.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "data",
+          "target": "process_tracing/revolution_study/v1/case_traces/plan041_slice_c_v1",
+          "access": "exclusive"
+        },
+        {
+          "kind": "route",
+          "target": "openrouter/openai/gpt-5.6-luna:medium",
+          "access": "write"
+        }
+      ],
+      "acceptance": [
+        {
+          "id": "plan041-c-design-freeze",
+          "criterion": "A strict shared mechanism-focused design and independent audit freeze the rival set, complete unordered rival-pair relationship coverage, observable implications, trace-production expectations, counterfactual observations, and case applicability before either case packet is exposed to semantic appraisal.",
+          "evidence_required": [
+            "focused_design_contract_tests",
+            "complete_pair_coverage_negative_control",
+            "pre_evidence_prompt_receipts",
+            "accepted_design_hash"
+          ],
+          "negative_control": "A design with an uncovered rival pair, invalid directed relationship, missing rival implication, normalized weights, or source findings fails before either case-trace call."
+        },
+        {
+          "id": "plan041-c-case-traces",
+          "criterion": "Each accepted packet produces one source-conditional qualitative trace whose material appraisals, stages, and edges bind exact admitted source spans and governing source assessments while preserving packet source limits and non-simplex rival relationships.",
+          "evidence_required": [
+            "two_case_isolated_trace_receipts",
+            "exact_span_and_assessment_resolution",
+            "typed_mechanism_and_unresolved_links",
+            "source_limit_and_non_simplex_controls"
+          ],
+          "negative_control": "An unknown span, cross-case evidence, unsupported source absence, normalized rival share, or stronger causal edge than its evidence binding fails acceptance."
+        },
+        {
+          "id": "plan041-c-terminal-audit",
+          "criterion": "One independent paired terminal audit covers every evidence appraisal, mechanism stage, and mechanism edge, exposes cross-case source-regime asymmetry without causal comparison, and can only retain, remove, or weaken candidate content.",
+          "evidence_required": [
+            "complete_terminal_audit_coverage",
+            "conservative_correction_lineage",
+            "paired_source_asymmetry_nonclaim",
+            "exact_cost_latency_and_resume_receipt"
+          ],
+          "negative_control": "A correction that adds a source span, implication, stage, or edge, strengthens causal status, omits a candidate surface, or states a cross-case causal conclusion is rejected."
+        },
+        {
+          "id": "plan041-c-authentic-vertical",
+          "criterion": "One fully traced Luna Medium five-call execution retains the accepted design, both case proposals, terminal audit, final artifacts, prompt/schema/model identity, tokens, cost, latency, and exact-resume state under one immutable manifest.",
+          "evidence_required": [
+            "five_successful_or_truthfully_blocked_traced_calls",
+            "two_recomputed_case_trace_hashes",
+            "manifest_checkpoint_replay",
+            "focused_live_artifact_validation"
+          ],
+          "negative_control": "A late failure retains every completed expensive boundary and exact resume dispatches only the missing semantic call."
+        }
+      ],
+      "readiness": {
+        "status": "ready",
+        "required_approval_types": [],
+        "approvals": [],
+        "failed_guards": []
+      },
+      "claim_policy": {
+        "eligibility_rule": "One registry claimant may implement the exact Plan 041 Slice C contract after this graph revision is canonical on the default branch.",
+        "lease_policy": "renewable",
+        "lease_duration_minutes": 720,
+        "max_active_per_claimant": 1
+      },
+      "status": "accepted",
+      "record_version": 2,
+      "created_at": "2026-08-12T21:02:11Z",
+      "updated_at": "2026-08-12T22:00:26Z"
+    },
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "plan041-slice-d-case-trace-workbench",
+      "initiative_id": "process-tracing-multi-case-revolution-study",
+      "goal_id": "comparable-revolution-source-development-and-case-traces",
+      "design_revision": "git:b405e52c2f37295e2a7080e9254f7019079cecdd",
+      "spec_revision": "git:3904d139dce2dad99a78ca2cb54ae800f4fca276",
+      "title": "Expose the accepted CaseTrace professor journey",
+      "class": "implementation",
+      "objective": "Render the exact accepted Slice C design, paired audit, run receipt, and two immutable CaseTrace artifacts through the existing revolution-study page and read-only API with bounded findings first, progressive exact-evidence and mechanism drill-down, and no cross-case causal conclusion.",
+      "profile": "standard",
+      "execution_class": "independently_executable",
+      "claimability": "not_applicable",
+      "authorization_mode": "registry_claim",
+      "scope": {
+        "included": [
+          "Hash-bound typed composition of the accepted Slice C manifest, design, audit, run receipt, and both case traces",
+          "Existing revolution-study read-only API routes for the pair, exact artifacts, and exact case traces",
+          "Existing professor-facing page with outcome-first case findings, typed rival relationships, evidence appraisals, mechanisms, exact passages, limits, asymmetry, and reproducibility custody",
+          "Progressive disclosure, keyboard-native detail controls, 1440x900 and 780x900 rendering, invalid-artifact 404, preserved source-packet drill-down, and console/network/server inspection"
+        ],
+        "excluded": [
+          "ComparativeStudy or any cross-case causal conclusion",
+          "Mutating accepted selected-set, source-packet, design, proposal, audit, or CaseTrace artifacts",
+          "A new demo surface, prose report, provider call, or stakeholder-comprehension claim"
+        ]
+      },
+      "inputs": [
+        {
+          "kind": "accepted_case_traces",
+          "id": "plan041-slice-c-case-traces",
+          "revision": "sha256:9751e12c471b252141fd49150b6d3f5641e10d75c5d6941f31c0a1879310d174"
+        }
+      ],
+      "outputs": [
+        "Hash-validating CaseTrace workbench view and exact read-only API routes",
+        "Outcome-first professor-facing two-case trace journey with complete step-down and explicit no-comparison boundary",
+        "Focused contract, API, JavaScript, desktop, responsive, keyboard, negative-route, console, network, and server-log evidence"
+      ],
+      "dependencies": [
+        {
+          "unit_id": "plan041-slice-c-case-traces",
+          "type": "hard",
+          "gate": {
+            "type": "unit_status",
+            "required_status": "accepted"
+          },
+          "rationale": "The UI/API must expose immutable accepted traces rather than drafts or reconstructed content."
+        }
+      ],
+      "conflict_surfaces": [
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/workbench.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/templates/workbench.html",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "tests/test_workbench.py",
+          "access": "exclusive"
+        }
+      ],
+      "acceptance": [
+        {
+          "id": "plan041-d-api-parity",
+          "criterion": "The study, pair, exact artifact, and exact per-case routes validate all accepted hashes and expose the same typed content rendered by the page.",
+          "evidence_required": [
+            "30_focused_workbench_tests",
+            "typed_backend_check",
+            "exact_case_trace_http_read"
+          ],
+          "negative_control": "An unknown artifact route returns 404 and accepted hash drift fails before rendering."
+        },
+        {
+          "id": "plan041-d-professor-journey",
+          "criterion": "The landing page reaches the existing revolution study; bounded findings follow the research question; both cases retain keyboard-opened evidence and mechanism step-down, limits, asymmetry, exact JSON, source packets, and reproducibility custody without stating a cross-case causal result.",
+          "evidence_required": [
+            "authentic_chromium_1440x900",
+            "authentic_chromium_780x900",
+            "keyboard_disclosure_checks",
+            "console_network_server_log_inspection"
+          ],
+          "negative_control": "The page contains no horizontal overflow, dead-end source path, browser error, failed request, or implied completed comparison."
+        }
+      ],
+      "readiness": {
+        "status": "ready",
+        "required_approval_types": [],
+        "approvals": [],
+        "failed_guards": []
+      },
+      "claim_policy": {
+        "eligibility_rule": "One registry claimant may expose the exact accepted Slice C artifacts without beginning comparative inference.",
+        "lease_policy": "renewable",
+        "lease_duration_minutes": 720,
+        "max_active_per_claimant": 1
+      },
+      "status": "accepted",
+      "record_version": 1,
+      "created_at": "2026-08-12T22:05:00Z",
+      "updated_at": "2026-08-12T22:21:30Z"
+    }
+  ]
+}

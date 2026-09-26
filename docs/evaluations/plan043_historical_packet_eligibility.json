@@ -1,0 +1,113 @@
+{
+  "audit_kind": "deterministic_structural_custody",
+  "case_count": 12,
+  "claim_limit": "Passing proves retained structural availability, not historical adequacy; failing forbids inventing missing lineage.",
+  "eligible_count": 0,
+  "repair_required_count": 12,
+  "schema_version": "plan043-historical-packet-eligibility-v1",
+  "repair_contract": {
+    "candidate_evidence_universe": "Retain admitted, rejected, and nondiagnostic candidates with inclusion or exclusion reasons and the frozen search/stopping rule.",
+    "complete_source_criticism": "Retain authorship, audience, purpose, competence, authenticity, temporal proximity, translation provenance, genre, preservation, and incentive-to-misrepresent for every source.",
+    "evidentiary_ancestry_graph_and_clusters": "Retain explicit evidence-to-span-to-source-to-author ancestry plus declared dependence clusters.",
+    "exact_anchor_and_context_window": "Retain each proposition separately from its exact quotation, contextual source window, source identity, and stable locator.",
+    "frozen_question_rivals_predictions": "Retain the exact question, complete rival definitions, and every observable prediction before evaluation exposure."
+  },
+  "cases": [
+    {
+      "case_id": "hist-01-myanmar-8888-uprising",
+      "artifact_family": "case_trace",
+      "artifact_sha256": "6ccba753efa87e6fd2a89304a0f3632aebedf75f65acb91bff3ce0d8043ab487",
+      "status": "repair_required",
+      "passed_requirements": ["exact_anchor_and_context_window"],
+      "failed_requirements": ["candidate_evidence_universe", "complete_source_criticism", "evidentiary_ancestry_graph_and_clusters", "frozen_question_rivals_predictions"]
+    },
+    {
+      "case_id": "hist-02-romania-1989",
+      "artifact_family": "case_trace",
+      "artifact_sha256": "e32d4eebaca0eaef57125cf151220157e447aa012a1cdf6a06117f09cee58da7",
+      "status": "repair_required",
+      "passed_requirements": ["exact_anchor_and_context_window"],
+      "failed_requirements": ["candidate_evidence_universe", "complete_source_criticism", "evidentiary_ancestry_graph_and_clusters", "frozen_question_rivals_predictions"]
+    },
+    {
+      "case_id": "hist-03-brumaire-coup",
+      "artifact_family": "pipeline_result",
+      "artifact_sha256": "5fe6fbdd78bf4f9b24b4aba7e9f69295f6210ac6d04e270feab2c048d8835459",
+      "status": "repair_required",
+      "passed_requirements": ["exact_anchor_and_context_window", "frozen_question_rivals_predictions"],
+      "failed_requirements": ["candidate_evidence_universe", "complete_source_criticism", "evidentiary_ancestry_graph_and_clusters"]
+    },
+    {
+      "case_id": "hist-04-russia-february-1917",
+      "artifact_family": "pipeline_result",
+      "artifact_sha256": "ed065ff01049d48026c239facfe0f9f369c21d820d540c5ae677c7c3614c5193",
+      "status": "repair_required",
+      "passed_requirements": ["frozen_question_rivals_predictions"],
+      "failed_requirements": ["candidate_evidence_universe", "complete_source_criticism", "evidentiary_ancestry_graph_and_clusters", "exact_anchor_and_context_window"]
+    },
+    {
+      "case_id": "hist-05-haitian-revolution",
+      "artifact_family": "pipeline_result",
+      "artifact_sha256": "7335ddeca8d96494e906d4a1511c81f54d42d6e8b6ec68a90b1184aa2ea74523",
+      "status": "repair_required",
+      "passed_requirements": ["frozen_question_rivals_predictions"],
+      "failed_requirements": ["candidate_evidence_universe", "complete_source_criticism", "evidentiary_ancestry_graph_and_clusters", "exact_anchor_and_context_window"]
+    },
+    {
+      "case_id": "hist-06-cuban-missile-quarantine",
+      "artifact_family": "pipeline_result",
+      "artifact_sha256": "71a6c46efa00705843268790526369a976f36867fc7abc1d9cfb63015ddc3c35",
+      "status": "repair_required",
+      "passed_requirements": ["exact_anchor_and_context_window", "frozen_question_rivals_predictions"],
+      "failed_requirements": ["candidate_evidence_universe", "complete_source_criticism", "evidentiary_ancestry_graph_and_clusters"]
+    },
+    {
+      "case_id": "hist-07-federal-convention-representation",
+      "artifact_family": "pipeline_result",
+      "artifact_sha256": "c9876d1917ded83560c6914298aaea5fdb8244b7e68b1f07fa0a8fc9cab5a4a7",
+      "status": "repair_required",
+      "passed_requirements": ["exact_anchor_and_context_window", "frozen_question_rivals_predictions"],
+      "failed_requirements": ["candidate_evidence_universe", "complete_source_criticism", "evidentiary_ancestry_graph_and_clusters"]
+    },
+    {
+      "case_id": "hist-08-truman-israel-recognition",
+      "artifact_family": "pipeline_result",
+      "artifact_sha256": "df0affa9240f0e8c0c1b5f3f2a362cdd428d2901c54d79a3f835be7cac7b2595",
+      "status": "repair_required",
+      "passed_requirements": ["exact_anchor_and_context_window", "frozen_question_rivals_predictions"],
+      "failed_requirements": ["candidate_evidence_universe", "complete_source_criticism", "evidentiary_ancestry_graph_and_clusters"]
+    },
+    {
+      "case_id": "hist-09-fomc-october-1982",
+      "artifact_family": "pipeline_result",
+      "artifact_sha256": "16bd08b800db8edbb0f0ceeb73984d48a825f13bf8261dee97074462f76e0757",
+      "status": "repair_required",
+      "passed_requirements": ["exact_anchor_and_context_window", "frozen_question_rivals_predictions"],
+      "failed_requirements": ["candidate_evidence_universe", "complete_source_criticism", "evidentiary_ancestry_graph_and_clusters"]
+    },
+    {
+      "case_id": "hist-10-voting-rights-cloture",
+      "artifact_family": "pipeline_result",
+      "artifact_sha256": "00b2694995156d691719fe459e15d3de42e6abe75c5f9f18385266ad28746c0a",
+      "status": "repair_required",
+      "passed_requirements": ["exact_anchor_and_context_window", "frozen_question_rivals_predictions"],
+      "failed_requirements": ["candidate_evidence_universe", "complete_source_criticism", "evidentiary_ancestry_graph_and_clusters"]
+    },
+    {
+      "case_id": "hist-11-unsc-libya-1973",
+      "artifact_family": "pipeline_result",
+      "artifact_sha256": "6c8a8d8dcbd08c119435a3bba82e64599d8ac5921a011c1288d3118db64ff4cb",
+      "status": "repair_required",
+      "passed_requirements": ["exact_anchor_and_context_window", "frozen_question_rivals_predictions"],
+      "failed_requirements": ["candidate_evidence_universe", "complete_source_criticism", "evidentiary_ancestry_graph_and_clusters"]
+    },
+    {
+      "case_id": "hist-12-civil-rights-cloture",
+      "artifact_family": "pipeline_result",
+      "artifact_sha256": "f2bc592ed32f130427312024619fde7b2101360fd7a46b454d89471e62f469e3",
+      "status": "repair_required",
+      "passed_requirements": ["exact_anchor_and_context_window", "frozen_question_rivals_predictions"],
+      "failed_requirements": ["candidate_evidence_universe", "complete_source_criticism", "evidentiary_ancestry_graph_and_clusters"]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+name: revolution_full_case_repair
+version: "1.0"
+description: "Target-only repair of separately rejected full-case surfaces"
+messages:
+  - role: user
+    content: |
+      Repair exactly the full-case analytical surfaces rejected by the separate
+      audit. Return only the typed repair object. This is a bounded correction,
+      not a new case analysis.
+
+      ## Hard constraints
+
+      - Use only the supplied proposal, audit, and admitted case packet.
+      - Replace every blocked target exactly once and no retained target.
+      - Copy each blocked target's existing identity field byte-for-byte:
+        `finding_id`, `rival_id`, `relationship_id`, `test_id`, `stage_id`,
+        `edge_id`, or `source_id` as applicable.
+      - Preserve the target's role in the frozen design. Do not rename rivals,
+        change question or implication identities, reorder stages, change a
+        frozen rival relationship, add findings, or alter any unblocked surface.
+        An edge repair may change its stage endpoints when the audit identifies
+        the original transmission path as ill-typed; it must still point forward
+        through existing stages and receive a complete separate re-audit.
+      - Resolve the exact audit objection. If admitted anchors do not support a
+        descriptive or causal claim, weaken the prose and status rather than
+        inventing support. `not_observed_in_corpus` and
+        `not_observable_in_packet` are packet limits, not world absence.
+      - Cite only exact admitted `anchor_id` values supplied below.
+      - Preserve or repair the blocked surface's review fields: change condition,
+        and for relationships the normalized review status, exact anchors, and
+        relationship-specific source limit. Never fill a review field by
+        inference when the packet does not support it.
+      - Do not add outside knowledge, numerical support, cross-case claims,
+        necessity, sufficiency, prevalence, or historical-truth language.
+
+      ## Lineage
+
+      `proposal_sha256`: {{ proposal_sha256 }}
+
+      `audit_sha256`: {{ audit_sha256 }}
+
+      Copy both digests exactly. Set `case_id` to the proposal's exact case ID.
+
+      ## Exact blocked target keys
+
+      {{ blocked_targets_json }}
+
+      ## Proposal
+
+      {{ proposal_json }}
+
+      ## Separate audit
+
+      {{ audit_json }}
+
+      ## Admitted case packet with exact contextual spans
+
+      {{ case_packet_json }}

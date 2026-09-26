@@ -1,0 +1,341 @@
+{
+  "schema_version": "mechanism-defect-inventory-v1",
+  "base_mechanism_trace_sha256": "ecad8715e905f9ab875ebb5dbeb74ec90a07f55cf62e12ae81a0b1f0805b02d1",
+  "source_critique_sha256": "a96bd7c387c93a7d1f52500a2f07f342ec045c1dc9dec824eae710d37dd20a10",
+  "defects": [
+    {
+      "defect_id": "md_a5efc3cfc653aa0aca462649",
+      "kind": "edge_revision",
+      "source_ref": "edge:e2",
+      "target_type": "transition",
+      "target_id": "e2",
+      "requirement": "Represent this transition no stronger than contested_causal_link; publication reasoning must remain evidence-bounded: Sieyes's search for military backing was followed by mediated cooperation with Bonaparte, after which conspirators assigned roles and fixed the coup date.",
+      "reasoning": "The corpus records Sieyes's need for force, mediation, cooperation, and subsequent role allocation, but the brokerage and cooperation account relies substantially on retrospective sources and does not establish exclusive civilian control.",
+      "evidence_ids": [
+        "c01_evi_sieyes_needs_force",
+        "c01_evi_sieyes_bonaparte_mutual_distrust",
+        "c02_evi_sieyes_bonaparte_cooperation",
+        "c02_evi_roederer_talleyrand_brokerage",
+        "c02_evi_conspiracy_roles",
+        "c02_evi_coup_planning_date"
+      ],
+      "prediction_ids": [],
+      "missing_test": "Contemporaneous correspondence tracing the negotiations from Sieyes's executive project to the agreed coalition and roles.",
+      "target_snapshot": {
+        "edge_id": "e2",
+        "source_stage_id": "s2",
+        "target_stage_id": "s3",
+        "relationship": "Sieyes’s revision project and search for force preceded negotiated cooperation and fixed coup planning.",
+        "status": "supported_causal_link",
+        "evidence_ids": [
+          "c01_evi_sieyes_needs_force",
+          "c01_evi_sieyes_bonaparte_mutual_distrust",
+          "c02_evi_sieyes_bonaparte_cooperation",
+          "c02_evi_roederer_talleyrand_brokerage",
+          "c02_evi_conspiracy_roles",
+          "c02_evi_coup_planning_date"
+        ],
+        "hypothesis_ids": [
+          "h1",
+          "h2"
+        ],
+        "reasoning": "Sieyes sought military backing, mediators converted hostility into cooperation, and conspirators then distributed roles and fixed the coup date.",
+        "missing_test": null
+      }
+    },
+    {
+      "defect_id": "md_316ca55aa9b426ba7e354f85",
+      "kind": "edge_revision",
+      "source_ref": "edge:e3",
+      "target_type": "transition",
+      "target_id": "e3",
+      "requirement": "Represent this transition no stronger than observed_sequence; publication reasoning must remain evidence-bounded: Conspirators' role allocation and fixed coup date preceded the assembly of officers, troop preparation, and the Ancients' managed transfer procedure.",
+      "reasoning": "Advance role allocation and a fixed date precede reported military assembly and procedural management, but the evidence does not establish that the plan caused each later actor's operation.",
+      "evidence_ids": [
+        "c02_evi_conspiracy_roles",
+        "c02_evi_coup_planning_date",
+        "c02_evi_loyal_generals_assembled",
+        "c02_evi_lefebvre_military_preparation",
+        "c02_evi_ancients_procedural_management",
+        "c02_evi_jacobin_plot_rumor"
+      ],
+      "prediction_ids": [],
+      "missing_test": null,
+      "target_snapshot": {
+        "edge_id": "e3",
+        "source_stage_id": "s3",
+        "target_stage_id": "s4",
+        "relationship": "The planned coalition preceded differentiated military preparation and procedural movement of the assemblies.",
+        "status": "contested_causal_link",
+        "evidence_ids": [
+          "c02_evi_conspiracy_roles",
+          "c02_evi_coup_planning_date",
+          "c02_evi_loyal_generals_assembled",
+          "c02_evi_lefebvre_military_preparation",
+          "c02_evi_ancients_procedural_management",
+          "c02_evi_jacobin_plot_rumor"
+        ],
+        "hypothesis_ids": [
+          "h1",
+          "h2",
+          "h3"
+        ],
+        "reasoning": "The conspirators’ assigned roles and fixed date were followed by assembled officers, troop preparation, and the Ancients’ transfer procedure; the evidence attributes these actions across civilian and military actors.",
+        "missing_test": null
+      }
+    },
+    {
+      "defect_id": "md_7c84b4c85837997039366b8c",
+      "kind": "edge_revision",
+      "source_ref": "edge:e4",
+      "target_type": "transition",
+      "target_id": "e4",
+      "requirement": "Represent this transition no stronger than observed_sequence; publication reasoning must remain evidence-bounded: The assembly transfer and military positioning preceded legislative suspicion, constitutional oaths, armed entry, and the expulsion of representatives.",
+      "reasoning": "The corpus records the transfer and positioning before legislative resistance and armed expulsion, but it does not isolate the causal contribution of each prior action to the confrontation.",
+      "evidence_ids": [
+        "c02_evi_legislative_suspicion",
+        "c02_evi_jacobin_presence_oath",
+        "c02_evi_bonaparte_poor_reception",
+        "c03_evi_armed_entry_resistance",
+        "c03_evi_lucien_saved_day",
+        "c03_evi_murat_dissolution",
+        "c03_evi_forceful_expulsion_memoir"
+      ],
+      "prediction_ids": [],
+      "missing_test": null,
+      "target_snapshot": {
+        "edge_id": "e4",
+        "source_stage_id": "s4",
+        "target_stage_id": "s5",
+        "relationship": "The transfer and military positioning were followed by legislative suspicion, constitutional oaths, armed entry, and expulsion.",
+        "status": "contested_causal_link",
+        "evidence_ids": [
+          "c02_evi_legislative_suspicion",
+          "c02_evi_jacobin_presence_oath",
+          "c02_evi_bonaparte_poor_reception",
+          "c03_evi_armed_entry_resistance",
+          "c03_evi_lucien_saved_day",
+          "c03_evi_murat_dissolution",
+          "c03_evi_forceful_expulsion_memoir"
+        ],
+        "hypothesis_ids": [
+          "h1",
+          "h2",
+          "h3"
+        ],
+        "reasoning": "Deputies recognized a possible trap and renewed their oaths; Bonaparte then entered with grenadiers, Lucien appealed to troops, and Murat and grenadiers drove out representatives.",
+        "missing_test": null
+      }
+    },
+    {
+      "defect_id": "md_426a5502f3f8fc3d1e02349f",
+      "kind": "edge_revision",
+      "source_ref": "edge:e6",
+      "target_type": "transition",
+      "target_id": "e6",
+      "requirement": "Represent this transition no stronger than unresolved_link; publication reasoning must remain evidence-bounded: The legal transition ending the Directory and assigning work to commissions preceded the Year VIII constitutional design, which named Bonaparte First Consul and assigned him appointment and decisive executive authority.",
+      "reasoning": "The evidence establishes the legal transition and the later Year VIII design, while Crook supplies a retrospective personalist interpretation; it does not directly trace how the former produced the latter.",
+      "evidence_ids": [
+        "c03_evi_directory_ended_consuls",
+        "c03_evi_legislature_adjourned_commissions",
+        "c03_evi_first_consul_named",
+        "c03_evi_first_consul_appointments",
+        "c03_evi_first_consul_decisive_vote",
+        "c04_evi_military_force_strengthened_bonaparte",
+        "c04_evi_coup_within_coup"
+      ],
+      "prediction_ids": [],
+      "missing_test": "Private correspondence and legislative records comparing the initial revisionary design with the final Year VIII allocation of powers.",
+      "target_snapshot": {
+        "edge_id": "e6",
+        "source_stage_id": "s6",
+        "target_stage_id": "s7",
+        "relationship": "The consular legal transition preceded Year VIII rules concentrating executive appointment and decision authority.",
+        "status": "contested_causal_link",
+        "evidence_ids": [
+          "c03_evi_directory_ended_consuls",
+          "c03_evi_legislature_adjourned_commissions",
+          "c03_evi_first_consul_named",
+          "c03_evi_first_consul_appointments",
+          "c03_evi_first_consul_decisive_vote",
+          "c04_evi_military_force_strengthened_bonaparte",
+          "c04_evi_coup_within_coup"
+        ],
+        "hypothesis_ids": [
+          "h1",
+          "h2",
+          "h3"
+        ],
+        "reasoning": "The decree and commissions preceded the Year VIII design; that design named Bonaparte First Consul and made his appointments and decision sufficient, while the cited interpretation links military force to a more personalist direction.",
+        "missing_test": "Private correspondence from Sieyes, Bonaparte, Lucien, Roederer, Talleyrand, and allies comparing the initial revisionary design with the final constitutional powers."
+      }
+    },
+    {
+      "defect_id": "md_fc9fbdb2ff08d6efd394a4ef",
+      "kind": "omission",
+      "source_ref": "omission:omit_bonaparte_prestige",
+      "target_type": "stage",
+      "target_id": "omit_bonaparte_prestige",
+      "requirement": "Add a bounded precondition stage or acquire a direct source linking prestige and acclaim to recruitment or coup leverage; do not infer that the resource determined the outcome.",
+      "reasoning": "The candidate omits Bonaparte's pre-Brumaire military prestige and public acclaim, a distinct observed resource preceding recruitment and relevant to rival interpretations of his political usability.",
+      "evidence_ids": [
+        "c01_evi_bonaparte_royalist_suppression",
+        "c01_evi_bonaparte_military_prestige",
+        "c01_evi_bonaparte_return_crisis_context"
+      ],
+      "prediction_ids": [
+        "pred_h2_01",
+        "pred_h1_01"
+      ],
+      "missing_test": "Private correspondence or contemporary press tracing how Bonaparte's prestige and return affected recruitment, coalition bargaining, or military compliance.",
+      "target_snapshot": {}
+    }
+  ],
+  "protected_stages": [
+    {
+      "source_stage_id": "s1",
+      "stage_sha256": "39cbcdce6a648bc48da0be8bdabbada03914648bbdd8e46304ae1bfd3b162d80",
+      "label": "Directory institutions and accumulated stresses",
+      "description": "The Directory combined a five-member executive with two councils while facing listed political and military stresses; republican and pluralistic features remained.",
+      "evidence_ids": [
+        "c01_evi_directory_institutional_design",
+        "c01_evi_directory_early_stresses",
+        "c04_evi_directory_republican_pluralism"
+      ],
+      "prediction_ids": [
+        "pred_h3_01"
+      ]
+    },
+    {
+      "source_stage_id": "s2",
+      "stage_sha256": "7c447d7f13193118fb0cf5317aaff84d4a518dd84cd0b1127e9e9aee9377d8ab",
+      "label": "Sieyes’s constitutional revision and military recruitment",
+      "description": "Sieyes sought a stronger executive, wanted a coup backed by force, and recruited Bonaparte after considering other possibilities; an account also describes a subordinate role for Bonaparte in the initial plan.",
+      "evidence_ids": [
+        "c01_evi_sieyes_stronger_executive_goal",
+        "c01_evi_sieyes_financial_support",
+        "c01_evi_sieyes_needs_force",
+        "c01_evi_sieyes_bonaparte_hesitation",
+        "c01_evi_alternative_backers_weak",
+        "c04_evi_sieyes_subordinate_bonaparte_plan"
+      ],
+      "prediction_ids": [
+        "pred_h1_01",
+        "pred_h1_04"
+      ]
+    },
+    {
+      "source_stage_id": "s3",
+      "stage_sha256": "fd590119231160573117e76d373335a764a89d68cc553d1f22a629aa9145d41b",
+      "label": "Brokered coalition and coup planning",
+      "description": "Roederer and Talleyrand mediated conditions between Sieyes and Bonaparte; conspirators distributed roles and fixed 18 Brumaire as the coup date.",
+      "evidence_ids": [
+        "c01_evi_sieyes_bonaparte_mutual_distrust",
+        "c02_evi_roederer_talleyrand_brokerage",
+        "c02_evi_sieyes_bonaparte_cooperation",
+        "c02_evi_bonaparte_choice_sieyes",
+        "c02_evi_conspiracy_roles",
+        "c02_evi_coup_planning_date"
+      ],
+      "prediction_ids": [
+        "pred_h1_01",
+        "pred_h1_02",
+        "pred_h2_03"
+      ]
+    },
+    {
+      "source_stage_id": "s4",
+      "stage_sha256": "2147f5f6483c6690e6fe2cd5e3ddfeed5b3fbad627e38b6f83e0333153fe5c44",
+      "label": "Military preparation and procedural transfer",
+      "description": "Bonaparte’s officers assembled, troops were positioned, the Ancients used staggered notices and a Jacobin-plot rationale, and Bonaparte received command that gave him freedom to act.",
+      "evidence_ids": [
+        "c02_evi_barras_deception",
+        "c02_evi_loyal_generals_assembled",
+        "c02_evi_bernardotte_refusal",
+        "c02_evi_ancients_procedural_management",
+        "c02_evi_lefebvre_military_preparation",
+        "c02_evi_jacobin_plot_rumor",
+        "c02_evi_bonaparte_command_freedom",
+        "c02_evi_directory_opposition_neutralized",
+        "c02_evi_paris_coercive_perimeter",
+        "c02_evi_barras_resignation_directory_collapse"
+      ],
+      "prediction_ids": [
+        "pred_h1_02",
+        "pred_h2_01",
+        "pred_h3_02"
+      ]
+    },
+    {
+      "source_stage_id": "s5",
+      "stage_sha256": "57fd22f13657edee7a21e7c6f79041d316b66eb72fa7d5d7842581efb67a72d0",
+      "label": "Legislative resistance and armed expulsion",
+      "description": "Deputies suspected a trap, renewed constitutional oaths, and received Bonaparte poorly; Bonaparte entered with grenadiers, Lucien appealed to troops, and Murat and grenadiers expelled representatives.",
+      "evidence_ids": [
+        "c02_evi_legislative_suspicion",
+        "c02_evi_jacobin_presence_oath",
+        "c02_evi_bonaparte_poor_reception",
+        "c03_evi_armed_entry_resistance",
+        "c03_evi_bonaparte_lost_composure",
+        "c03_evi_lucien_saved_day",
+        "c03_evi_lucien_defense_liberty",
+        "c03_evi_murat_dissolution",
+        "c03_evi_forceful_expulsion_memoir",
+        "c03_evi_rounded_up_legislators"
+      ],
+      "prediction_ids": [
+        "pred_h1_02",
+        "pred_h2_01",
+        "pred_h2_02",
+        "pred_h2_03",
+        "pred_h3_02"
+      ]
+    },
+    {
+      "source_stage_id": "s6",
+      "stage_sha256": "02dafb635fdea690914d57fdce567421ac2d37aefa7989e27693686edd63ff86",
+      "label": "Emergency commission and legal replacement",
+      "description": "After representatives were rounded up, Chazal proposed an executive commission; the Brumaire Decree ended the Directory, named three Consuls, and assigned urgent work to small commissions.",
+      "evidence_ids": [
+        "c03_evi_chazal_executive_commission",
+        "c03_evi_directory_ended_consuls",
+        "c03_evi_legislature_adjourned_commissions",
+        "c03_evi_republican_legal_language",
+        "c03_evi_bonaparte_public_rescue_claim"
+      ],
+      "prediction_ids": [
+        "pred_h1_03",
+        "pred_h2_03",
+        "pred_h3_02",
+        "pred_h3_03"
+      ]
+    },
+    {
+      "source_stage_id": "s7",
+      "stage_sha256": "fd23a53c4d9c620d95bb2b61267da3c8f47a33e8c91d24fd5ff6f045ae12c9de",
+      "label": "Year VIII executive concentration",
+      "description": "The Year VIII design used filtered lists, a life Senate, limited legislative debate, and a First Consul whose appointments and decisions were decisive.",
+      "evidence_ids": [
+        "c03_evi_filtered_citizenship_lists",
+        "c03_evi_senate_life_members",
+        "c03_evi_consular_senate_self_reproduction",
+        "c03_evi_limited_legislative_debate",
+        "c03_evi_first_consul_named",
+        "c03_evi_first_consul_appointments",
+        "c03_evi_first_consul_decisive_vote",
+        "c03_evi_government_security_authority",
+        "c03_evi_public_force_obedient",
+        "c04_evi_military_force_strengthened_bonaparte",
+        "c04_evi_coup_within_coup",
+        "c04_evi_year_viii_rights_liberty_reduced"
+      ],
+      "prediction_ids": [
+        "pred_h1_03",
+        "pred_h2_02",
+        "pred_h2_04",
+        "pred_h3_03",
+        "pred_h3_04"
+      ]
+    }
+  ]
+}

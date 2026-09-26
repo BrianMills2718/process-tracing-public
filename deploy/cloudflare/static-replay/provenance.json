@@ -1,0 +1,13 @@
+{
+  "artifact": "assets/process-tracing/index.html",
+  "artifact_sha256": "b4db6d5bab9f23a389245814ac062cd9fc5d5267406bebae3c6e80d3cc803ef9",
+  "artifact_bytes": 743806,
+  "source_report": "${PT_DATA_ROOT}/plan020-openrouter-luna-native-repair-20260731ao/report_plan027_slice_b.html",
+  "source_result": "${PT_DATA_ROOT}/plan020-openrouter-luna-native-repair-20260731ao/result.json",
+  "source_result_sha256": "5fe6fbdd78bf4f9b24b4aba7e9f69295f6210ac6d04e270feab2c048d8835459",
+  "source_export": "${PT_DATA_ROOT}/plan020-openrouter-luna-native-repair-20260731ao/pt_export_v2_plan027_slice_b.json",
+  "source_export_sha256": "1f8770fb171333721b737bdf00364b323fceeaf0f228913cb3c6df130f4eeb96",
+  "source_text_sha256": "4b8e336cad141b8a5972991499b907af54a120edca5bcf7a14dbe50a4791a1b6",
+  "public_url": "https://brianmills.dev/process-tracing/",
+  "mode": "accepted_static_replay"
+}

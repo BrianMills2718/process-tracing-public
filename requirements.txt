@@ -1,0 +1,8 @@
+litellm==1.93.0
+mypy==2.3.0
+pydantic==2.13.4
+pypdf==6.13.3
+python-dotenv==1.2.2
+PyYAML==6.0.3
+pytest==9.1.1
+open-web-retrieval @ git+https://github.com/BrianMills2718/open_web_retrieval.git@0d555aad9401fac8d66b5ee7af80379614721f5a

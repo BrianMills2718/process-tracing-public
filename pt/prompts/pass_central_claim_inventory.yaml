@@ -1,0 +1,50 @@
+name: pass_central_claim_inventory
+version: "1.0"
+messages:
+  - role: user
+    content: |
+      Decompose the one supplied final-prose target exhaustively into distinct
+      material propositions. Preserve its target_id and source_field verbatim
+      on every claim. Assign stable unique claim IDs. For each claim, supply a
+      covered_text value copied exactly from one contiguous target-text span.
+      Code derives offsets and claim_text from that exact span; do not return
+      those system-derived fields.
+      Claim spans must be non-overlapping and together cover every
+      non-whitespace character of the target, including conjunctions and
+      qualifiers. Do not evaluate support, cite evidence, repair prose, add
+      facts, or omit a material proposition.
+
+      Split wherever the *kind of support* a proposition would need changes.
+      A statement about what occurred or who acted is established by historical
+      evidence; a statement about a posterior, prior, likelihood, rank,
+      threshold, gate outcome, or matrix cell is established by a value this run
+      computed. When one sentence carries both, they are separate propositions
+      and must be separate claims, even though a single sentence reads as one
+      thought. Splitting at the conjunction that joins them is correct and
+      expected. The split still has to preserve every character, punctuation
+      included: keep the separating comma on the left span and the conjunction
+      on the right. For the target text
+
+        X has favorable traces, but its comparative support is below its prior.
+
+      the two covered_text values are exactly
+
+        "X has favorable traces,"
+        "but its comparative support is below its prior."
+
+      and concatenating them reproduces the target. Never drop the comma that
+      preceded the conjunction or the sentence's final period.
+
+      This is a decomposition rule, not an evaluation. Do not judge whether
+      either part is supported - only place the boundary so that each claim
+      needs exactly one kind of support. Keep the split only when both sides
+      remain substantive propositions of at least the minimum length; if one
+      side would be a bare fragment, leave them joined.
+      Each covered_text must contain at least 12 characters.
+      Never isolate a conjunction, qualifier, punctuation fragment, or other
+      short residual span: attach it to an adjacent substantive proposition.
+      If no faithful multi-claim decomposition satisfies that minimum, return
+      the entire target as one claim.
+
+      ## Target
+      {{ target_json }}

@@ -1,0 +1,88 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+output_data/*
+!output_data/.gitkeep
+output/
+debug_*.txt
+debug_*.json
+*.log
+
+# Logs and debug output
+debug_output.txt
+debug/
+logs/
+temp*.txt
+validation_output.txt
+.claude/hook_log.jsonl
+
+# Generated analysis files
+*_analysis_*.html
+*_analysis_summary_*.json
+*_graph.json
+test_extraction.json
+
+# Generated benchmark artifacts (changes every run, not useful in git history)
+docs/benchmarks/last_scorecard.json
+
+# Cache and build artifacts
+.mypy_cache/
+.pytest_cache/
+cache/
+__pycache__/
+
+# Empty/null files
+nul
+
+# Ignore environment variable files
+.env
+.claude/hook_log.jsonl
+
+# Testing
+.coverage
+htmlcov/
+test_fixtures/
+
+# Legacy/Archive directories (keep local, don't push)
+archive/
+remediation/
+# Linked development worktrees live outside the canonical search surface.
+/worktrees/
+# Legacy root prompts/ only — pt/prompts/ is active (YAML/Jinja2 templates)
+/prompts/

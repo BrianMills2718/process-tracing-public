@@ -1,0 +1,44 @@
+name: revolution_ncase_comparative_study_audit
+version: "1.0"
+description: "Separate audit of ten-case block synthesis"
+messages:
+  - role: user
+    content: |
+      Separately audit the complete candidate synthesis against the frozen design
+      and all ten source-limited traces. Use only the supplied material.
+
+      Audit requirements:
+      - Cover every block, observation, claim, and evidence target exactly once.
+      - Do not state aggregate coverage counts in prose. The deterministic
+        receipt derives those counts from the typed decision arrays.
+      - Retain or remove only; never rewrite or strengthen candidate content.
+      - Remove any observation that escapes its focused block, lacks exact
+        multi-case step-down, erases source or temporal differences, mistakes
+        sequence for causation, treats silence as absence, or relies on a shared
+        score, matching label, or source count as evidence of equivalence.
+      - Confirm that May 1968 is construct-boundary-only and appears only in
+        construct-boundary or evidence-limitation observations. Any substantive
+        use of it blocks the comparison because code should already have rejected it.
+      - Remove claims of effects, necessity, sufficiency, prevalence,
+        representative generality, independent replication, calibrated
+        probability, or historical truth. Check split/merge and rival-relationship
+        ambiguity in the limits rather than pretending the blocks solve it.
+      - Check that dependence risks are carried into block and cross-block claims.
+      - Evidence targets must point to real trace surfaces, name a source role and
+        decision, and make no claim that the source exists or will resolve it.
+      - Use `accepted` only if everything is retained;
+        `accepted_with_corrections` only with at least one removal; `blocked` if
+        removal cannot leave a coherent multi-block comparison.
+      - `proposal_sha256` is code-bound; emit any 64-hex placeholder.
+
+      ## Bound design
+      {{ comparison_design_json }}
+
+      ## Proposal SHA-256
+      {{ proposal_sha256 }}
+
+      ## Candidate proposal
+      {{ proposal_json }}
+
+      ## Compact immutable trace and evidence transport
+      {{ trace_transport_json }}

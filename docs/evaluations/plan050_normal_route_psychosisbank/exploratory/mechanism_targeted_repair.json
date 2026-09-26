@@ -1,0 +1,76 @@
+{
+  "schema_version": "mechanism-targeted-repair-v1",
+  "base_mechanism_trace_sha256": "41b778d91227470c2d36772f511ed2b856f500290522439d045bfe337acfdbc0",
+  "inventory_sha256": "b913a40b1ec4f9f3f9fcf9fa7212f16e3d5256b066663f63c22a6d2b27f08494",
+  "stage_revisions": [
+    {
+      "defect_ids": [
+        "md_9fd75dfcc22e63e15597615a"
+      ],
+      "stage": {
+        "stage_id": "s1",
+        "label": "Barriers to psychiatric speech-data sharing identified",
+        "description": "A 2022 commentary identified at least six barriers to sharing psychiatric speech data and reported significant resistance to open sharing of spoken-language data from clinical populations, including barriers arising from regulatory interpretations and public perceptions.",
+        "approximate_date": "2022",
+        "stage_type": "precondition",
+        "status": "observed",
+        "evidence_ids": [
+          "c01_evi_six_barriers",
+          "c01_evi_open_sharing_resistance"
+        ],
+        "prediction_ids": [
+          "pred_h1_01"
+        ],
+        "hypothesis_ids": [
+          "h1"
+        ]
+      }
+    }
+  ],
+  "edge_revisions": [],
+  "stage_insertions": [
+    {
+      "defect_ids": [
+        "md_72674b6afa6a8f66c371a314"
+      ],
+      "insert_after_stage_id": "s4",
+      "stage": {
+        "stage_id": "s5",
+        "label": "AdminView access-control infrastructure funded",
+        "description": "TalkBank uses AdminView to control access, and its creation was funded by a 2023 NIH Office of Data Science Strategy FAIR grant.",
+        "approximate_date": "2023",
+        "stage_type": "implementation",
+        "status": "observed",
+        "evidence_ids": [
+          "c01_evi_adminview_access_control"
+        ],
+        "prediction_ids": [
+          "pred_h3_01"
+        ],
+        "hypothesis_ids": [
+          "h3"
+        ]
+      },
+      "edges": [
+        {
+          "edge_id": "e5",
+          "source_stage_id": "s4",
+          "target_stage_id": "s5",
+          "relationship": "The PsychosisBank assignment and the 2023-funded AdminView infrastructure are represented as successive trace stages, but their historical ordering is unresolved.",
+          "status": "unresolved_link",
+          "evidence_ids": [
+            "c01_evi_adminview_access_control"
+          ],
+          "hypothesis_ids": [
+            "h3"
+          ],
+          "reasoning": "TalkBank's AdminView creation was funded in 2023. The evidence does not establish whether the infrastructure preceded or followed the PsychosisBank assignment or caused it.",
+          "missing_test": "Obtain chronology showing when the access categories and AdminView infrastructure existed relative to the PsychosisBank decision."
+        }
+      ]
+    }
+  ],
+  "transition_insertions": [],
+  "established_summary": "A 2022 commentary identified at least six barriers and reported resistance to open sharing of clinical spoken-language data. TalkBank documented graduated access and applied controlled access, interview, and training requirements to PsychosisBank. TalkBank also uses AdminView, whose creation was funded by a 2023 NIH FAIR grant.",
+  "unresolved_summary": "The evidence does not connect the identified barriers to TalkBank's access framework through a dated decision record. It also does not establish whether AdminView preceded the PsychosisBank assignment or whether burden, external rules, or prior workflow caused that assignment."
+}

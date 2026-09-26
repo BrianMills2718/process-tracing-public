@@ -1,0 +1,336 @@
+{
+  "schema_version": "revolution-ncase-source-cohort-specification/v1",
+  "study_id": "revolution_ten_case_mvp_v1",
+  "cohort_id": "iran_may1968_boundary_source_cohort_v1",
+  "ncase_study_sha256": "ab28dffb37007f7a8982a7f0463eae063535b22cc39beb6047c9fb4cd7983fd4",
+  "accepted_selection_sha256": "ccfa0e91b8a79180314b03bed26e444d7e1bb3972495b5962749fc53e9b86a47",
+  "frozen_at": "2026-08-14T08:30:00Z",
+  "expectation": {
+    "expectation_id": "authority_displacement_and_construct_boundary",
+    "proposition": "A nationally connected challenge becomes a revolutionary transformation only when mobilization is linked to the displacement of sovereign governing authority and institutional replacement; extensive protest, strikes, and temporary administrative paralysis without a sufficiently evidenced authority-seeking challenge remain a construct-boundary episode rather than a substantive negative case by default.",
+    "mechanism_candidates": [
+      "diverse opposition networks coordinate escalating protest and strikes across localities and social sectors",
+      "incumbent concessions, repression, or vacillation alter challenger expectations and elite cohesion",
+      "coercive forces refuse, fragment, or remain available for decisive repression",
+      "challenger institutions claim governing authority and displace incumbent sovereign institutions",
+      "a mass movement may instead pursue workplace, cultural, or participatory transformation without a coherent claim to national sovereign authority"
+    ],
+    "rival_expectations": [
+      "Iranian authority displacement may be explained principally by coercive disintegration rather than coalition breadth or challenger organization",
+      "foreign signals may have affected Iranian elite choices without determining the revolutionary outcome",
+      "May 1968 may satisfy a broad social-revolution concept while failing the study's narrower sovereign-authority unit",
+      "May 1968 may have contained authority-seeking factions without forming a nationally connected challenger capable of replacing the state"
+    ],
+    "scope_conditions": [
+      "Iran is an alternative-path transformation case bounded from January 1978 through the collapse of the Bakhtiar government on 11 February 1979",
+      "May 1968 is admitted first as a construct-boundary audit bounded from 2 May through the first legislative-election round on 23 June 1968",
+      "no substantive Iran-France comparison is licensed unless May 1968 independently passes the sovereign-authority admissibility test"
+    ],
+    "observable_contrast": "Trace coalition, mobilization, coercive behavior, elite response, authority claims, and formal endpoints separately. Iran may enter the transformation comparison after a bounded trace; May 1968 enters substantive comparison only if the evidence establishes a nationally connected challenge directed at replacing sovereign governing authority."
+  },
+  "shared_constructs": [
+    "nationally connected mass mobilization",
+    "challenger coalition and organizational reach",
+    "incumbent coercive capacity, restraint, and fragmentation",
+    "explicit claims to sovereign governing authority",
+    "formal authority displacement or restoration",
+    "external observation and influence"
+  ],
+  "shared_questions": [
+    "What sequence connected mobilization, coalition or coordination, coercive behavior, elite action, and the bounded authority endpoint?",
+    "Did challengers seek or create a plausible alternative center of sovereign authority, or primarily demand policy, leadership, workplace, educational, or cultural change?",
+    "Which exact records distinguish temporary disruption, governmental crisis, and revolutionary authority displacement?"
+  ],
+  "asymmetry_policy": "This is an execution cohort, not a matched pair. Iran requires a transformation trace across a multilingual, strategically produced, partly declassified source regime. May 1968 requires a prior construct-admissibility decision that distinguishes social disruption and revolutionary rhetoric from a nationally connected bid to replace sovereign authority. Preserve disagreement among actors and historians rather than forcing symmetric stages or outcomes.",
+  "stopping_policy": "Do not freeze either CaseTrace until all four source roles are represented or explicitly unavailable, pivotal propositions resolve to exact retained text plus contextual source criticism, coercive behavior and the formal endpoint are anchored, and work-level dependence is recorded. For May 1968, also require an explicit pass, fail, or unresolved construct-admissibility finding before any substantive cross-case use.",
+  "non_claims": [
+    "This execution cohort is not a matched pair and does not compare Iran with France as independent replications.",
+    "May 1968 is not preclassified as either a revolution or a failed revolution for the study's sovereign-authority construct.",
+    "A construct-boundary exclusion is a valid methodological result, not missing case completion.",
+    "Four represented roles do not establish archive completeness, equal observability, or source independence.",
+    "Candidate locators are not admitted evidence until exact passages and source criticism pass assessment.",
+    "The cohort cannot estimate an outcome effect, validate numerical likelihoods, or license a ten-case general theory."
+  ],
+  "cases": [
+    {
+      "case_id": "case_c9a372ce5364d2c9f184",
+      "need_id": "iran1978_79_coalition_coercion_displacement",
+      "focal_need": {
+        "need_id": "iran1978_79_coalition_coercion_displacement",
+        "case_id": "case_c9a372ce5364d2c9f184",
+        "priority": "high",
+        "source_class": "event_chronology",
+        "inferential_question": "What sequence connected opposition coalition and nationwide mobilization, incumbent concessions and repression, military cohesion or defection, foreign signals, and displacement of the monarchy and Bakhtiar government by 11 February 1979?",
+        "diagnostic_value": "The trace must distinguish coalition breadth, religious organization, incumbent vacillation, coercive disintegration, and foreign influence rather than treating the fall of the Shah as one undifferentiated mechanism.",
+        "source_risks": [
+          "Pahlavi, revolutionary, and foreign-government sources all strategically interpret responsibility and popular unity.",
+          "English translations may flatten politically significant Persian terms and slogans.",
+          "Retrospective accounts can project the Islamic Republic's later consolidation backward into the anti-Shah coalition."
+        ],
+        "stop_when": "All four roles are assessed; coalition reach, coercive behavior, and the 11 February authority endpoint have exact anchors; foreign influence is evidenced or left unresolved; and post-revolutionary consolidation is not used to prove the pre-11 February mechanism."
+      },
+      "expected_trace_production": [
+        "The Shah's public account of crisis, promised reform, order, and constitutional authority.",
+        "Khomeini's contemporaneous claims about mobilization, the military government, and legitimate replacement authority.",
+        "U.S. diplomatic and intelligence reporting on coalition, elite choices, military cohesion, and policy uncertainty.",
+        "Scholarly reconstruction of mobilization, organization, coercion, and institutional replacement."
+      ],
+      "inclusion_rules": [
+        "Retain direct locators bearing on national mobilization, coalition composition, coercive action or defection, foreign signals, and formal authority displacement.",
+        "Admit only after producer, audience, purpose, competence, temporal proximity, translation, edition, and documentary ancestry are explicit."
+      ],
+      "exclusion_rules": [
+        "Do not use later Islamic Republic consolidation to infer unity or intent within the 1978 opposition coalition.",
+        "Do not treat U.S. policy debate as proof that external action caused military or monarchical collapse."
+      ],
+      "candidate_sources": [
+        {
+          "source_id": "iran1978_shah_november_address",
+          "case_id": "case_c9a372ce5364d2c9f184",
+          "need_id": "iran1978_79_coalition_coercion_displacement",
+          "work_id": "iran1978_work_shah_address_lse_reproduction",
+          "title": "Mohammad Reza Shah Pahlavi address to the Iranian nation, 5 November 1978, reproduced in a study of banned opposition movements",
+          "author_or_originator": "Mohammad Reza Shah Pahlavi; reproduced by L. A. Pahlavi from an Imperial Iranian Embassy press release",
+          "publisher": "London School of Economics electronic theses",
+          "publication_date": "1978-11-05 address; later thesis reproduction",
+          "language": "English translation or official English rendering from Persian",
+          "source_role": "incumbent_official",
+          "source_genre": "incumbent broadcast excerpt reproduced with source note in a doctoral thesis",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://etheses.lse.ac.uk/2837/1/U615786.pdf",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "Mohammad Reza Shah 5 November 1978 speech official English text",
+          "discovery_result_url": "https://etheses.lse.ac.uk/2837/1/U615786.pdf",
+          "access_and_license": "Public institutional-repository thesis retained for research citation under repository and author terms.",
+          "translation_lineage": "The thesis attributes the English excerpt to a December 1978 Imperial Iranian Embassy press release; the Persian broadcast and full press release remain separate verification targets.",
+          "expected_trace_production": "The Shah's public acknowledgment of crisis, promise of constitutional reform, and framing of order and revolutionary demands.",
+          "known_pre_acquisition_limits": [
+            "The retained item is a partial reproduction, not the complete Persian broadcast or original press release.",
+            "A public concession speech records intended framing, not implementation, coercive control, or private belief."
+          ]
+        },
+        {
+          "source_id": "iran1978_khomeini_november_speech",
+          "case_id": "case_c9a372ce5364d2c9f184",
+          "need_id": "iran1978_79_coalition_coercion_displacement",
+          "work_id": "iran1978_work_khomeini_sahifeh_november",
+          "title": "The progress of the movement and the futility of the military government",
+          "author_or_originator": "Ruhollah Khomeini",
+          "publisher": "Imam Khomeini works portal, citing Sahifeh-ye Imam",
+          "publication_date": "1978-11-03; digital edition current",
+          "language": "English translation from Persian",
+          "source_role": "challenger_participant",
+          "source_genre": "opposition leader speech in an official collected-works portal",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://emam.com/posts/view/14668/Speech-%5BThe-progress-of-the-movement-and-the-futility-of-the-military-government%5D",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "Khomeini November 1978 speech military government movement full text",
+          "discovery_result_url": "https://emam.com/posts/view/14668/Speech-%5BThe-progress-of-the-movement-and-the-futility-of-the-military-government%5D",
+          "access_and_license": "Public collected-works page retained for research citation under portal terms.",
+          "translation_lineage": "Portal English translation of a speech cataloged in Sahifeh-ye Imam; exact Persian edition and translator must be retained if available.",
+          "expected_trace_production": "A challenger leader's contemporaneous account of movement progress, regime retreat, military government, and replacement claims.",
+          "known_pre_acquisition_limits": [
+            "A leader's speech is strategic mobilizing communication and cannot establish coalition-wide preferences or compliance.",
+            "The portal is maintained by institutions of the successor regime and its edition and translation require source criticism."
+          ]
+        },
+        {
+          "source_id": "iran1979_us_reporting_archive",
+          "case_id": "case_c9a372ce5364d2c9f184",
+          "need_id": "iran1978_79_coalition_coercion_displacement",
+          "work_id": "iran1979_work_nsarchive_reporting_collection",
+          "title": "Iran's 1979 Revolution Revisited: Failures (and a Few Successes) of U.S. Intelligence and Diplomatic Reporting",
+          "author_or_originator": "U.S. diplomatic and intelligence officials; selected and introduced by Malcolm Byrne",
+          "publisher": "National Security Archive, George Washington University",
+          "publication_date": "2019 collection of 1977-1979 records",
+          "language": "English",
+          "source_role": "external_observer",
+          "source_genre": "declassified diplomatic and intelligence document collection with editorial introduction",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://nsarchive.gwu.edu/briefing-book/iran/2019-02-11/irans-1979-revolution-revisited-failures-few-successes-us-intelligence-diplomatic-reporting",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "National Security Archive Iranian revolution 1979 intelligence diplomatic reporting",
+          "discovery_result_url": "https://nsarchive.gwu.edu/briefing-book/iran/2019-02-11/irans-1979-revolution-revisited-failures-few-successes-us-intelligence-diplomatic-reporting",
+          "access_and_license": "Public research archive collection retained for research citation under archive and underlying government-record terms.",
+          "translation_lineage": "English-language U.S. records; reported Iranian speech and conduct may be translated, summarized, or filtered through embassy access.",
+          "expected_trace_production": "Time-indexed external reporting on regime stability, opposition organization, military options, elite decisions, and U.S. policy uncertainty.",
+          "known_pre_acquisition_limits": [
+            "The collection was selected to evaluate intelligence performance and is not a complete diplomatic archive.",
+            "U.S. observers had restricted opposition access and their forecasts and policy preferences must be separated from observations."
+          ]
+        },
+        {
+          "source_id": "iran1979_milani_overview",
+          "case_id": "case_c9a372ce5364d2c9f184",
+          "need_id": "iran1978_79_coalition_coercion_displacement",
+          "work_id": "iran1979_work_stanford_milani_transcript",
+          "title": "The Iranian Revolution: A Discussion with Dr. Abbas Milani",
+          "author_or_originator": "Abbas Milani",
+          "publisher": "Stanford Program on International and Cross-Cultural Education",
+          "publication_date": "circa 2019",
+          "language": "English",
+          "source_role": "scholarly_historiography",
+          "source_genre": "scholarly educational lecture transcript",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://fsi9-prod.s3.us-west-1.amazonaws.com/s3fs-public/iranian_revolution_transcript.pdf",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "Stanford Iranian Revolution Abbas Milani transcript PDF",
+          "discovery_result_url": "https://fsi9-prod.s3.us-west-1.amazonaws.com/s3fs-public/iranian_revolution_transcript.pdf",
+          "access_and_license": "Public Stanford educational transcript retained for research citation under stated copyright terms.",
+          "translation_lineage": "English lecture transcript; Persian-language evidence is summarized rather than reproduced.",
+          "expected_trace_production": "A concise scholarly interpretation of participation, opposition organization, regime replacement, and the distinction between the anti-Shah coalition and later clerical rule.",
+          "known_pre_acquisition_limits": [
+            "The three-page educational transcript is interpretive and too compressed to anchor a complete event chronology.",
+            "Several broad comparative and causal claims require verification against the underlying scholarship and primary records."
+          ]
+        }
+      ],
+      "source_role_dispositions": [
+        {"source_role": "incumbent_official", "disposition": "candidate_supplied", "source_ids": ["iran1978_shah_november_address"], "rationale": "The Shah's broadcast directly states incumbent framing, concessions, and claimed constitutional authority."},
+        {"source_role": "challenger_participant", "disposition": "candidate_supplied", "source_ids": ["iran1978_khomeini_november_speech"], "rationale": "Khomeini's contemporaneous speech states a leading challenger position during escalation."},
+        {"source_role": "external_observer", "disposition": "candidate_supplied", "source_ids": ["iran1979_us_reporting_archive"], "rationale": "Declassified U.S. records provide time-indexed external observation while preserving policy interests and forecasting failures."},
+        {"source_role": "scholarly_historiography", "disposition": "candidate_supplied", "source_ids": ["iran1979_milani_overview"], "rationale": "Milani supplies an explicit scholarly interpretation of participation, organization, and regime replacement."}
+      ]
+    },
+    {
+      "case_id": "case_00adb6a1581564863393",
+      "need_id": "france1968_construct_authority_endpoint",
+      "focal_need": {
+        "need_id": "france1968_construct_authority_endpoint",
+        "case_id": "case_00adb6a1581564863393",
+        "priority": "high",
+        "source_class": "event_chronology",
+        "inferential_question": "Did the May-June 1968 movement constitute a nationally connected challenge directed at replacing sovereign governing authority, or a heterogeneous social and workplace transformation movement that disrupted but did not form an alternative national authority?",
+        "diagnostic_value": "The case tests the study's unit boundary. Mobilization scale, revolutionary language, temporary administrative paralysis, and political consequences are insufficient by themselves; the trace must resolve authority target, organizational connectedness, coercive availability, and the electoral-restoration endpoint.",
+        "source_risks": [
+          "Participant and retrospective accounts disagree over whether the movement sought state power at all.",
+          "Paris, student, union, and factory experiences cannot be assumed to represent one nationally coordinated actor.",
+          "Later cultural influence can be mistaken for contemporaneous sovereign-authority displacement."
+        ],
+        "stop_when": "All four roles are assessed; national connectedness, explicit authority claims or their absence, incumbent coercive posture, and the 23 June endpoint have exact anchors; and the construct finding is recorded as pass, fail, or unresolved before substantive comparison."
+      },
+      "expected_trace_production": [
+        "De Gaulle's public definition of the crisis, claimed legal authority, coercive warning, dissolution, and electoral route.",
+        "Worker-student participant records showing organization, goals, coordination limits, and interpretations of failure.",
+        "U.S. diplomatic records showing contemporary uncertainty about governmental control and external assessment.",
+        "Scholarship distinguishing revolutionary form, social aims, organizational reach, and a bid for state power."
+      ],
+      "inclusion_rules": [
+        "Retain direct records bearing on cross-sector and geographic connectedness, authority-seeking claims, coercive posture, government response, and the bounded election endpoint.",
+        "Treat movement labels and revolutionary rhetoric as propositions to interpret, not automatic construct admission."
+      ],
+      "exclusion_rules": [
+        "Do not infer a sovereign-authority challenge solely from strike size, barricades, occupied institutions, or economic paralysis.",
+        "Do not use later cultural transformation or de Gaulle's 1969 resignation to change the endpoint bounded at 23 June 1968."
+      ],
+      "candidate_sources": [
+        {
+          "source_id": "france1968_degaulle_documents",
+          "case_id": "case_00adb6a1581564863393",
+          "need_id": "france1968_construct_authority_endpoint",
+          "work_id": "france1968_work_degaulle_foundation_documents",
+          "title": "May 1968 documents, including Charles de Gaulle's 30 May radio address",
+          "author_or_originator": "Charles de Gaulle and senior French executive officials",
+          "publisher": "Fondation Charles de Gaulle",
+          "publication_date": "May-June 1968 records; digital documentary collection current",
+          "language": "French",
+          "source_role": "incumbent_official",
+          "source_genre": "official speeches and senior-official notes in a documentary collection",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://www.charles-de-gaulle.org/lhomme/dossiers-thematiques/mai-1968/documents/",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "de Gaulle May 30 1968 speech official full text documents",
+          "discovery_result_url": "https://www.charles-de-gaulle.org/lhomme/dossiers-thematiques/mai-1968/documents/",
+          "access_and_license": "Public foundation documentary pages retained for research citation under site terms.",
+          "translation_lineage": "French originals or transcriptions; any English rendering must be marked as analyst or model translation and checked against the retained French text.",
+          "expected_trace_production": "Incumbent claims about legal authority, dissolution, elections, coercive readiness, and restoration of governmental initiative.",
+          "known_pre_acquisition_limits": [
+            "The foundation is institutionally associated with de Gaulle and selects documents around his leadership.",
+            "Public speeches describe intended authority and threats but do not establish operational coercive readiness or public reception."
+          ]
+        },
+        {
+          "source_id": "france1968_worker_student_committees",
+          "case_id": "case_00adb6a1581564863393",
+          "need_id": "france1968_construct_authority_endpoint",
+          "work_id": "france1968_work_perlman_gregoire",
+          "title": "Worker-Student Action Committees: France May '68",
+          "author_or_originator": "Roger Gregoire and Fredy Perlman",
+          "publisher": "Black & Red; digital transcription by The Anarchist Library",
+          "publication_date": "1969 account based on May-June 1968 participation",
+          "language": "English",
+          "source_role": "challenger_participant",
+          "source_genre": "participant chronology and self-critique of worker-student action committees",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://theanarchistlibrary.org/library/roger-gregoire-fredy-perlman-worker-student-action-committees-france-may-68",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "Worker Student Action Committees France May 68 full text Perlman Gregoire",
+          "discovery_result_url": "https://theanarchistlibrary.org/library/roger-gregoire-fredy-perlman-worker-student-action-committees-france-may-68",
+          "access_and_license": "Public digital transcription with publication lineage; retained for research citation under host and underlying work terms.",
+          "translation_lineage": "English participant account incorporating contemporary English writing and reported or translated French leaflets; individual quoted leaflets require provenance checks.",
+          "expected_trace_production": "Participant evidence on factory occupations, committee links, union barriers, revolutionary goals, and retrospective explanations of organizational limits.",
+          "known_pre_acquisition_limits": [
+            "The authors were committed participants and their account privileges action-committee and libertarian interpretations.",
+            "The 1969 synthesis combines near-contemporaneous reports with retrospective evaluation and embedded leaflets of differing provenance."
+          ]
+        },
+        {
+          "source_id": "france1968_us_diplomatic_telegram",
+          "case_id": "case_00adb6a1581564863393",
+          "need_id": "france1968_construct_authority_endpoint",
+          "work_id": "france1968_work_frus_telegram_246",
+          "title": "Telegram from the Department of State to the Embassy in France, 24 May 1968",
+          "author_or_originator": "U.S. Department of State",
+          "publisher": "Foreign Relations of the United States, Office of the Historian",
+          "publication_date": "1968-05-24; documentary edition current",
+          "language": "English",
+          "source_role": "external_observer",
+          "source_genre": "contemporaneous diplomatic telegram in an official documentary edition",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://history.state.gov/historicaldocuments/frus1964-68v06/d246",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "FRUS France May 1968 telegram political crisis",
+          "discovery_result_url": "https://history.state.gov/historicaldocuments/frus1964-68v06/d246",
+          "access_and_license": "Public U.S. government documentary edition retained for research citation.",
+          "translation_lineage": "English-language U.S. record; French statements and conditions may be summarized through diplomatic reporting.",
+          "expected_trace_production": "Contemporaneous external assessment of the political crisis, governmental control, and implications for French institutions and foreign policy.",
+          "known_pre_acquisition_limits": [
+            "One Washington instruction cannot establish conditions across France or private French executive deliberation.",
+            "U.S. officials interpreted events through alliance and foreign-policy concerns and incomplete information."
+          ]
+        },
+        {
+          "source_id": "france1968_feenberg_archives",
+          "case_id": "case_00adb6a1581564863393",
+          "need_id": "france1968_construct_authority_endpoint",
+          "work_id": "france1968_work_feenberg_archives",
+          "title": "The May 1968 Archives: A Presentation of the Anti-Technocratic Struggle in May 1968",
+          "author_or_originator": "Andrew Feenberg",
+          "publisher": "PhaenEx, hosted by Simon Fraser University",
+          "publication_date": "2009",
+          "language": "English with translated French leaflets",
+          "source_role": "scholarly_historiography",
+          "source_genre": "peer-reviewed scholarly interpretation grounded in an archive and participant experience",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://www.sfu.ca/~andrewf/books/May_Archive_Phaenex.pdf",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "Andrew Feenberg May 1968 archives PDF anti-technocratic struggle",
+          "discovery_result_url": "https://www.sfu.ca/~andrewf/books/May_Archive_Phaenex.pdf",
+          "access_and_license": "Public author-hosted journal PDF retained for research citation under article terms.",
+          "translation_lineage": "English scholarly article quoting English translations of French leaflets held in the Simon Fraser University archive.",
+          "expected_trace_production": "An explicit argument about whether the movement sought state power, its cross-sector reach, organizational limits, and alternative participatory aims.",
+          "known_pre_acquisition_limits": [
+            "Feenberg discloses his participation and archival selection bias, so this is not an independent neutral account.",
+            "The article interprets political meaning more fully than the formal authority endpoint and must be paired with incumbent and diplomatic records."
+          ]
+        }
+      ],
+      "source_role_dispositions": [
+        {"source_role": "incumbent_official", "disposition": "candidate_supplied", "source_ids": ["france1968_degaulle_documents"], "rationale": "The de Gaulle documentary collection states the incumbent's authority claim, institutional response, and electoral route."},
+        {"source_role": "challenger_participant", "disposition": "candidate_supplied", "source_ids": ["france1968_worker_student_committees"], "rationale": "Gregoire and Perlman document action-committee aims, connections, and constraints from within the movement."},
+        {"source_role": "external_observer", "disposition": "candidate_supplied", "source_ids": ["france1968_us_diplomatic_telegram"], "rationale": "The FRUS telegram supplies a contemporaneous external government assessment with explicit alliance interests."},
+        {"source_role": "scholarly_historiography", "disposition": "candidate_supplied", "source_ids": ["france1968_feenberg_archives"], "rationale": "Feenberg directly analyzes revolutionary form, authority strategy, cross-sector reach, and participant-selection limits."}
+      ]
+    }
+  ]
+}

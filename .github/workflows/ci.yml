@@ -1,0 +1,125 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Full history, not the default shallow tip. Several evaluation
+          # entry points verify custody by resolving the preregistration
+          # commit they were designed against - `git cat-file -e <sha>` - so
+          # on a depth-1 clone they raise "preregistration commit is
+          # unavailable", which reads as a custody violation rather than a
+          # missing object.
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Authenticate the private dependencies
+        # Two dependencies live in private repositories that a runner has no
+        # credentials for: open_web_retrieval, pinned in requirements.txt, and
+        # llm_client, pinned by revision in config/llm_client_runtime.json.
+        # Without both, 78 test files fail at collection and the job never runs
+        # a single test.
+        #
+        # These use read-only deploy keys rather than a personal access token
+        # on purpose. A PAT able to read one private repo on this account can
+        # in practice reach all of them, so a workflow secret holding one hands
+        # that reach to anything able to run a step here. A deploy key is bound
+        # to a single repository and registered read-only, so a leak exposes a
+        # repository this workflow could already read.
+        #
+        # Each key gets its own Host alias because both resolve to github.com
+        # and SSH would otherwise offer the wrong identity. IdentitiesOnly stops
+        # either key being offered anywhere else.
+        #
+        # Rotate by deleting the deploy key on the relevant repository and
+        # replacing the matching secret; nothing else depends on them.
+        env:
+          OWR_DEPLOY_KEY: ${{ secrets.OPEN_WEB_RETRIEVAL_DEPLOY_KEY }}
+          LLM_CLIENT_DEPLOY_KEY: ${{ secrets.LLM_CLIENT_DEPLOY_KEY }}
+        run: |
+          set -euo pipefail
+          for name in OWR_DEPLOY_KEY LLM_CLIENT_DEPLOY_KEY; do
+            if [ -z "${!name}" ]; then
+              echo "$name is not set; private dependencies cannot be installed." >&2
+              exit 1
+            fi
+          done
+          mkdir -p ~/.ssh
+          printf '%s\n' "$OWR_DEPLOY_KEY" > ~/.ssh/owr
+          printf '%s\n' "$LLM_CLIENT_DEPLOY_KEY" > ~/.ssh/llmc
+          chmod 600 ~/.ssh/owr ~/.ssh/llmc
+          ssh-keyscan -t ed25519 github.com > ~/.ssh/known_hosts 2>/dev/null
+          {
+            printf 'Host github-owr\n  HostName github.com\n  User git\n  IdentityFile ~/.ssh/owr\n  IdentitiesOnly yes\n'
+            printf 'Host github-llmc\n  HostName github.com\n  User git\n  IdentityFile ~/.ssh/llmc\n  IdentitiesOnly yes\n'
+          } > ~/.ssh/config
+          chmod 600 ~/.ssh/config
+          # Rewrite only these two repositories, so neither key is ever offered
+          # for any other host or repository.
+          git config --global \
+            url."git@github-owr:BrianMills2718/open_web_retrieval".insteadOf \
+            "https://github.com/BrianMills2718/open_web_retrieval"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Provision the pinned llm_client runtime
+        # This mirrors `make bootstrap` rather than approximating it. CI used to
+        # `pip install llm_client @ git+...` at the pinned revision, on the
+        # grounds that provisioning needs a local checkout a runner does not
+        # have. It does have one available - the deploy key above can clone
+        # llm_client, and the launcher already reads LLM_CLIENT_SOURCE_REPO for
+        # exactly this - so the approximation was not required.
+        #
+        # It also cost six tests. The observability and severity suites spawn
+        # governed subprocesses through the launcher, which resolves the
+        # provisioned worktree under ~/.local/share/process_tracing/llm_client/
+        # and fails closed when it is absent. Under the install-only setup those
+        # six could never pass on a runner, and their failure was
+        # indistinguishable from a real regression.
+        #
+        # `-e` is required, for the reason `make bootstrap` records:
+        # pt.runtime_binding proves the revision by running git against the
+        # installed package's own location, and a non-editable install copies
+        # files with no .git.
+        run: |
+          set -euo pipefail
+          revision="$(python -c "import json;print(json.load(open('config/llm_client_runtime.json'))['revision'])")"
+          echo "Provisioning llm_client at pinned revision ${revision}"
+          git clone --quiet git@github-llmc:BrianMills2718/llm_client.git "$HOME/llm_client_source"
+          echo "LLM_CLIENT_SOURCE_REPO=$HOME/llm_client_source" >> "$GITHUB_ENV"
+          export LLM_CLIENT_SOURCE_REPO="$HOME/llm_client_source"
+          python scripts/runtime/llm_client_runtime.py provision
+          pip install -e "$(python scripts/runtime/llm_client_runtime.py check)"
+
+      - name: Run tests
+        run: PYTHONPATH=. python -m pytest tests -q --tb=short
+
+  mypy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        # requirements-container.txt omits open_web_retrieval; mypy's
+        # --ignore-missing-imports treats it as untyped rather than needing
+        # it importable, so this job passes without the PAT secret above.
+        run: pip install -r requirements-container.txt
+
+      - name: Run mypy
+        run: python -m mypy pt --ignore-missing-imports

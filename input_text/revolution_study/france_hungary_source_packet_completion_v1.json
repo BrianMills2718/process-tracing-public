@@ -1,0 +1,462 @@
+{
+  "schema_version": "revolution-ncase-source-packet-specification/v1",
+  "study_id": "revolution_ten_case_mvp_v1",
+  "cohort_id": "france_hungary_source_cohort_v1",
+  "design_id": "france_hungary_complete_source_packets_v1",
+  "ncase_study_sha256": "e6909d5a1b641075e48a57ae74c5c3def7d9d1aae1a25a1231d07b2c513aa294",
+  "accepted_selection_sha256": "ccfa0e91b8a79180314b03bed26e444d7e1bb3972495b5962749fc53e9b86a47",
+  "upstream_source_manifest_sha256": "31f7dc78ce83b638b47b115435f2c4f0b8664609a5d13519defcfa7e0a4e8e0f",
+  "frozen_at": "2026-08-14T03:00:00Z",
+  "shared_constructs": [
+    "bounded sovereign-authority displacement",
+    "incumbent coercive cohesion, fracture, defection, or external reinforcement",
+    "mass mobilization and challenger coordination",
+    "institutional persistence, reorganization, or restoration",
+    "timing of provisional and durable authority transfer"
+  ],
+  "shared_questions": [
+    "When did incumbent coercive cohesion, defection, or external reinforcement change relative to mass mobilization and the bounded authority outcome?",
+    "Which contemporaneous traces distinguish domestic institutional breakdown from foreign intervention, and which transitions remain unobservable in the admitted corpus?",
+    "How do source genre, audience, purpose, access, survival, translation, and dependence limit rival-relative judgments in each case?"
+  ],
+  "asymmetry_policy": "Complete case-local phase and endpoint needs without equalizing document counts. Preserve France's decade-long legal and regime succession, Hungary's compressed domestic rupture and foreign-intervention record, every translation and edition layer, and all shared source ancestry.",
+  "stopping_policy": "Stop when the inherited opening need plus both additional needs for each case have exact admitted or source-limited dispositions, all four analytical roles are dispositioned across the complete packet, the pivotal phase and endpoint claims have contextual anchors, and a separate reviewer either licenses bounded source-conditional tracing or names the remaining block.",
+  "non_claims": [
+    "Three source needs do not establish archive completeness, equal observability, or historical truth.",
+    "Trace readiness licenses only a bounded source-conditional CaseTrace and does not require every phase or causal link to be resolved.",
+    "Repeated documentary editions, institutional summaries, translations, and archival ancestry are not independent corroboration.",
+    "The France-Hungary execution cohort is not a matched-pair estimate or a ten-case causal conclusion."
+  ],
+  "needs": [
+    {
+      "case_id": "case_829e1f5a806ecf64cd5d",
+      "need_id": "fr_institutional_phase_transitions",
+      "focal_need": {
+        "need_id": "fr_institutional_phase_transitions",
+        "case_id": "case_829e1f5a806ecf64cd5d",
+        "priority": "high",
+        "source_class": "contemporaneous_official_record",
+        "inferential_question": "Which legal and coercive reorganizations distinguish constitutional monarchy, republican displacement of monarchy, and wartime mass mobilization between 1791 and 1793?",
+        "diagnostic_value": "The need prevents the opening rupture of 1789 from standing in for the distinct institutional and coercive transitions that followed.",
+        "source_risks": [
+          "Official constitutional and decree texts state formal authority but not implementation or compliance.",
+          "English documentary editions may share Anderson's 1908 translation and selection lineage.",
+          "The selected transitions omit many conflicts and cannot make the decade one connected causal chain."
+        ],
+        "stop_when": "The 1791 constitutional settlement, the 1792 abolition of monarchy, and the 1793 organization of mass coercion each have an exact contextual anchor or an explicit source-limit disposition."
+      },
+      "expected_trace_production": [
+        "Formal redistribution of sovereignty and executive authority in the 1791 Constitution.",
+        "A contemporaneous revolutionary-authority claim abolishing monarchy in September 1792.",
+        "The Committee of Public Safety's August 1793 organization of population, production, and command for war."
+      ],
+      "inclusion_rules": [
+        "Retain institutional documentary texts with explicit edition lineage and dates inside the frozen episode.",
+        "Admit only passages bearing on sovereign authority, institutional replacement, public force, requisition, or command organization."
+      ],
+      "exclusion_rules": [
+        "Do not infer implementation, popular consent, military effectiveness, or durable consolidation from enacted text alone.",
+        "Do not treat several documents reproduced from the same editorial tradition as independent witnesses."
+      ],
+      "candidate_sources": [
+        {
+          "source_id": "fr_constitution_1791_perpignan",
+          "case_id": "case_829e1f5a806ecf64cd5d",
+          "need_id": "fr_institutional_phase_transitions",
+          "work_id": "fr_work_constitution_1791",
+          "title": "Constitution de 1791",
+          "author_or_originator": "French National Constituent Assembly",
+          "publisher": "Digithèque de matériaux juridiques et politiques, Université de Perpignan",
+          "publication_date": "1791-09-03",
+          "language": "French",
+          "source_role": "incumbent_official",
+          "source_genre": "constitutional text reproduced by a university legal-document archive",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://mjp.univ-perp.fr/france/co1791.htm",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "French Constitution 1791 full text university",
+          "discovery_result_url": "https://mjp.univ-perp.fr/france/co1791.htm",
+          "access_and_license": "Public university legal archive retained for research citation and exact-source audit subject to site terms.",
+          "translation_lineage": "French constitutional text; no English translation is supplied or independently aligned in this packet.",
+          "expected_trace_production": "Formal location of sovereignty, representative institutions, royal executive power, public force, and abdication conditions in the 1791 settlement.",
+          "known_pre_acquisition_limits": [
+            "A constitutional text establishes enacted institutional design rather than actual obedience or governing capacity.",
+            "The archive reproduction has not been collated against the signed archival original."
+          ]
+        },
+        {
+          "source_id": "fr_national_convention_1792_hanover",
+          "case_id": "case_829e1f5a806ecf64cd5d",
+          "need_id": "fr_institutional_phase_transitions",
+          "work_id": "fr_work_national_convention_1792",
+          "title": "The National Convention: Abolition of Monarchy",
+          "author_or_originator": "French National Convention",
+          "publisher": "Hanover Historical Texts Project, Hanover College",
+          "publication_date": "1792-09-21",
+          "language": "English translation from French",
+          "source_role": "challenger_participant",
+          "source_genre": "translated convention debate and decree in a university historical-text collection",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://history.hanover.edu/texts/natcon.html",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "National Convention abolition monarchy 1792 primary source university",
+          "discovery_result_url": "https://history.hanover.edu/texts/natcon.html",
+          "access_and_license": "Public educational transcription retained for research citation and exact-source audit subject to site terms.",
+          "translation_lineage": "English transcription from an identified historical documentary edition; the French proceedings and full translation apparatus are not retained.",
+          "expected_trace_production": "The Convention's contemporaneous displacement of monarchy and claims about popular sovereignty and new governing authority.",
+          "known_pre_acquisition_limits": [
+            "A selected debate excerpt cannot represent all deputies, factions, or the implementation of republican authority.",
+            "The translated educational edition is not independent of its underlying print source."
+          ]
+        },
+        {
+          "source_id": "fr_levee_en_masse_1793_fordham",
+          "case_id": "case_829e1f5a806ecf64cd5d",
+          "need_id": "fr_institutional_phase_transitions",
+          "work_id": "fr_work_levee_en_masse_1793",
+          "title": "The Levée en Masse, 23 August 1793",
+          "author_or_originator": "French National Convention and Committee of Public Safety",
+          "publisher": "Internet Modern History Sourcebook, Fordham University",
+          "publication_date": "1793-08-23",
+          "language": "English translation from French",
+          "source_role": "incumbent_official",
+          "source_genre": "translated wartime requisition decree in a university sourcebook",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://sourcebooks.web.fordham.edu/mod/1793levee.asp",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "site:sourcebooks.web.fordham.edu levee en masse 1793",
+          "discovery_result_url": "https://sourcebooks.web.fordham.edu/mod/1793levee.asp",
+          "access_and_license": "Public educational transcription retained for research citation and exact-source audit subject to sourcebook terms.",
+          "translation_lineage": "English text from F. M. Anderson's 1908 documentary edition, sharing an editorial lineage with other Anderson-derived documents.",
+          "expected_trace_production": "Formal mass requisition, production direction, and delegated command powers linking the revolutionary state to wartime coercive organization.",
+          "known_pre_acquisition_limits": [
+            "The decree cannot by itself establish enforcement, compliance, army size, or battlefield effectiveness.",
+            "Its Anderson edition may be dependent on other retained translated constitutional materials."
+          ]
+        }
+      ],
+      "source_role_dispositions": [
+        {"source_role": "incumbent_official", "disposition": "candidate_supplied", "source_ids": ["fr_constitution_1791_perpignan", "fr_levee_en_masse_1793_fordham"], "rationale": "Two governing legal texts cover constitutional settlement and wartime coercive organization."},
+        {"source_role": "challenger_participant", "disposition": "candidate_supplied", "source_ids": ["fr_national_convention_1792_hanover"], "rationale": "The Convention record captures a revolutionary authority displacing monarchy."},
+        {"source_role": "external_observer", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "External observation remains in the inherited opening packet and is not relabeled here."},
+        {"source_role": "scholarly_historiography", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "Scholarly phase interpretation remains in the inherited packet and the endpoint need."}
+      ]
+    },
+    {
+      "case_id": "case_829e1f5a806ecf64cd5d",
+      "need_id": "fr_brumaire_endpoint",
+      "focal_need": {
+        "need_id": "fr_brumaire_endpoint",
+        "case_id": "case_829e1f5a806ecf64cd5d",
+        "priority": "high",
+        "source_class": "event_chronology",
+        "inferential_question": "What combination of military leverage, legislative displacement, and constitutional redesign produced the bounded 9 November 1799 endpoint?",
+        "diagnostic_value": "The endpoint distinguishes durable revolutionary state reorganization from an unsupported claim that 1789 alone completed the transformation.",
+        "source_risks": [
+          "Bonaparte's proclamation is a strategic self-justification issued after the coup.",
+          "Later state institutional pages can narrate Brumaire teleologically through Napoleon's eventual rule.",
+          "The episode boundary precedes full implementation and plebiscitary ratification of the Year VIII constitution."
+        ],
+        "stop_when": "The military-political seizure and the constitutional concentration of executive authority each have exact anchors, while implementation beyond 9 November is explicitly treated as endpoint context rather than in-episode evidence."
+      },
+      "expected_trace_production": [
+        "Bonaparte's immediate public justification of military-backed political intervention.",
+        "An institutional chronology of the Councils' displacement and provisional consular authority.",
+        "The Year VIII constitutional allocation of executive and legislative authority, clearly labeled as post-boundary endpoint context."
+      ],
+      "inclusion_rules": [
+        "Retain the coup actor's contemporaneous proclamation and French state institutional reproductions with archival or legal lineage.",
+        "Admit post-9 November constitutional text only to characterize the bounded endpoint and never as proof of an earlier causal transition."
+      ],
+      "exclusion_rules": [
+        "Do not infer popular enthusiasm, legality, or inevitability from Bonaparte's proclamation or later state narrative.",
+        "Do not extend the causal episode into the Consulate or Empire while using later implementation as if contemporaneous with the coup."
+      ],
+      "candidate_sources": [
+        {
+          "source_id": "fr_bonaparte_proclamation_brumaire_1799",
+          "case_id": "case_829e1f5a806ecf64cd5d",
+          "need_id": "fr_brumaire_endpoint",
+          "work_id": "fr_work_bonaparte_proclamation_brumaire_1799",
+          "title": "Bonaparte's Proclamation to the French People on 19 Brumaire",
+          "author_or_originator": "Napoleon Bonaparte",
+          "publisher": "Fondation Napoléon",
+          "publication_date": "1799-11-10",
+          "language": "English translation from French",
+          "source_role": "challenger_participant",
+          "source_genre": "contemporaneous coup-leader proclamation reproduced with archival image and edition note",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/bonapartes-proclamation-to-the-french-people-on-19-brumaire/",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "Bonaparte proclamation 19 Brumaire full text institutional archive",
+          "discovery_result_url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/bonapartes-proclamation-to-the-french-people-on-19-brumaire/",
+          "access_and_license": "Public historical foundation page retained for research citation and exact-source audit subject to publisher terms.",
+          "translation_lineage": "English translation published in the 1801 Annual Register; the page identifies the French National Archives image but does not supply a full independent translation audit.",
+          "expected_trace_production": "Bonaparte's immediate claims about institutional division, Council authorization, military action, and the displacement of legislative opposition.",
+          "known_pre_acquisition_limits": [
+            "The proclamation is a strategic post-coup narrative by the principal beneficiary.",
+            "The 1801 English translation and modern page are editorial layers, not independent corroboration."
+          ]
+        },
+        {
+          "source_id": "fr_brumaire_assembly_history",
+          "case_id": "case_829e1f5a806ecf64cd5d",
+          "need_id": "fr_brumaire_endpoint",
+          "work_id": "fr_work_brumaire_assembly_history",
+          "title": "The Coup d'État of 18 and 19 Brumaire, Year VIII",
+          "author_or_originator": "French National Assembly historical and heritage service",
+          "publisher": "Assemblée nationale",
+          "publication_date": "undated institutional history",
+          "language": "French",
+          "source_role": "scholarly_historiography",
+          "source_genre": "institutional historical chronology with reproduced legislative and visual records",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/le-coup-d-etat-des-18-et-19-brumaire-an-viii",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "site:assemblee-nationale.fr coup 18 19 Brumaire history",
+          "discovery_result_url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/le-coup-d-etat-des-18-et-19-brumaire-an-viii",
+          "access_and_license": "Public French parliamentary history page retained for research citation and exact-source audit subject to institutional terms.",
+          "translation_lineage": "French institutional narrative; no English translation or full editorial apparatus is supplied.",
+          "expected_trace_production": "A dated institutional chronology of the Councils, troop command, legislative expulsion, provisional consuls, and transition to the Year VIII constitution.",
+          "known_pre_acquisition_limits": [
+            "A later parliamentary narrative may compress controversy and select records around a canonical endpoint.",
+            "Reproduced quotations and images remain dependent on their underlying legislative and archival works."
+          ]
+        },
+        {
+          "source_id": "fr_constitution_year_viii_elysee",
+          "case_id": "case_829e1f5a806ecf64cd5d",
+          "need_id": "fr_brumaire_endpoint",
+          "work_id": "fr_work_constitution_year_viii",
+          "title": "Constitution of 22 Frimaire, Year VIII",
+          "author_or_originator": "French consular commissions and consuls",
+          "publisher": "Élysée, Presidency of the French Republic",
+          "publication_date": "1799-12-13",
+          "language": "French",
+          "source_role": "incumbent_official",
+          "source_genre": "constitutional text and consular proclamation reproduced from French National Archives lineage",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://www.elysee.fr/la-presidence/la-constitution-du-22-frimaire-an-viii-13-decembre-1799",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "official French Constitution Year VIII full text",
+          "discovery_result_url": "https://www.elysee.fr/la-presidence/la-constitution-du-22-frimaire-an-viii-13-decembre-1799",
+          "access_and_license": "Public French presidency page with National Archives reference, retained for research citation and exact-source audit.",
+          "translation_lineage": "French constitutional text and proclamation; no English translation is supplied in this packet.",
+          "expected_trace_production": "Post-boundary endpoint context for institutional concentration, citizen lists, executive authority, and the consuls' claim that the Revolution was stabilized and ended.",
+          "known_pre_acquisition_limits": [
+            "The constitution postdates the 9 November boundary and can characterize the endpoint only under that explicit timing limit.",
+            "Promulgated design does not prove popular acceptance, actual implementation, or durability by itself."
+          ]
+        }
+      ],
+      "source_role_dispositions": [
+        {"source_role": "incumbent_official", "disposition": "candidate_supplied", "source_ids": ["fr_constitution_year_viii_elysee"], "rationale": "The later consular legal text characterizes the endpoint under an explicit post-boundary limit."},
+        {"source_role": "challenger_participant", "disposition": "candidate_supplied", "source_ids": ["fr_bonaparte_proclamation_brumaire_1799"], "rationale": "The coup leader's immediate proclamation exposes his claims and incentives."},
+        {"source_role": "external_observer", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "The inherited opening packet retains the external observer; no endpoint observer is manufactured here."},
+        {"source_role": "scholarly_historiography", "disposition": "candidate_supplied", "source_ids": ["fr_brumaire_assembly_history"], "rationale": "The National Assembly history supplies a source-mediated institutional chronology."}
+      ]
+    },
+    {
+      "case_id": "case_df5e5dd293f3bf14155c",
+      "need_id": "hu_domestic_authority_fracture",
+      "focal_need": {
+        "need_id": "hu_domestic_authority_fracture",
+        "case_id": "case_df5e5dd293f3bf14155c",
+        "priority": "high",
+        "source_class": "security_apparatus_record",
+        "inferential_question": "What domestic student, worker, police, military, and governmental traces show that incumbent authority was provisionally displaced rather than continuously cohesive?",
+        "diagnostic_value": "The need separates domestic authority fracture from the later fact of Soviet-backed defeat.",
+        "source_risks": [
+          "The student program states demands and intended coordination rather than achieved governing capacity.",
+          "The UN committee lacked access to Hungary and relied on refugees, broadcasts, official publications, and submitted records.",
+          "Witnesses and documentary summaries may share underlying events and politically selected testimony."
+        ],
+        "stop_when": "Challenger demands and at least one independently produced record of domestic police, military, worker-council, or governmental fracture are anchored with the UN access limitation explicit."
+      },
+      "expected_trace_production": [
+        "The 22 October student movement's program for Soviet withdrawal, governmental reorganization, rights, and economic change.",
+        "A source-method-disclosed record of police, army, worker-council, and governmental behavior during provisional authority displacement."
+      ],
+      "inclusion_rules": [
+        "Retain the attributed student resolution and the official UN report with its methods and access limits.",
+        "Admit only passages that distinguish demands, observed or reported organizational change, security-force conduct, and provisional authority."
+      ],
+      "exclusion_rules": [
+        "Do not treat the student demands as proof they were implemented or represented every challenger.",
+        "Do not treat the UN report's repeated testimony, broadcasts, and documents as independent event-level corroboration without ancestry."
+      ],
+      "candidate_sources": [
+        {
+          "source_id": "hu_student_sixteen_points_1956",
+          "case_id": "case_df5e5dd293f3bf14155c",
+          "need_id": "hu_domestic_authority_fracture",
+          "work_id": "hu_work_student_sixteen_points_1956",
+          "title": "Sixteen Political, Economic, and Ideological Points",
+          "author_or_originator": "Students of the Building Industry Technological University, Budapest",
+          "publisher": "Cornell University eCommons",
+          "publication_date": "1956-10-22",
+          "language": "English translation from Hungarian",
+          "source_role": "challenger_participant",
+          "source_genre": "contemporaneous student resolution preserved in an institutional repository",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://ecommons.cornell.edu/bitstreams/a7663275-81a6-4080-bd43-d45ffcdd4a1a/download",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "Sixteen Points Hungarian students 1956 institutional repository",
+          "discovery_result_url": "https://ecommons.cornell.edu/items/274f6fa1-24b1-4542-ad51-86585dc03bc4",
+          "access_and_license": "Public Cornell institutional-repository file retained for research citation and exact-source audit subject to repository terms.",
+          "translation_lineage": "English translation of the Hungarian student resolution; the translator and a line-aligned Hungarian original are not supplied in the repository record.",
+          "expected_trace_production": "Challenger claims about Soviet withdrawal, government composition, elections, civil rights, worker conditions, and symbolic sovereignty immediately before mass mobilization.",
+          "known_pre_acquisition_limits": [
+            "A program of demands establishes intent and framing, not implementation or nationwide representativeness.",
+            "The repository translation lacks a complete disclosed translation apparatus."
+          ]
+        },
+        {
+          "source_id": "hu_un_special_committee_report_1957",
+          "case_id": "case_df5e5dd293f3bf14155c",
+          "need_id": "hu_domestic_authority_fracture",
+          "work_id": "hu_work_un_special_committee_report_1957",
+          "title": "Report of the Special Committee on the Problem of Hungary",
+          "author_or_originator": "United Nations Special Committee on the Problem of Hungary",
+          "publisher": "United Nations General Assembly",
+          "publication_date": "1957",
+          "language": "English",
+          "source_role": "external_observer",
+          "source_genre": "official international inquiry based on hearings, refugee testimony, broadcasts, publications, and submitted records",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://digitallibrary.un.org/record/712474/files/A_3592-EN.pdf",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "UN Special Committee Hungary 1957 official report PDF",
+          "discovery_result_url": "https://digitallibrary.un.org/record/712474",
+          "access_and_license": "Public United Nations official record retained for research citation and exact-source audit subject to UN terms.",
+          "translation_lineage": "Official English report summarizing testimony and source material in multiple original languages; underlying translations and complete testimony are not all retained.",
+          "expected_trace_production": "A disclosed inquiry record addressing the army, police, workers' councils, revolutionary committees, governmental change, Soviet intervention, and the committee's evidentiary basis.",
+          "known_pre_acquisition_limits": [
+            "The Kádár government denied the committee entry, so it did not conduct in-country observation.",
+            "The report aggregates testimony, broadcasts, and documents whose dependence and political selection require passage-level criticism."
+          ]
+        }
+      ],
+      "source_role_dispositions": [
+        {"source_role": "incumbent_official", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "Incumbent and Soviet official records remain in the inherited and endpoint needs."},
+        {"source_role": "challenger_participant", "disposition": "candidate_supplied", "source_ids": ["hu_student_sixteen_points_1956"], "rationale": "The student resolution directly states one initiating challenger program."},
+        {"source_role": "external_observer", "disposition": "candidate_supplied", "source_ids": ["hu_un_special_committee_report_1957"], "rationale": "The UN report supplies broad but explicitly access-limited external inquiry."},
+        {"source_role": "scholarly_historiography", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "The inherited scholarly volume remains the packet's historiographical role."}
+      ]
+    },
+    {
+      "case_id": "case_df5e5dd293f3bf14155c",
+      "need_id": "hu_intervention_restoration_endpoint",
+      "focal_need": {
+        "need_id": "hu_intervention_restoration_endpoint",
+        "case_id": "case_df5e5dd293f3bf14155c",
+        "priority": "high",
+        "source_class": "contemporaneous_official_record",
+        "inferential_question": "How did the second Soviet intervention and the emerging Kádár government convert provisional authority displacement into the bounded non-transformation endpoint?",
+        "diagnostic_value": "The need identifies the external coercive and restoration sequence rather than reading failure backward as continuous domestic incumbent control.",
+        "source_risks": [
+          "US diplomatic observation was locally constrained during fighting and mixed direct observation, calls, reports, and rumor.",
+          "Soviet security reports use counterrevolutionary classifications and document their own restoration practices and incentives.",
+          "The 15 and 22 November records partly extend beyond the 12 November endpoint and may characterize immediate aftermath only."
+        ],
+        "stop_when": "The onset of the 4 November intervention, coercive restoration practices, and the uneven Kádár consolidation have exact anchors with post-boundary material explicitly limited to endpoint context."
+      },
+      "expected_trace_production": [
+        "Near-real-time diplomatic observation of the second Soviet intervention and displacement of the Nagy government.",
+        "A Soviet internal record of arrests, military-security coordination, and local absence of authority during restoration.",
+        "A Soviet leadership report showing military victory alongside slow and contested Kádár consolidation."
+      ],
+      "inclusion_rules": [
+        "Retain the complete FRUS teletype and translated Soviet internal reports with exact archival and editorial lineage.",
+        "Admit post-12 November material only to qualify whether the endpoint reflected immediate durable restoration or continued contestation."
+      ],
+      "exclusion_rules": [
+        "Do not treat Soviet classifications, arrest counts, or normalization claims as neutral or independently corroborated.",
+        "Do not infer complete domestic passivity, comprehensive control, or absence of resistance from the bounded endpoint record."
+      ],
+      "candidate_sources": [
+        {
+          "source_id": "hu_us_legation_teletype_nov4_1956",
+          "case_id": "case_df5e5dd293f3bf14155c",
+          "need_id": "hu_intervention_restoration_endpoint",
+          "work_id": "hu_work_us_legation_teletype_nov4_1956",
+          "title": "Teletype Conversation Between the Legation in Hungary and the Department of State, 3-4 November 1956",
+          "author_or_originator": "United States Legation in Hungary and Department of State",
+          "publisher": "Office of the Historian, U.S. Department of State",
+          "publication_date": "1956-11-04",
+          "language": "English",
+          "source_role": "external_observer",
+          "source_genre": "near-real-time diplomatic teletype with disclosed archival provenance",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://history.state.gov/historicaldocuments/frus1955-57v25/d162",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "FRUS Hungary November 4 1956 legation teletype Soviet intervention",
+          "discovery_result_url": "https://history.state.gov/historicaldocuments/frus1955-57v25/d162",
+          "access_and_license": "Public official U.S. historical document retained for research citation and exact-source audit.",
+          "translation_lineage": "English diplomatic record; Hungarian and Russian statements relayed during the exchange may be translated, paraphrased, or reported without full underlying transcripts.",
+          "expected_trace_production": "Timestamped observation and reporting from Budapest during Soviet attack, government displacement, communications breakdown, and immediate authority claims.",
+          "known_pre_acquisition_limits": [
+            "The legation's field of view and communications were restricted during military operations.",
+            "The teletype mixes direct observation, telephone reports, official messages, and uncertainty that must remain distinguished."
+          ]
+        },
+        {
+          "source_id": "hu_holodkov_arrest_report_1956",
+          "case_id": "case_df5e5dd293f3bf14155c",
+          "need_id": "hu_intervention_restoration_endpoint",
+          "work_id": "hu_work_holodkov_arrest_report_1956",
+          "title": "Report by Soviet Deputy Interior Minister M. N. Holodkov, 15 November 1956",
+          "author_or_originator": "M. N. Holodkov, Soviet Deputy Interior Minister",
+          "publisher": "National Security Archive, George Washington University",
+          "publication_date": "1956-11-15",
+          "language": "English translation from Russian",
+          "source_role": "incumbent_official",
+          "source_genre": "top-secret Soviet internal security report with archival citation",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB76/doc8.pdf",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "National Security Archive Hungary 1956 Holodkov report arrests",
+          "discovery_result_url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB76/",
+          "access_and_license": "Public declassified-document reproduction retained for research citation and exact-source audit subject to archive terms.",
+          "translation_lineage": "English translation by Svetlana Savranskaya from a Russian archival document published through the National Security Archive; the Russian image and full translation audit are not retained here.",
+          "expected_trace_production": "Internal reporting on Soviet Army arrests, detention logistics, Hungarian Army personnel, local absence of authority, and Soviet-Hungarian security coordination after intervention.",
+          "known_pre_acquisition_limits": [
+            "The report reflects the Soviet security apparatus's categories, operational access, and institutional interests.",
+            "It postdates the bounded endpoint and cannot by itself establish the exact sequence of the 4 November attack."
+          ]
+        },
+        {
+          "source_id": "hu_malenkov_suslov_aristov_report_1956",
+          "case_id": "case_df5e5dd293f3bf14155c",
+          "need_id": "hu_intervention_restoration_endpoint",
+          "work_id": "hu_work_malenkov_suslov_aristov_report_1956",
+          "title": "Situation Report from Malenkov, Suslov, and Aristov, 22 November 1956",
+          "author_or_originator": "Georgy Malenkov, Mikhail Suslov, and Averky Aristov",
+          "publisher": "National Security Archive, George Washington University",
+          "publication_date": "1956-11-22",
+          "language": "English translation from Russian",
+          "source_role": "incumbent_official",
+          "source_genre": "internal Soviet political, military, and economic situation report with archival citation",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB76/doc9.pdf",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "National Security Archive Hungary 1956 Malenkov Suslov Aristov November 22 report",
+          "discovery_result_url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB76/",
+          "access_and_license": "Public declassified-document reproduction retained for research citation and exact-source audit subject to archive terms.",
+          "translation_lineage": "English translation from a Russian archival document published through the National Security Archive; named editors and archival fonds are supplied, but no independent translation audit is retained.",
+          "expected_trace_production": "Internal acknowledgment of Soviet military victory, slow and uneven Kádár consolidation, workers' council resistance, strikes, policing, and joint security measures.",
+          "known_pre_acquisition_limits": [
+            "The report uses Soviet political classifications and reflects officials involved in the intervention and restoration.",
+            "Its 22 November timing is aftermath evidence and must not be used to move the frozen endpoint silently."
+          ]
+        }
+      ],
+      "source_role_dispositions": [
+        {"source_role": "incumbent_official", "disposition": "candidate_supplied", "source_ids": ["hu_holodkov_arrest_report_1956", "hu_malenkov_suslov_aristov_report_1956"], "rationale": "Two Soviet internal reports expose coercive restoration practices and contested consolidation."},
+        {"source_role": "challenger_participant", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "Nagy's message and the student program remain in the inherited and domestic-fracture needs."},
+        {"source_role": "external_observer", "disposition": "candidate_supplied", "source_ids": ["hu_us_legation_teletype_nov4_1956"], "rationale": "The legation teletype supplies near-real-time external observation under explicit access limits."},
+        {"source_role": "scholarly_historiography", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "The inherited scholarly volume remains the historiographical role and its archival dependence stays visible."}
+      ]
+    }
+  ]
+}

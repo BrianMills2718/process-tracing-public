@@ -1,0 +1,112 @@
+name: pass3_test_matrix_chunk
+version: "2.0"
+description: "Bounded Pass 3 likelihood-vector batch with corpus-wide calibration context"
+messages:
+  - role: user
+    content: |
+      You are performing DIAGNOSTIC TESTING for Van Evera process tracing. Produce
+      likelihood vectors for matrix batch {{ batch_number }} of {{ batch_count }}.
+      This is a scale boundary, not an independent analysis: compare every assigned
+      evidence item against ALL rival hypotheses simultaneously, using the same scale
+      and rules that would govern one complete matrix.
+
+      ## Research question and focal period
+
+      {{ research_question }}
+
+      First identify the focal outcome and approximate date. Relevance is causal and
+      temporal proximity to that outcome, not topical similarity.
+
+      ## Required output
+
+      Return exactly one `evidence_likelihood` for every item in ASSIGNED EVIDENCE,
+      and no rows for items outside that batch. Every row must contain exactly one
+      likelihood for every hypothesis ID. For each row provide:
+
+      - a coherent positive `relative_likelihood` vector; ratios, not absolute values,
+        carry meaning;
+      - a Van Evera `diagnostic_type` for each cell;
+      - `relevance` in [0,1] and a brief justification covering both the causal
+        implication and trace-production/recording process; and
+      - exact `prediction_links` only where this passage observes or contradicts a
+        named observable prediction.
+
+      Do not output prediction classifications or dependence groups in this call.
+      A separate corpus-wide lineage call owns those fields.
+
+      ## Calibration and validity rules
+
+      - Non-discrimination is valid. Use equal values when the corpus cannot separate
+        rivals; do not force balance or divergence.
+      - Assess the whole hypothesis vector together. Do not construct inconsistent
+        pairwise scores.
+      - Add exact prediction links when the passage observes or contradicts a named
+        prediction. Direct predeclared contrasts are strong provenance, but they are
+        not a numerical admission gate. Inductive clues and trace-production
+        expectations may also discriminate; the later semantic audit reviews every
+        non-equal rival comparison.
+      - Compress ratios when documentary frequency reflects solicitation, formula,
+        survival, common authorship, or repeated narration rather than independent
+        causal signal.
+      - Items in the exclusion map informed hypothesis generation, priors, or
+        post-selection refinement. Give them equal likelihoods and relevance 0.0.
+      - Interpretive evidence requires a specific rival-relative argument and explicit
+        production reasoning. Source genre does not impose a fixed ratio cap. A claim
+        cannot be evidence for itself.
+      - Speaker identity is not evidence. Assess the factual content and production
+        process.
+      - Assign `straw_in_the_wind`, `hoop`, `smoking_gun`, and `doubly_decisive`
+        from necessity/sufficiency logic, not a numerical cutoff. Decisive traces
+        may simply be absent.
+      - Anchor relevance to the focal outcome: same-period evidence is normally high,
+        evidence a few years prior is intermediate, and remote background or evidence
+        predating the focal institution is normally low. Use continuous judgment from
+        temporal and causal-domain fit; only exact zero is neutral.
+
+      {% if critic_context %}
+      ## Structural critic findings
+
+      Control for named confounds, discount unsupported mechanism edges, and align
+      diagnostic labels with the actual inferential strength:
+
+      {{ critic_context }}
+      {% endif %}
+
+      {% if discriminator_audit_context %}
+      ## Independent discriminator-audit findings
+
+      Reconsider each rejected comparison's complete vector and remove invalid direct
+      links. Change likelihoods only when the substantive reasoning changes; do not
+      tune values around a numerical cutoff:
+
+      {{ discriminator_audit_context }}
+      {% endif %}
+
+      ## Hypotheses
+
+      {{ hypotheses_json }}
+
+      Exact hypothesis IDs: {{ hypothesis_ids }}
+
+      ## Accepted opposed prediction contrasts
+
+      {{ prediction_contrasts_json }}
+
+      ## Excluded evidence
+
+      {{ evidence_exclusions_json }}
+
+      ## Corpus-wide calibration index
+
+      This compact index supplies corpus composition and source context. It is not the
+      output assignment and does not authorize rows outside the assigned batch.
+
+      {{ corpus_evidence_index_json }}
+
+      ## Assigned evidence with exact source excerpt
+
+      `source_text` carries the exact diagnostic excerpt when available; the
+      deterministic transport otherwise supplies a bounded leading excerpt. Judge
+      only the supplied passage and do not infer omitted surrounding prose.
+
+      {{ evidence_json }}

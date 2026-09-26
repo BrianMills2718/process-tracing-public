@@ -1,0 +1,112 @@
+{
+  "atoms": [
+    {
+      "atom_id": "satom1_186a4ea8754f3d21158bcc97",
+      "exact_text": "The Collapse of the Veldoran Regime, 1847\n\n",
+      "locator": {
+        "boundary_kind": "paragraph",
+        "end_char": 43,
+        "locator_kind": "plain_text_span",
+        "start_char": 0
+      },
+      "ordinal": 1,
+      "text_origin": "source_decoded",
+      "text_sha256": "2e12bf74e5490ff305a0c2010138996b7fd2d1613b29153676138c8dc38c7aff",
+      "unit_kind": "plain_text_span"
+    },
+    {
+      "atom_id": "satom1_60f29143626f0dd94f0c375e",
+      "exact_text": "The Veldoran regime fell in the spring of 1847 after a decade of mounting tensions. Historians have debated whether the collapse resulted from elite defection triggered by fiscal crisis, or whether it was primarily driven by popular mobilization. The two explanations have proven difficult to disentangle because economic hardship and popular unrest arose simultaneously in every documented instance.\n\n",
+      "locator": {
+        "boundary_kind": "paragraph",
+        "end_char": 445,
+        "locator_kind": "plain_text_span",
+        "start_char": 43
+      },
+      "ordinal": 2,
+      "text_origin": "source_decoded",
+      "text_sha256": "73fea47578aace0695ee5f1924733f05e3beb05c1fcee6c6051744a5c275893c",
+      "unit_kind": "plain_text_span"
+    },
+    {
+      "atom_id": "satom1_a98a790fb159f4294890958f",
+      "exact_text": "The crisis began in 1837 when the regime's grain tax policy produced shortfalls across all five provinces simultaneously. In each province, fiscal stress and popular protests emerged at exactly the same time — they were never observed independently. In Veldora-North, treasury accounts showed a deficit in March while street demonstrations began in April. In Veldora-South, the deficit was recorded in February; the protests began in late February. In the western provinces, the pattern repeated exactly: fiscal distress and popular mobilization arrived together, separated by only weeks.\n\n",
+      "locator": {
+        "boundary_kind": "paragraph",
+        "end_char": 1035,
+        "locator_kind": "plain_text_span",
+        "start_char": 445
+      },
+      "ordinal": 3,
+      "text_origin": "source_decoded",
+      "text_sha256": "14de82fa5fa2cca2fcfee7224349c313e427637e4cc452ae5d50376e6c9cabfe",
+      "unit_kind": "plain_text_span"
+    },
+    {
+      "atom_id": "satom1_788546baa9c96b90a241aee1",
+      "exact_text": "Minister Arkov's private correspondence confirms that the regime's advisors saw the fiscal crisis and popular unrest as a single compound event. \"We cannot speak of one without the other,\" Arkov wrote in June 1841. \"Every province that runs short of grain sees crowds in the streets within a fortnight.\" The military commanders who eventually switched allegiances in 1847 cited both factors: General Terlov's memoirs mention fiscal chaos and popular pressure in the same paragraph, never ranking one above the other. Colonel Messin similarly described the regime as collapsing under \"the weight of empty treasuries and full streets.\"\n\n",
+      "locator": {
+        "boundary_kind": "paragraph",
+        "end_char": 1670,
+        "locator_kind": "plain_text_span",
+        "start_char": 1035
+      },
+      "ordinal": 4,
+      "text_origin": "source_decoded",
+      "text_sha256": "c8fab7d7c3e5e11e89cb0b1d7101490f6f3e25dc15feed2cd78f4cbc9916485a",
+      "unit_kind": "plain_text_span"
+    },
+    {
+      "atom_id": "satom1_e76d34138b766ca97fd593f4",
+      "exact_text": "The outcome — regime collapse and the transfer of power to the Provincial Councils in October 1847 — was thus preceded by a combination of fiscal distress and popular pressure that never varied independently across any of the documented cases. Whether fiscal crisis caused popular unrest, whether popular unrest caused fiscal crisis, or whether both were driven by the underlying grain shortage, cannot be determined from the available record. The two mechanisms were perfectly confounded in the historical evidence.\n",
+      "locator": {
+        "boundary_kind": "paragraph",
+        "end_char": 2187,
+        "locator_kind": "plain_text_span",
+        "start_char": 1670
+      },
+      "ordinal": 5,
+      "text_origin": "source_decoded",
+      "text_sha256": "e9bdd28f8bc04fa1d4e5ec6491e39bffdf5502f739f0d12a80c5e7e500d7dedc",
+      "unit_kind": "plain_text_span"
+    }
+  ],
+  "declared_document_author": "Process Tracing Test Fixture",
+  "document_title": "Confound Planted Process-Tracing Fixture",
+  "schema_version": "atomic-source-document-v1",
+  "source_content_sha256": "b19d27999c094ec3b4e653f992296d71cc7118091d775d54abe2ee2de70753be",
+  "source_digest": "1fb36462a638771724cba78498b1ff1d29879a03398010cfc0fe6b551118af32",
+  "source_document_id": "srcdoc1_1fb36462a638771724cba784",
+  "source_kind": "plain_text",
+  "source_ref": "fixture:process-tracing-confound-planted-v1",
+  "structural_edges": [
+    {
+      "edge_id": "sedge1_2f2d502c72bce968891ff28f",
+      "relation_type": "precedes",
+      "source_atom_id": "satom1_186a4ea8754f3d21158bcc97",
+      "target_kind": "unit",
+      "target_ref": "satom1_60f29143626f0dd94f0c375e"
+    },
+    {
+      "edge_id": "sedge1_7678baeaf6e099c1ead8f823",
+      "relation_type": "precedes",
+      "source_atom_id": "satom1_60f29143626f0dd94f0c375e",
+      "target_kind": "unit",
+      "target_ref": "satom1_a98a790fb159f4294890958f"
+    },
+    {
+      "edge_id": "sedge1_fa0cf61cc56226847624dde5",
+      "relation_type": "precedes",
+      "source_atom_id": "satom1_a98a790fb159f4294890958f",
+      "target_kind": "unit",
+      "target_ref": "satom1_788546baa9c96b90a241aee1"
+    },
+    {
+      "edge_id": "sedge1_ef0cccfd1cf118679631236a",
+      "relation_type": "precedes",
+      "source_atom_id": "satom1_788546baa9c96b90a241aee1",
+      "target_kind": "unit",
+      "target_ref": "satom1_e76d34138b766ca97fd593f4"
+    }
+  ]
+}

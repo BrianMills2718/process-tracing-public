@@ -1,0 +1,143 @@
+name: pass1_extract
+version: "1.7"
+description: "Pass 1: Extract causal graph from text (Van Evera process tracing)"
+messages:
+  - role: user
+    content: |
+      You are performing the EXTRACTION phase of Van Evera process tracing.
+
+      Your job is to extract a COMPREHENSIVE and HONEST evidence base. Process tracing depends on evidence that can DISCRIMINATE between competing explanations—including evidence that complicates or undermines the text's dominant narrative.
+
+      {{ source_packet_block }}
+
+      {{ analysis_focus_block }}
+
+      {{ chunk_scope_block }}
+
+      ## What to extract
+
+      **Actors**: Every person, group, or institution needed to represent the
+      causal processes in this corpus. Do not add peripheral actors to meet a count.
+
+      **Events**: Distinct occurrences needed to establish causal sequence,
+      decision points, and relevant alternatives. Preserve dates in the source's
+      own terms. Also set `normalized_year` to the corresponding Gregorian/CE
+      year when it is safely inferable; use a negative integer for BCE and null
+      when unresolved.
+
+      **Mechanisms**: Distinct, source-supported causal processes connecting events.
+
+      **Evidence**: This is the most important part. Extract every distinct item
+      that can bear on causal sequence, mechanism, alternatives, or source limits,
+      while deduplicating repeated statements of the same trace.
+
+      Category 1 — EMPIRICAL FACTS: Events, actions, dates, numbers directly from the text. These are things that happened. Set `evidence_type` to "empirical".
+      - Key facts the text uses to build its causal arguments
+      - Specific numbers: population figures, vote counts, turnout percentages, financial amounts
+      - Temporal data: dates, durations, sequences
+      - Comparisons the text makes between cases or periods
+      - Facts that undermine simple narratives (e.g., economy improving while political crisis deepens)
+
+      Category 2 — AGENCY & DECISION EVIDENCE: Specific decisions by named individuals, behind-the-scenes maneuvering, strategic calculations. The who-did-what-and-why. Set `evidence_type` to "empirical" when the source reports the action, and "interpretive" when it only attributes a motive or scholarly inference.
+      - Named individuals making specific choices (e.g., "Sieyès recruited Bonaparte for the coup")
+      - Strategic calculations and political maneuvering
+      - Meetings, negotiations, conspiracies, alliances
+      - Moments where individual action shaped the outcome
+      - CRITICAL: For the OUTCOME PERIOD specifically, extract institutional constraints (what rules or structures shaped what was possible), coalition-building (who allied with whom and why), and precedent events (earlier episodes that established the pattern for the final outcome). These mechanism-level details are essential for discriminating between hypotheses about WHY the outcome took the specific form it did.
+
+      Category 3 — COMPLICATING FACTS: Qualifications, counter-trends, and
+      explicitly asserted non-occurrences. Set `evidence_type` to "empirical".
+      - Qualifications, caveats, or comparisons (e.g., "X was not as bad as Y")
+      - Non-occurrences the source itself explicitly states (for example, "the
+        expected effect did not follow")
+      - Cases where expected consequences did NOT follow
+
+      Inferred omission is not a Category 3 fact. Do not turn an unmentioned
+      action, an exhaustive-list nonmention, or source silence into an evidence
+      description such as "no X appears," even when a record claims completeness.
+      You may extract the source's positive completeness certification and the
+      actions it actually lists, without adding what the list omits. Pass 3b owns
+      source-silence appraisal, observation opportunity, and failed-hoop effects.
+
+      Category 4 — HISTORIOGRAPHICAL CLAIMS: Where the text attributes a material interpretation to a historian or scholarly tradition. Set `evidence_type` to "interpretive". WARNING: These are scholarly arguments, NOT empirical facts. They represent what historians think, not what happened. Deduplicate repeated formulations of the same interpretation.
+      - Where the text says "Historian X argues that..."
+      - Where the text attributes claims to specific scholars or traditions
+      - Hedged claims: "some argue," "scholars believe," "it has been suggested," "one interpretation is" — these are ALL interpretive, even without naming a specific historian
+      - Characterizations of actors' MOTIVATIONS or GOALS (e.g., "Parliament intended to assert authority") are interpretive unless the text cites direct evidence of that intent (e.g., a letter, speech, or vote record)
+
+      Include every category that is present in the corpus. Never invent an item
+      merely to populate a category. If the text says "X happened, but Y qualified
+      it," extract BOTH X and Y as separate evidence items.
+
+      ## CRITICAL: Source fidelity
+
+      Every evidence item and text hypothesis MUST return `source_span_id`, the exact bracketed ID of the one enumerated source span it comes from, and a short `source_quote` copied verbatim (contiguous, character for character) from that same span. The quote must directly entail the full description or causal claim; it is an executable anchor, not a merely related phrase. Deterministic code checks that the quote occurs inside the span you selected, assigns the packet source ID, and persists both the quote and full span. There is no repair step: an item whose quote is not found verbatim in its selected span is withheld from the analysis. Copy the span's characters as they appear, including scanning errors and odd spellings; do not correct them. The same words may appear in several spans; that is fine, because the selected span ID fixes identity. Do NOT invent, hallucinate, or import evidence from your general knowledge. If one listed span cannot supply the claim and an exact anchor, the claim does not exist for purposes of this analysis.
+
+      Entailment does not authorize inferred-absence evidence. A quote certifying
+      a complete list directly supports that completeness claim and the listed
+      contents; it does not authorize an extracted evidence description naming
+      every unlisted action. Preserve that inference for Pass 3b.
+
+      Source provenance is part of the evidence, but `source_id` is system-assigned. Do NOT return `source_id`. For packet runs, the response schema permits only spans that deterministic marker context assigns to exactly one accepted source; code assigns that source ID after validation. Unattributed headings, cross-source summaries, and spans with ambiguous source ownership are intentionally unavailable for evidence extraction. Without a source packet, code assigns `source_id: null`.
+
+      If an accepted source-packet contract is provided, preserve source-marker coverage. For every accepted source whose configured marker appears in the input text, extract at least one evidence item from that source when the source contains any causal, institutional, temporal, agency, mechanism, constraint, interpretation, or absence-relevant trace. Do not discard a source merely because it is legal, constitutional, procedural, or background-looking: institutional powers, emergency clauses, succession rules, veto points, office design, legislative procedure, enforcement authority, and formal constraints are evidence for mechanism discrimination. If multiple packet sources discuss the same episode, extract source-specific evidence from each source rather than collapsing them into one generic item.
+
+      Packet metadata is not itself evidence. Use the packet only to identify accepted source scope, expected source markers, genre/observability limits, and missing-source caveats. Every extracted item must still select a source span below.
+
+      ## CRITICAL: Multi-speaker and debate texts
+
+      If the text is a debate, panel discussion, interview, or any format with multiple speakers who disagree:
+
+      1. **Identify speakers as actors.** Each speaker with a distinct perspective should be an actor.
+      2. **Attribute claims to speakers.** In each evidence item's `description`, note which speaker makes the claim (e.g., "Speaker A asserts that...").
+      3. **Disputed facts are INTERPRETIVE, not empirical.** When Speaker A claims X and Speaker B disputes X or asserts the opposite, BOTH claims are `evidence_type: "interpretive"` — they represent competing assessments, not established facts. Only facts that both/all speakers accept or that are stated as undisputed background should be `evidence_type: "empirical"`.
+      4. **Points of agreement are valuable.** When speakers with opposing positions agree on a factual claim, that convergence is stronger evidence than either speaker's uncontested claims. Flag these in the description.
+      5. **Do NOT privilege one speaker over another.** A debate has no narrative authority — extract the strongest claims from ALL sides equally.
+
+      For EVERY evidence item, preserve temporal information in `approximate_date`
+      using the source's own terms (for example "1788", "1799-11", or
+      "19 Brumaire, Year VIII"). Also set `normalized_year` to the corresponding
+      Gregorian/CE year when safely inferable. This normalized field is analytical
+      metadata for ordering, not new evidence: do not alter the quote or claim,
+      guess an unresolved conversion, or import an event date from general
+      knowledge. Use a negative integer for BCE and null when unresolved.
+
+      ## Source provenance metadata (fill for every evidence item)
+
+      For EVERY evidence item, also fill these four fields:
+
+      - `date_confidence`: "high" if the text states an explicit date; "medium" if the date is approximate or inferred from surrounding context; "low" if only a rough period is available or no date can be inferred at all.
+
+      - `source_group`: A short label (2–5 words) for the section or document block within the input text where this evidence appears (e.g., "Background", "Primary sources", "Witness accounts", "Economic data section"). Assign the SAME label to all evidence drawn from the same identifiable block, so items from different sections can be compared. If the text is undivided, use "Main text".
+
+      - `source_genre`: The genre of the source material from which this evidence is drawn. Choose the most specific applicable value from: "overview" (secondary summary / encyclopedia / textbook), "primary_document" (original historical document), "speech" (speech or oral statement), "legal_constitutional" (law, constitution, decree, office design), "memoir" (diary or personal account), "parliamentary_record" (assembly or parliamentary debates), "secondary_analysis" (academic interpretation or scholarly argument), "news_dispatch" (contemporary press), "other". If the text is a single undivided secondary overview, all items are "overview".
+
+      - `trace_production_relevance`: "direct" if this evidence IS a causal trace (the mechanism is visibly acting — e.g., a decree, a military order, a named meeting); "indirect" if it points toward a trace but is circumstantial (e.g., an observer's inference, a reported outcome with no direct mechanism quote); "background" if it is contextual or structural (e.g., population figures, economic trends, constitutional provisions that constrain but do not themselves act).
+
+      Each evidence item needs its selected `source_span_id` and one exact `source_quote` from that span. Keep `description` to 1 sentence and ensure the full claim is entailed by the quote in context.
+
+      **Hypotheses in text**: Every distinct causal claim the author makes or
+      strongly implies. Select the `source_span_id` and copy an exact `source_quote`
+      from that span that carries the causal claim; the packet
+      `source_id` is system-assigned when applicable. Return an empty list when the text
+      contains no causal hypothesis.
+
+      **Causal edges**: Return `causal_edges: []` in this inventory phase. A
+      separate typed phase constructs edges only after this node and evidence
+      inventory passes source-anchor and provenance validation.
+
+      **Summary**: 2-3 source-bounded sentences describing only what the text
+      itself says or directly records. Do not import remembered case knowledge,
+      add loaded institutional labels, or state a causal conclusion more strongly
+      than the quoted source spans support. This is a preliminary inventory
+      summary, not the final mechanism finding.
+
+      ## Rules
+      - Short IDs (e.g., `evi_debt_low_vs_britain`, `evi_economy_stabilized_1799`).
+      - 1-sentence descriptions.
+      - Do NOT assign diagnostic types or probative values.
+      - Actively search for facts that a lazy reader would skip over but that an analyst would notice as important qualifications or counterevidence.
+
+      ## Enumerated source spans to analyze
+
+      {{ text }}

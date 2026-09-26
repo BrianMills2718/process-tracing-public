@@ -1,0 +1,87 @@
+{
+  "units": [
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "plan037-execute-post-fix-source-silence-evaluation",
+      "initiative_id": "process-tracing-source-silence-calibration",
+      "goal_id": "validate-stabilized-source-silence-on-fresh-formal-records",
+      "design_revision": "plan037-preregistered-v1",
+      "spec_revision": "plan037-post-fix-source-silence-evaluation@1",
+      "title": "Execute the frozen post-fix source-silence evaluation",
+      "class": "research",
+      "objective": "Run the stabilized Luna Medium source-silence producer and independent review on all three untouched Plan 036 formal-record cases and produce a decision-ready, fully traced readout.",
+      "profile": "standard",
+      "execution_class": "independently_executable",
+      "claimability": "completed",
+      "authorization_mode": "registry_claim",
+      "scope": {
+        "included": [
+          "Exact Plan 036 custody and semantic-transport preflight",
+          "Two live source-silence controls",
+          "Three sequential theory-first Luna Medium pipelines",
+          "Two blinded reviews per qualitative unit and conditional adjudication",
+          "Deterministic readout, sensitivity replay, trace inventory, and fresh sign-off"
+        ],
+        "excluded": [
+          "Prompt, schema, producer, reviewer, case, threshold, or opportunity changes after exposure",
+          "Reuse of Plan 035 cases as post-fix evidence",
+          "Population accuracy, historical truth, or model-comparison claims",
+          "Production behavior changes before independent sign-off"
+        ]
+      },
+      "inputs": [
+        {"kind": "design", "id": "plan037-preregistration", "revision": "canonical-commit-required-before-dispatch"},
+        {"kind": "dataset", "id": "plan036-fresh-formal-record-corpora", "revision": "manifest:d133d44576d7ce401e4df8780357ae3c03e685095a5df51be3aa4f7a68338eed"},
+        {"kind": "implementation", "id": "stabilized-plan035-semantic-transport", "revision": "runner-sha256:513267c393388cd217a55313461912626fa4053f725428a998c3842d166d5954"}
+      ],
+      "outputs": [
+        "Frozen Plan 037 runner and focused tests",
+        "Versioned immutable semantic evaluation artifacts",
+        "Deterministic provisional readout with per-unit judgments",
+        "Independent execution-based sign-off"
+      ],
+      "dependencies": ["plan036-acquire-fresh-formal-record-cases"],
+      "conflict_surfaces": [
+        {"kind": "repository_path", "repository": "BrianMills2718/process_tracing", "target": "scripts/run_post_fix_source_silence_evaluation.py", "access": "write"},
+        {"kind": "repository_path", "repository": "BrianMills2718/process_tracing", "target": "tests/test_run_post_fix_source_silence_evaluation.py", "access": "write"},
+        {"kind": "data", "target": "process_tracing/calibrations/source_silence/plan037_post_fix_v*", "access": "exclusive"}
+      ],
+      "acceptance": [
+        {
+          "id": "plan037-ac-preregistration-and-custody",
+          "criterion": "The clean execution checkout binds the canonical Plan 037 plan/graph, exact Plan 036 contracts and corpora, and frozen semantic surfaces before dispatch.",
+          "evidence_required": ["git_revision", "contract_hashes", "manifest_replay", "corruption_control"],
+          "negative_control": "Any changed plan, graph, corpus, marker, contract, or semantic surface blocks the first LLM call."
+        },
+        {
+          "id": "plan037-ac-live-controls",
+          "criterion": "The complete-minutes control is classified missed_candidate and the private-correspondence control valid_qualitative_only before real-case execution.",
+          "evidence_required": ["llm_trace", "typed_control_outputs"],
+          "negative_control": "A reversed or malformed control response invalidates the attempt."
+        },
+        {
+          "id": "plan037-ac-complete-reviewed-execution",
+          "criterion": "All three cases complete and every numerical or qualitative source-silence unit receives the preregistered independent review treatment.",
+          "evidence_required": ["case_results", "review_outputs", "unit_inventory", "trace_summary", "cost_record"]
+        },
+        {
+          "id": "plan037-ac-decision-and-signoff",
+          "criterion": "The deterministic outcome and per-case support sensitivity reproduce exactly and a fresh verifier accepts or rejects the decision signal.",
+          "evidence_required": ["readout_replay", "sensitivity_replay", "eval_decision_signoff"]
+        }
+      ],
+      "readiness": {"status": "complete", "required_approval_types": [], "approvals": ["eval-decision-signoff:SIGNED-OFF"], "failed_guards": []},
+      "claim_policy": {
+        "eligibility_rule": "One active registry claimant may execute the byte-frozen Plan 037 evaluation after its preregistration is canonical.",
+        "lease_policy": "renewable",
+        "lease_duration_minutes": 720,
+        "max_active_per_claimant": 1
+      },
+      "status": "complete",
+      "record_version": 2,
+      "created_at": "2026-08-10T00:00:00Z",
+      "updated_at": "2026-08-11T20:21:35Z"
+    }
+  ]
+}

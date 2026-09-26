@@ -1,0 +1,42 @@
+Use these pre-specified frameworks to formulate rival explanations of the
+Federal Open Market Committee's 6 October 1979 choice to place primary emphasis
+on bank-reserve supply rather than continue targeting a comparatively narrow
+federal-funds-rate path or rely on a smaller incremental tightening. Treat the
+frameworks as theory lenses, not evidence. They may interact; compare their
+proximate causal importance without treating normalized support as truth
+probability.
+
+Framework 1: Monetary controllability under an unstable rate-money relation.
+The Committee changed its operating instrument because interest-rate targeting
+had become an unreliable way to keep monetary aggregates within established
+ranges. This predicts explicit comparison of reserve and rate procedures,
+diagnosis of failed or uncertain rate-to-money control, operational instructions
+centered on reserve quantities, and acceptance of wider rate fluctuation as a
+consequence rather than the primary objective.
+
+Framework 2: Anti-inflation credibility and expectations management.
+The procedural shift was chosen chiefly because a visible regime break would
+demonstrate resolve, alter expectations, and make restraint more credible than
+another incremental rate move. This predicts explicit discussion tying the
+change in technique—not only tighter settings—to public or market confidence,
+inflation expectations, speculative behavior, or the credibility of the
+System's commitment.
+
+Framework 3: Dollar and financial-market stabilization.
+The immediate catalyst and proximate objective were foreign-exchange weakness
+and unsettled commodity or financial markets, with reserve targeting adopted as
+part of a package to stabilize those markets. This predicts formal attention to
+the dollar, intervention, gold or commodity-market conditions, and a comparison
+showing why the chosen procedure or package was necessary for market
+stabilization rather than merely domestic monetary control.
+
+Pre-specified opportunity tests:
+
+1. A formal alternative-procedure trace should appear in the transcript or
+   policy record if continued rate targeting or a distinct operational
+   alternative was proposed and considered at the meeting.
+2. A formal directive or vote changing the operating procedure should appear in
+   the Minutes of Actions and Record of Policy Actions if adopted.
+3. Missing private persuasion, unspoken priorities, or off-record preparation
+   is never numerical source silence in this packet.
+

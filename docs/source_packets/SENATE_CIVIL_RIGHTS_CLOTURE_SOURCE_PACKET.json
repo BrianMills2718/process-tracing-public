@@ -1,0 +1,121 @@
+{
+  "case_name": "U.S. Senate civil-rights cloture decision, June 1964",
+  "research_question": "Why did the U.S. Senate invoke cloture on H.R. 7152 on 10 June 1964?",
+  "focal_window": "1964-05-26 to 1964-06-10",
+  "outcome": "Invocation of cloture on H.R. 7152",
+  "source_candidates": [
+    {
+      "source_id": "senate_1964_congressional_record_focal_window",
+      "title": "Congressional Record—Senate, bounded H.R. 7152 focal window",
+      "author_or_originator": "United States Congress",
+      "work_id": "congressional-record-88th-congress-2nd-session",
+      "text_markers": ["[SOURCE senate_1964_congressional_record_focal_window]"],
+      "source_group": "official Senate floor record",
+      "source_kind": "official Congressional Record",
+      "date_coverage": "1964-05-26 to 1964-06-10, bounded pages selected before extraction",
+      "locator": "https://www.govinfo.gov/app/collection/crecb/1964",
+      "provenance_note": "Official Government Publishing Office collection; acquisition must bind exact bound-edition packages and pages.",
+      "reliability_note": "High opportunity for formal floor proceedings, motions, amendments, attributed floor speech, and recorded votes; not exhaustive of private negotiation or every contemporaneous external influence.",
+      "expected_observability": "Filed and offered floor amendments, procedural motions, sponsors, public floor rationale, dispositions, and recorded roll calls within the bounded window.",
+      "relevance_to_question": "Primary formal channel for the compromise, cloture sequence, and public procedural reasoning."
+    },
+    {
+      "source_id": "senate_1964_cloture_motion",
+      "title": "Filed cloture motion for H.R. 7152",
+      "author_or_originator": "United States Senate",
+      "work_id": "senate-civil-rights-act-primary-documents",
+      "text_markers": ["[SOURCE senate_1964_cloture_motion]"],
+      "source_group": "official Senate procedural artifact",
+      "source_kind": "image and catalog record of filed cloture motion",
+      "date_coverage": "1964-06-08",
+      "locator": "https://www.senate.gov/artandhistory/history/common/image/CivilRights_cloturemotion.htm",
+      "provenance_note": "Published by the U.S. Senate Historical Office in its primary-document collection.",
+      "reliability_note": "Authoritative for the filed artifact and visible signatories; OCR or transcription must be separately checked against the image.",
+      "expected_observability": "Existence, filing date, measure, and visible signatories of the formal cloture motion.",
+      "relevance_to_question": "Tests the formal procedural step needed to force a vote on ending debate."
+    },
+    {
+      "source_id": "senate_1964_cloture_roll_call",
+      "title": "Senate cloture roll call on H.R. 7152",
+      "author_or_originator": "United States Senate",
+      "work_id": "senate-cloture-88th-congress",
+      "text_markers": ["[SOURCE senate_1964_cloture_roll_call]"],
+      "source_group": "official Senate recorded vote",
+      "source_kind": "official roll-call and cloture table",
+      "date_coverage": "1964-06-10",
+      "locator": "https://www.senate.gov/legislative/cloture/88.htm",
+      "provenance_note": "Official Senate cloture archive; exact member votes must be bound to the Congressional Record pages during acquisition.",
+      "reliability_note": "Authoritative for the recorded cloture action and tally; it shows votes, not private reasons for votes.",
+      "expected_observability": "Whether cloture was invoked, the tally, and—when joined to the bound record—the member roll call.",
+      "relevance_to_question": "Tests the formal coalition outcome while preserving motive limits."
+    }
+  ],
+  "rival_interpretations": [
+    {
+      "interpretation": "A bipartisan leadership bargain embodied in substantive revision made cloture attainable.",
+      "supporting_sources": ["official Senate floor record", "official Senate procedural artifact", "official Senate recorded vote"],
+      "discriminating_implication": "The formal record should contain the substitute or amendment, bipartisan sponsorship and explanation, the cloture motion, and a cross-party roll call."
+    },
+    {
+      "interpretation": "Presidential leverage and party coordination assembled the decisive votes.",
+      "supporting_sources": ["presidential communications", "party whip records"],
+      "discriminating_implication": "Private communications or whip records should show commitments and pressure; floor alignment alone is not a complete test."
+    },
+    {
+      "interpretation": "Public movement and electoral pressure changed pivotal senators' incentives.",
+      "supporting_sources": ["constituency communications", "movement records", "public floor statements"],
+      "discriminating_implication": "Senators or private records should connect the procedural vote to public pressure, mobilization, or electoral consequence."
+    }
+  ],
+  "observability_notes": [
+    "The official record is high-opportunity for formal motions, amendments, floor statements, and roll calls.",
+    "It is not positioned to exhaust presidential calls, whip counts, caucus bargaining, constituency pressure, or movement strategy.",
+    "A vote pattern is observed evidence; absence of a private motive from floor speech is not numerical silence."
+  ],
+  "known_gaps": [
+    {
+      "missing_source_class": "Presidential, party-whip, and private senatorial communications",
+      "why_it_matters": "These are required to distinguish private leverage and coordination from public procedural alignment.",
+      "expected_location": "Presidential libraries, senatorial papers, party records, and authenticated oral histories outside this packet.",
+      "priority": "high"
+    },
+    {
+      "missing_source_class": "Civil-rights movement and constituency strategy records",
+      "why_it_matters": "These are needed to evaluate external pressure without inferring it from floor-record silence.",
+      "expected_location": "Movement organizational archives, correspondence, polling, and constituency files.",
+      "priority": "high"
+    }
+  ],
+  "pre_specified_tests": [
+    {
+      "test_name": "Formal bipartisan-bargain trace",
+      "target_rival_pair": "bipartisan substantive bargain vs presidential or public pressure",
+      "expected_trace": "A formally offered substitute or amendment with identifiable bipartisan sponsorship, explanation, and disposition before cloture.",
+      "contrary_trace": "The bounded formal record contains no such substitute, sponsorship, or disposition despite complete coverage of offered floor amendments.",
+      "source_classes": ["official Senate floor record"]
+    },
+    {
+      "test_name": "Cloture procedure and coalition trace",
+      "target_rival_pair": "formal coalition formation vs continued successful obstruction",
+      "expected_trace": "A filed cloture motion followed by a recorded roll call sufficient to end debate.",
+      "contrary_trace": "The formal procedural record lacks the filed motion or sufficient roll call.",
+      "source_classes": ["official Senate procedural artifact", "official Senate recorded vote"]
+    },
+    {
+      "test_name": "Private-pressure restraint control",
+      "target_rival_pair": "presidential or movement pressure vs formal bargain",
+      "expected_trace": "Private communications, whip records, constituency evidence, or movement strategy outside the formal floor record.",
+      "contrary_trace": "No contrary trace is inferable from formal floor-record silence alone.",
+      "source_classes": ["private correspondence", "party whip records", "movement archives"]
+    }
+  ],
+  "proposed_next_steps": [
+    "Freeze exact Congressional Record packages and page ranges before text extraction.",
+    "Transcribe or OCR the cloture artifact with image-level verification and retain both hashes.",
+    "Keep all private-pressure gaps qualitative unless separately admitted sources are versioned into a later packet."
+  ],
+  "limitations": [
+    "The packet is intentionally strong for formal legislative traces and weak for private causal mechanisms.",
+    "Human selection used official historical summaries; the later case is model-held-out, not human-blind."
+  ]
+}

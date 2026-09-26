@@ -1,0 +1,40 @@
+{
+  "schema_version": "plan043-bounded-source-assessment-design-v1",
+  "paid_exposure_authorized": false,
+  "retained_source_need_count": 6,
+  "retained_source_record_count": 11,
+  "retained_anchor_count": 381,
+  "maximum_anchors_per_chunk": 24,
+  "maximum_exact_characters_per_chunk": 84000,
+  "maximum_rendered_prompt_characters": 180000,
+  "provider_free_measurements": {
+    "ro_security_cohesion": {"anchors": 60, "chunks": 3, "largest_chunk_prompt_characters": 107985, "fixture_reconciliation_prompt_characters": 49317},
+    "mm_security_cohesion": {"anchors": 149, "chunks": 7, "largest_chunk_prompt_characters": 107045, "fixture_reconciliation_prompt_characters": 89874},
+    "ro_chronology": {"anchors": 57, "chunks": 3, "largest_chunk_prompt_characters": 109741, "fixture_reconciliation_prompt_characters": 48356},
+    "ro_external_context": {"anchors": 51, "chunks": 3, "largest_chunk_prompt_characters": 109152, "fixture_reconciliation_prompt_characters": 48271},
+    "mm_chronology": {"anchors": 58, "chunks": 3, "largest_chunk_prompt_characters": 109549, "fixture_reconciliation_prompt_characters": 50138},
+    "mm_challenger_organization": {"anchors": 6, "chunks": 1, "largest_chunk_prompt_characters": 34676, "fixture_reconciliation_prompt_characters": 21258}
+  },
+  "execution_plan": {
+    "semantic_task_count": 51,
+    "source_anchor_review_tasks": 20,
+    "source_assessment_reconciliation_tasks": 6,
+    "aggregate_admission_cap_usd": 3.5,
+    "budget_status": "frozen_unexposed",
+    "conservative_input_token_bound": 6092302,
+    "maximum_output_token_bound": 622000,
+    "base_cost_bound_usd": 1.9648604,
+    "contingency_multiplier": 1.75,
+    "covered_cost_usd": 3.4385057,
+    "pricing_contract": {
+      "source": "installed litellm.model_cost[gpt-5.6-luna]",
+      "input_cost_per_token_usd": 0.0000002,
+      "output_cost_per_token_usd": 0.0000012
+    }
+  },
+  "nonclaims": [
+    "Fixture reconciliation sizes are transport observations, not historical judgments.",
+    "A live reconciliation may retain more anchors and must still fail if it exceeds the frozen transport bound.",
+    "The frozen budget does not authorize model dispatch or establish semantic validity."
+  ]
+}

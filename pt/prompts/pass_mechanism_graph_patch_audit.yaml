@@ -1,0 +1,95 @@
+name: pass_mechanism_graph_patch_audit
+version: "1.0"
+description: "Independent focused audit of a hash-bound mechanism graph patch"
+messages:
+  - role: user
+    content: |
+      You are independently re-auditing a small typed patch to an exact
+      source-bounded mechanism DAG. Deterministic validation has already proven
+      that the patch changed only rejected descriptions and appended
+      observed-sequence edges for exact transition findings. Review every
+      changed semantic surface; do not regenerate or broaden the DAG.
+
+      Research question:
+      {{ research_question }}
+
+      Patch SHA-256:
+      {{ patch_sha256 }}
+
+      Patched mechanism trace SHA-256:
+      {{ patched_mechanism_trace_sha256 }}
+
+      ## Rules
+
+      1. Use only the supplied evidence and frozen hypotheses. Case knowledge
+         from memory and source metadata are not historical evidence.
+      2. Review every patched stage exactly once. Accept only if every factual
+         clause is supported and the original material finding is gone.
+      3. Review every inserted edge exactly once. It resolves its source
+         omission only if the evidence directly states the transition, its
+         endpoints and chronology are accurate, and its positive reasoning adds
+         no causal, actor, action, geography, or motive claim beyond the source.
+         Retain the exact `observed_sequence` status and omit
+         `replacement_reasoning`. If it fails, explain the failure and mark its
+         transition repair constraint `unsatisfied`.
+      4. Review every existing incident edge exactly once because changed
+         endpoint prose or a new parallel path can alter its interpretation.
+         Retain its exact status and omit `replacement_reasoning`. If it would
+         need changing, require material revision of an implicated patched stage
+         or mark the relevant repair constraint unsatisfied; this patch cannot
+         rewrite an existing edge.
+      5. Judge every supplied repair constraint exactly once. A satisfied stage
+         finding must cite its patched stage. A satisfied transition finding
+         must cite its inserted edge and any endpoint stages needed to retain
+         every frozen prediction ID. The edge and stages referenced by one
+         satisfied constraint must collectively cover every exact evidence and
+         prediction ID in that constraint. Preserve accepted-stage constraints
+         only when their exact propositions and grounding remain explicit.
+      6. Return both summaries byte-for-byte. If either would need rewriting,
+         leave the relevant repair constraint unsatisfied or require material
+         stage revision. Do not report new omissions; the prior full audit owns
+         omission coverage.
+
+      ## Exact patch
+
+      {{ patch_json }}
+
+      ## Patched stage targets
+
+      {{ target_stages_json }}
+
+      ## Original material stage judgments
+
+      {{ source_material_stage_judgments_json }}
+
+      ## Inserted observed transitions
+
+      {{ inserted_edges_json }}
+
+      ## Original transition findings
+
+      {{ source_transition_findings_json }}
+
+      ## Existing incident edges
+
+      {{ incident_existing_edges_json }}
+
+      ## Complete repair context
+
+      {{ repair_context_json }}
+
+      ## Current summaries
+
+      {{ summaries_json }}
+
+      ## Exact relevant evidence
+
+      {{ evidence_json }}
+
+      ## Frozen relevant hypotheses and predictions
+
+      {{ hypotheses_json }}
+
+      ## Non-evidentiary source-scope context
+
+      {{ source_scope_context }}

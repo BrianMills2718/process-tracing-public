@@ -1,0 +1,33 @@
+{
+  "schema_version": "revolution-ncase-source-cohort-correction/v1",
+  "base_specification_sha256": "1ac84b205133491b152d9576305e63ab804dde9fdebe20abe467335f1106e781",
+  "corrected_at": "2026-08-14T03:30:00Z",
+  "failed_source_id": "fr_jefferson_madison_1789",
+  "failure": "The direct Founders Online locator returned HTTP 202 with zero bytes under its CloudFront WAF challenge, so open_web_retrieval correctly rejected the candidate as containing no extracted text.",
+  "replacement": {
+    "source_id": "fr_morris_necker_1789",
+    "case_id": "case_829e1f5a806ecf64cd5d",
+    "need_id": "fr_authority_coercion_sequence",
+    "work_id": "fr_work_morris_necker_1789",
+    "title": "Street Demonstrations of Support for Necker, 12 July 1789",
+    "author_or_originator": "Gouverneur Morris",
+    "publisher": "Roy Rosenzweig Center for History and New Media, George Mason University",
+    "publication_date": "1789-07-12; English documentary edition published 1970",
+    "language": "English",
+    "source_role": "external_observer",
+    "source_genre": "contemporaneous diary excerpt reproduced in a university documentary archive",
+    "source_use": "case_evidence_candidate",
+    "requested_url": "https://revolution.chnm.org/d/379/",
+    "discovery_method": "analyst_reviewed_direct_locator",
+    "discovery_query": "site:revolution.chnm.org Gouverneur Morris Street Demonstrations Support Necker 12 July 1789",
+    "discovery_result_url": "https://www.revolution.chnm.org/d/379",
+    "access_and_license": "Public university-hosted documentary page; electronic reuse remains subject to the project's and underlying edition's terms.",
+    "translation_lineage": "English diary excerpt reproduced from Georges Pernoud and Sabine Flaissier, The French Revolution, translated by Richard Graves (1970), pp. 24-25; Morris wrote in English, but this edition and excerpt remain editorial mediation.",
+    "expected_trace_production": "A near-contemporaneous external observer's account of elite alarm, the perceived loss of royal coercive capacity, crowd mobilization, cavalry movement, and direct street observation on 12 July 1789.",
+    "known_pre_acquisition_limits": [
+      "The retained page is an excerpt from a later documentary edition rather than Morris's complete diary manuscript.",
+      "Morris mixes direct observation, conversations, prediction, and political judgment; each must retain its local context and cannot be assigned one uniform reliability."
+    ]
+  },
+  "rationale": "Replace only the inaccessible external-observer work with a retrievable university-held contemporaneous external-observer excerpt. The case, focal need, source role, and pre-acquisition evidentiary purpose remain unchanged; the failed Jefferson candidate stays preserved in the base specification and retrieval-failure lineage."
+}

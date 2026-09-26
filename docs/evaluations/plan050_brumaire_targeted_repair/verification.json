@@ -1,0 +1,127 @@
+{
+  "schema_version": "mechanism-repair-verification-v1",
+  "inventory_sha256": "d8c2cbed7fd835ac151cb201aa31ef439ed3ce25881c6bfcb9cde403d6fd7181",
+  "repaired_mechanism_trace_sha256": "1c9f985b388e79604ab6ae19a4d8d9f14682eb9b3fd750fb9fff040b11775030",
+  "defect_judgments": [
+    {
+      "defect_id": "md_a5efc3cfc653aa0aca462649",
+      "disposition": "resolved",
+      "satisfied_by_stage_ids": [
+        "s2",
+        "s3"
+      ],
+      "satisfied_by_edge_ids": [
+        "e2"
+      ],
+      "reasoning": "e2 is explicitly contested_causal_link and bounds the account to reported search, mediation, cooperation, roles, and date."
+    },
+    {
+      "defect_id": "md_316ca55aa9b426ba7e354f85",
+      "disposition": "resolved",
+      "satisfied_by_stage_ids": [
+        "s3",
+        "s4"
+      ],
+      "satisfied_by_edge_ids": [
+        "e3"
+      ],
+      "reasoning": "e3 is explicitly observed_sequence and limits the claim to the documented temporal order."
+    },
+    {
+      "defect_id": "md_7c84b4c85837997039366b8c",
+      "disposition": "resolved",
+      "satisfied_by_stage_ids": [
+        "s4",
+        "s5"
+      ],
+      "satisfied_by_edge_ids": [
+        "e4"
+      ],
+      "reasoning": "e4 is explicitly observed_sequence and reports transfer, positioning, resistance, entry, and expulsion without causal overclaim."
+    },
+    {
+      "defect_id": "md_426a5502f3f8fc3d1e02349f",
+      "disposition": "resolved",
+      "satisfied_by_stage_ids": [
+        "s6",
+        "s7"
+      ],
+      "satisfied_by_edge_ids": [
+        "e6"
+      ],
+      "reasoning": "e6 is explicitly unresolved_link and retains the bounded legal sequence and missing-test qualification."
+    },
+    {
+      "defect_id": "md_fc9fbdb2ff08d6efd394a4ef",
+      "disposition": "resolved",
+      "satisfied_by_stage_ids": [
+        "s1a"
+      ],
+      "satisfied_by_edge_ids": [
+        "e1a",
+        "e1b"
+      ],
+      "reasoning": "s1a adds the bounded prestige and acclaim precondition with all cited evidence and relevant predictions, without claiming outcome determination."
+    }
+  ],
+  "protected_stage_judgments": [
+    {
+      "source_stage_id": "s1",
+      "disposition": "preserved",
+      "preserved_by_stage_ids": [
+        "s1"
+      ],
+      "reasoning": "The institutional design, accumulated stresses, republican features, evidence, and prediction remain explicit."
+    },
+    {
+      "source_stage_id": "s2",
+      "disposition": "preserved",
+      "preserved_by_stage_ids": [
+        "s2"
+      ],
+      "reasoning": "The revision project, need for force, recruitment, alternatives, subordinate-plan account, and grounding remain explicit."
+    },
+    {
+      "source_stage_id": "s3",
+      "disposition": "preserved",
+      "preserved_by_stage_ids": [
+        "s3"
+      ],
+      "reasoning": "Brokerage, cooperation, role allocation, fixed date, and cited grounding remain explicit."
+    },
+    {
+      "source_stage_id": "s4",
+      "disposition": "preserved",
+      "preserved_by_stage_ids": [
+        "s4"
+      ],
+      "reasoning": "Officer assembly, troop positioning, procedural management, command freedom, and evidence remain explicit."
+    },
+    {
+      "source_stage_id": "s5",
+      "disposition": "preserved",
+      "preserved_by_stage_ids": [
+        "s5"
+      ],
+      "reasoning": "Legislative suspicion, oaths, poor reception, armed entry, appeals, and expulsion remain explicit and grounded."
+    },
+    {
+      "source_stage_id": "s6",
+      "disposition": "preserved",
+      "preserved_by_stage_ids": [
+        "s6"
+      ],
+      "reasoning": "The emergency commission, legal end of the Directory, consuls, commissions, and evidence remain explicit."
+    },
+    {
+      "source_stage_id": "s7",
+      "disposition": "preserved",
+      "preserved_by_stage_ids": [
+        "s7"
+      ],
+      "reasoning": "Year VIII filtering, Senate structure, limited debate, and concentrated First Consul authority remain explicit and grounded."
+    }
+  ],
+  "status": "accepted",
+  "overall_assessment": "accepted: all frozen defects are resolved and all protected stages are preserved"
+}

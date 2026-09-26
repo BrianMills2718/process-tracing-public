@@ -1,0 +1,82 @@
+name: pass_mechanism_repair_verify
+version: "1.0"
+description: "Closed-world verification of one bounded mechanism repair"
+messages:
+  - role: user
+    content: |
+      You are verifying exactly one repaired temporal mechanism DAG against a
+      frozen defect inventory created by an earlier independent discovery audit.
+
+      This is a CLOSED-WORLD verification task. You MUST NOT search for, invent, add, or report new defects.
+      Your only jobs are:
+
+      1. Decide whether each frozen defect was resolved in the repaired DAG.
+      2. Decide whether each protected stage proposition from the discovery audit
+         remains explicitly represented and evidence-grounded.
+      3. Code, not you, decides the outcome from your judgments: the repair is
+         accepted only when every frozen defect is `resolved` and every
+         protected stage is preserved, and blocked otherwise. Do not return an
+         outcome word.
+
+      Do not perform a fresh mechanism audit. Do not critique unrelated stages or
+      edges. Do not introduce new acquisition needs. Do not strengthen historical
+      claims beyond the supplied evidence. If the repaired DAG contains something
+      questionable that is unrelated to a frozen defect or protected stage, ignore
+      it here; a separate optional terminal fresh-eyes audit owns that task.
+
+      Inventory SHA-256:
+      {{ inventory_sha256 }}
+
+      Repaired mechanism trace SHA-256:
+      {{ repaired_mechanism_trace_sha256 }}
+
+      ## Frozen defect inventory
+
+      {{ inventory_json }}
+
+      ## Repaired mechanism DAG
+
+      {{ repaired_mechanism_trace_json }}
+
+      ## Stages and edges the repair added or changed
+
+      Each must appear, as the plain ID shown, in `satisfied_by_stage_ids` or
+      `satisfied_by_edge_ids` of the resolved defect it serves, or in
+      `preserved_by_stage_ids`.
+
+      {{ changed_objects_json }}
+
+      ## Evidence relevant to frozen defects and protected stages
+
+      {{ relevant_evidence_json }}
+
+      ## Frozen predictions relevant to frozen defects and protected stages
+
+      {{ relevant_predictions_json }}
+
+      ## Verification rules
+
+      - Review frozen defects in the exact order supplied and return exactly one
+        `defect_judgment` per defect ID. Never return an unknown defect ID.
+      - A defect is `resolved` only when the repaired stage(s) or edge(s) explicitly
+        perform the required correction with the cited evidence/prediction basis.
+        Cite the exact repaired object IDs that satisfy it, including every
+        stage and edge the repair added or changed for that defect (listed
+        below). An accepted repair whose added or changed objects are not all
+        cited is rejected.
+      - If the repair merely paraphrases the old problem, moves unsupported prose
+        elsewhere, drops required evidence/predictions, or leaves the required
+        transition absent, mark the defect `unresolved`.
+      - Review protected stages in the exact order supplied and return exactly one
+        `protected_stage_judgment` per source stage ID. A protected proposition may
+        be renumbered, split, or merged, but the repaired stage IDs you cite must
+        collectively retain the original observed proposition and grounding.
+      - Mark a protected stage `regressed` if its accepted proposition disappears,
+        becomes materially stronger, loses its grounding, or is replaced by an
+        unsupported interpretation.
+      - This verifier cannot create a repair instruction and cannot request another repair cycle.
+        Leaving the repair blocked is a valid terminal result.
+      - `overall_assessment` is 1-3 plain sentences saying what the repair fixed
+        and what, if anything, it failed to fix. It is never a single word such
+        as "accepted" or "blocked".
+      - Keep reasoning concise and specific to the frozen item being checked.

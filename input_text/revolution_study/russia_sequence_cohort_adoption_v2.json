@@ -1,0 +1,56 @@
+{
+  "schema_version": "revolution-ncase-study-cohort-adoption-specification/v2",
+  "study_id": "revolution_ten_case_mvp_v1",
+  "frozen_at": "2026-08-14T12:30:00Z",
+  "base_study": {
+    "data_uri": "data://revolution_study/v1/ncase_studies/plan044_adoption_v2/study.json",
+    "file_sha256": "463eab2e197b3a7ad1eb3439a37db556bafd808ed579487b95dbf30f6a1b2334",
+    "semantic_sha256": "ce139c81aa89adbe82abb51ceceb1681864cb5ddfd193670e1bdb852321cbb6b"
+  },
+  "accepted_selection_sha256": "ccfa0e91b8a79180314b03bed26e444d7e1bb3972495b5962749fc53e9b86a47",
+  "source_cohort": {
+    "cohort_id": "russia_sequence_source_cohort_v1",
+    "execution_order": 2,
+    "case_ids": [
+      "case_6102c81eae146d4f1bf2",
+      "case_79dc55f30d6425331536"
+    ],
+    "rationale": "February 1917 and 1905 complete the accepted same-polity temporal block. Shared institutions, organizations, actors, memories, archives, and historiography make them a dependent sequence comparison rather than independent replications.",
+    "shared_questions": [
+      "How did mass mobilization, incumbent coercive cohesion, military defection, elite action, concession, and institutional transfer unfold within each bounded episode?",
+      "Which organizations, actors, institutional reforms, memories, and source traditions connect 1905-1907 to February 1917, and how does that dependence limit comparison?",
+      "Why did the 1905 challenge end in restored autocratic authority despite concession, while the February episode displaced the monarchy, without treating the observed endpoints as proof of one necessary cause?",
+      "How do producer role, language, translation, retrospective editing, access, survival, and shared archival ancestry change what each trace can support?"
+    ],
+    "case_questions": {
+      "case_6102c81eae146d4f1bf2": [
+        "Which sequence connects strikes and demonstrations, garrison mutiny, Duma action, Soviet formation, command breakdown, and Nicholas II's abdication between 8 March and 14 September 1917?",
+        "Does the accepted February endpoint require separating monarchical displacement from the later Provisional Government crisis and republic declaration?"
+      ],
+      "case_79dc55f30d6425331536": [
+        "Across January 1905 to June 1907, which sequences connect petition, repression, strikes, soviet organization, military unrest, the October Manifesto, parliamentary concession, and coercive restoration?",
+        "Does the long 1905-1907 boundary combine distinct challenge and restoration phases that must remain separate in the trace?"
+      ]
+    },
+    "required_source_roles": [
+      "incumbent_official",
+      "challenger_participant",
+      "external_observer",
+      "scholarly_historiography"
+    ],
+    "stopping_rule": "Freeze no CaseTrace until all four roles are represented or explicitly unavailable, pivotal claims have compact exact anchors plus contextual windows and full source criticism, both long episode boundaries are dispositioned, cross-episode ancestry is recorded, and unresolved transitions remain visible.",
+    "non_claims": [
+      "This cohort is a dependent same-polity sequence comparison, not an independent matched pair or effect estimate.",
+      "Equal source counts do not establish equal observability or source independence.",
+      "Candidate locators are not admitted evidence.",
+      "A frozen cohort does not license a ten-case causal conclusion or numerical average."
+    ]
+  },
+  "dependence_treatment": "same_polity_dependent_sequence",
+  "non_claims": [
+    "The two Russian episodes are historically dependent and cannot be counted as independent replications.",
+    "Cohort adoption changes source-development state only; it does not admit evidence or alter any accepted trace.",
+    "No within-case evidentiary score will be averaged across the cohort.",
+    "Numerical comparative support remains experimental and uncalibrated."
+  ]
+}

@@ -1,0 +1,25 @@
+name: pass_source_anchor_repair
+version: "1.1"
+description: "Focused repair for source claims whose exact quote anchors did not resolve"
+messages:
+  - role: user
+    content: |
+      Repair ONLY the exact source-quote anchors for the listed process-tracing items.
+
+      The substantive claims have already been extracted. Do not rewrite, add, merge, or
+      drop claims. For every `item_key`, copy one distinctive exact contiguous quotation
+      from the enumerated source spans that directly entails the claim and return that span's
+      exact `source_span_id`. The quotation must
+      occur literally in exactly one span. Do not return a span ID, paraphrase, ellipsis,
+      bracketed interpolation, or surrounding quotation marks that are absent from the
+      passage. Preserve every item key exactly and return each once. The span ID is a typed
+      grounding choice; if you make a quote-copying error, the pipeline may retain the full
+      uniquely selected immutable span rather than invent or paraphrase text.
+
+      ## Items requiring anchor repair
+
+      {{ failed_items_json }}
+
+      ## Admissible immutable source spans
+
+      {{ source_spans }}

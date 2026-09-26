@@ -1,0 +1,75 @@
+{
+  "schema_version": "plan043-revolution-packet-rebuild-design-v1",
+  "status": "implemented_provider_free_not_executed",
+  "claim": "A fresh Romania-Myanmar rebuild can retain complete source criticism and disposition every offered passage without a monolithic prompt or post-hoc invention.",
+  "decision": "Proceed to a paid custody-complete rebuild only if provider-free controls prove lossless chunking, exact reconciliation, bounded transport, and fail-closed lineage.",
+  "unit_of_analysis": "one deterministic source-passage anchor",
+  "population": {
+    "romania_anchor_count": 168,
+    "myanmar_anchor_count": 213,
+    "source": "the exact retained Plan 041 Slice A and B anchor catalogs"
+  },
+  "stages": [
+    "fresh pre-evidence source assessment with complete review-packet criticism",
+    "fresh pre-evidence rival and observable-implication design",
+    "chunked complete-universe passage screening",
+    "compact screened-eligible within-case trace with exact quotation selection",
+    "independent paired terminal audit",
+    "deterministic candidate-universe and trace materialization"
+  ],
+  "screening_contract": {
+    "maximum_anchors_per_chunk": 24,
+    "maximum_exact_source_characters_per_chunk": 84000,
+    "maximum_rendered_prompt_characters": 180000,
+    "dispositions": ["eligible", "rejected", "nondiagnostic"],
+    "coverage_rule": "every supplied anchor exactly once across hash-bound chunks",
+    "non_admitted_source_rule": "every anchor remains rejected",
+    "no_drop_rule": "null, awkward, duplicative, adverse, and out-of-scope candidates still receive a reasoned disposition"
+  },
+  "trace_contract": {
+    "maximum_rendered_prompt_characters": 220000,
+    "eligible_coverage_rule": "every screened-eligible anchor receives a final admitted or nondiagnostic disposition",
+    "admission_rule": "admitted anchors exactly equal the union selected by appraisals, stages, and edges",
+    "compact_quote_maximum_characters": 600,
+    "quote_rule": "one stable verbatim compact quote per admitted anchor, contained within its contextual anchor",
+    "overflow_action": "stop and preregister another stage; never drop or rank candidates to fit transport"
+  },
+  "source_criticism_required_fields": [
+    "authorship from immutable acquisition metadata",
+    "audience",
+    "purpose",
+    "competence",
+    "authenticity limits",
+    "temporal proximity",
+    "translation provenance and limits",
+    "genre from immutable acquisition metadata",
+    "preservation",
+    "incentives to misrepresent"
+  ],
+  "provider_free_observations": {
+    "transport_measurement_uses_semantic_placeholders": true,
+    "myanmar_chunk_count": 9,
+    "largest_myanmar_screening_prompt_characters": 121215,
+    "largest_myanmar_estimated_tokens_at_four_chars": 30303,
+    "rejected_monolithic_myanmar_prompt_characters": 990302,
+    "focused_tests_passed": 43
+  },
+  "maximum_paid_exposure_usd": 1.0,
+  "paid_exposure_authorized": false,
+  "invalid_run_conditions": [
+    "source criticism incomplete",
+    "anchor catalog or accepted design hash drift",
+    "missing, duplicate, unknown, or cross-source anchor disposition",
+    "unknown rival or implication link",
+    "screening or trace prompt exceeds its frozen bound",
+    "screened eligible anchors differ from trace inputs",
+    "admitted anchors differ from actual trace selections",
+    "compact quote absent, unstable across surfaces, outside context, or hash-drifted"
+  ],
+  "nonclaims": [
+    "Provider-free controls do not establish model screening quality.",
+    "A custody-complete rebuild does not validate likelihood magnitudes or historical truth.",
+    "The rebuild is new evaluation exposure and cannot retroactively make the original Plan 041 selection theory-first."
+  ],
+  "next_gate": "explicit authorization for up to $1.00 of fresh rebuild exposure, followed by exact trace review before historical packet eligibility is reconsidered"
+}

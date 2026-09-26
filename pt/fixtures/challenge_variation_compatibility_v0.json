@@ -1,0 +1,182 @@
+{
+  "schema_version": "mixed-method-challenge-variation-view/v0.1",
+  "status": "experimental_consumer",
+  "capability_ref": "challenge.variation",
+  "source_contract": {
+    "repository_id": "project-meta",
+    "revision": "6f40a68a8c9e3cc4e559f952c8c12bd7fa7fd241",
+    "path": "vision/schemas/challenge_variation_compatibility_v0.json",
+    "sha256": "36bc9990bf85b6f50dd11615d3750d89e8a3b8f76a8a0b564a531bee0529b394",
+    "decision": "candidate_compatible"
+  },
+  "shared_fields": [
+    "challenge_id",
+    "method_id",
+    "target_ref",
+    "target_kind",
+    "target_wording",
+    "challenge_kind",
+    "disposition",
+    "rationale",
+    "evidence_anchor_ids",
+    "review_state",
+    "lineage_ref"
+  ],
+  "interpretation_boundary": "The shared object normalizes the representation of a challenge—its target, type, disposition, rationale, evidence anchors, review state, and lineage—without normalizing how individual methods evaluate or respond to that challenge.",
+  "records": [
+    {
+      "title": "Corpus loss forces a category split",
+      "challenge": {
+        "challenge_id": "qc-open-science-a08-preservability-category-split",
+        "method_id": "grounded_theory",
+        "target_ref": "grounded_theory_development.json#/proposal/categories/5",
+        "target_kind": "analytic_category",
+        "target_wording": "Conditional and method-sensitive disclosure: the adaptation of openness to privacy, copyright, multimodal integrity, research design, and subdisciplinary conventions, including partial or mediated access.",
+        "challenge_kind": "negative_or_deviant_case",
+        "disposition": "qualifies",
+        "rationale": "Interviewee 08 describes a copyrighted corpus that had to be deleted after the project, showing that ordinary partial or mediated disclosure did not capture the stronger problem of irreversible loss of the research object.",
+        "evidence_anchor_ids": [
+          "qc-open-science-a08-proprietary-corpus-ephemerality:segment-5b219b81372a405f2161008e51a65df3"
+        ],
+        "review_state": "model_generated",
+        "lineage_ref": "qc-open-science-a08-preservability-category-split"
+      },
+      "lineage": {
+        "repository_id": "qualitative_coding",
+        "inspected_repository_revision": "562660a4885f4087de0a511576a08d9663ea1095",
+        "producer_revision_status": "unrecorded",
+        "artifacts": [
+          {
+            "role": "analytic_record",
+            "path": "public_demo_assets/open_science/grounded_theory_development.json",
+            "sha256": "b3d9eeb704a4997dfb34757ff2501d586925b5fb3f8b1f807a440cb484725e3e"
+          },
+          {
+            "role": "revised_analytic_record",
+            "path": "public_demo_assets/open_science/grounded_theory_full_corpus.json",
+            "sha256": "538a26465bb91cfe79bb62a2f16b6e0ea8b0017412f8fe1874fef4045ea66e3b"
+          },
+          {
+            "role": "source_context",
+            "path": "public_demo_assets/open_science/project_state.json.gz",
+            "sha256": "a16375a135dc15bffce81c6bc3c2c3fadf1c0ec1a74ea195c2ebfdc71039c40f"
+          }
+        ]
+      },
+      "anchors": [
+        {
+          "anchor_id": "qc-open-science-a08-proprietary-corpus-ephemerality:segment-5b219b81372a405f2161008e51a65df3",
+          "source_resource_id": "open-science-interview-a08",
+          "source_locator": "artifact://qualitative_coding/public_demo_assets/open_science/project_state.json.gz",
+          "source_unit_id": "segment-5b219b81372a405f2161008e51a65df3",
+          "locator_kind": "character_span",
+          "locator_value": "3765:4313",
+          "selection_match": "exact",
+          "selected_text": "We're talking about tens of thousands of articles and they said yes but once the project is done you need to delete whatever you've downloaded. So for years, I had emails, we had emails from other researchers saying, oh, you know, I saw your paper on this. Can I have access to the corpus? And we had to say, sorry, you know, it doesn't exist anymore. Which means, you know, if we want to revisit it, if we want to revisit the analysis, maybe compile another corpus. You know, PROJECT current years, because that was back in YEAR. We can't do that.",
+          "selected_text_sha256": "617b66bf822fb2add12d8004f16b666a75506f7a50ab64b3c5deb4ca6f585863",
+          "context_text": "So we used PROJECT. And I had to download these articles from PROJECT. INSTITUTION had a license so that that was legit. Yeah the thing is they had no idea what corpus linguistics was. They had no idea what we would do with the articles. And because it was a one-year project I think I had to download the articles and then clean them up and create the corpus as quickly as possible. So that was me there, you know, coffee, coffee, jazz in the background and, you know, Monday downloading, putting a nice, you know, per newspaper, per year folders so that we can then sort of, you know, upload them and create the corpus. And about three months before I could finish, we got a very, not exactly aggressive, but you know, very close email saying, what are you doing there? Stop now. What are you going to do with all these articles? So the principal investigators dealt with that. I was sort of copied to the emails because I had to cease and desist, no more downloads. And this is why the corpus is not PROJECT. Because they thought we were infringing their copyright, that we would, I don't know, what they thought, sell old newspaper articles? I mean, it was, of course, before the, you know, most newspapers became, you know, online and online versions. So we had to explain that we would not sell anything. It was just for academic research and it was basically for our eyes only that would publish sort of excerpts examples from some of them. We're talking about tens of thousands of articles and they said yes but once the project is done you need to delete whatever you've downloaded. So for years, I had emails, we had emails from other researchers saying, oh, you know, I saw your paper on this. Can I have access to the corpus? And we had to say, sorry, you know, it doesn't exist anymore. Which means, you know, if we want to revisit it, if we want to revisit the analysis, maybe compile another corpus. You know, PROJECT current years, because that was back in YEAR. We can't do that. And this is the case with every other corpus I've compiled. I can't really share it with anyone. I mean, this is the, I don't know, the sad side of it. I see another side in reproducibility because, okay, this is going to be a bit of a, I don't know, coming from a left field, so to speak. But quite a lot of research is published. And there's no way, even for the reviewers, to tell whether the results provided are warranted. No one can check because the data is hidden. So that's, to me, that's another side of open science. The checking, the reliability of results. No one can check, no one can, ah, what's the word?",
+          "context_text_sha256": "fe143a6bd8af13f18de6e73bf88fc56c22e9b5c2b37d840a5885079b6c40705d",
+          "review_state": "model_generated",
+          "lineage_ref": "qc-open-science-a08-proprietary-corpus-ephemerality"
+        }
+      ],
+      "method_payload": {
+        "comparison_type": "negative_case",
+        "iteration_number": 2,
+        "case_id": "open-science-interview-a08",
+        "change_type": "split",
+        "prior_category": "Conditional and method-sensitive disclosure",
+        "revised_category": "Conditional, method-sensitive, and preservable disclosure",
+        "revision_ref": "grounded_theory_full_corpus.json#/iteration_history/1/category_changes/5",
+        "analytic_consequence": "Distinguish ethically justified restriction from irreversible loss of the research object; traceability is valuable only when materials remain usable or preservable."
+      },
+      "method_specific_fields": [
+        "comparison_type",
+        "iteration_number",
+        "case_id",
+        "change_type",
+        "prior_category",
+        "revised_category",
+        "revision_ref",
+        "analytic_consequence"
+      ]
+    },
+    {
+      "title": "Standing-rule evidence challenges the new-delegation hypothesis",
+      "challenge": {
+        "challenge_id": "pt-norchester-rule12-challenges-new-delegation",
+        "method_id": "process_tracing",
+        "target_ref": "result.json#/hypothesis_space/hypotheses/0",
+        "target_kind": "causal_hypothesis",
+        "target_wording": "A new formal delegation adopted during the 14 March meeting was the necessary and sufficient cause of Chair Mara Venn’s temporary operational direction.",
+        "challenge_kind": "rival_discriminating_evidence",
+        "disposition": "challenges",
+        "rationale": "The contemporaneous record attributes the bounded instructions to an existing continuity rule triggered by gauge failure, making the observation materially more expected under the standing-rule rival than under a newly adopted delegation.",
+        "evidence_anchor_ids": [
+          "pt-norchester-evi-rule12-chair-ruling:span_c01_009"
+        ],
+        "review_state": "model_generated",
+        "lineage_ref": "pt-norchester-rule12-challenges-new-delegation"
+      },
+      "lineage": {
+        "repository_id": "process_tracing",
+        "inspected_repository_revision": "41ecddc73efe9e0107aa3b89b2738d869ea75c58",
+        "producer_revision_status": "unrecorded",
+        "artifacts": [
+          {
+            "role": "analytic_record",
+            "path": "data://process_tracing/workbench/runs/run_20260806_143900_6d99/result.json",
+            "sha256": "f3316aecdb2de29da64d73ee46e5192a646d5f9d5cea95525591f783350de23a"
+          },
+          {
+            "role": "source_design",
+            "path": "data://process_tracing/workbench/runs/run_20260806_143900_6d99/source_packet.json",
+            "sha256": "f304a90f1e1e1d7028fab1f20faa5255c5af33cbecb7f8dadb297ccb7dd72801"
+          }
+        ]
+      },
+      "anchors": [
+        {
+          "anchor_id": "pt-norchester-evi-rule12-chair-ruling:span_c01_009",
+          "source_resource_id": "source_a_complete_minutes",
+          "source_locator": "synthetic://norchester/source-a",
+          "source_unit_id": "span_c01_009",
+          "locator_kind": "immutable_span",
+          "locator_value": "span_c01_009",
+          "selection_match": "whitespace_normalized",
+          "selected_text": "Venn cited Standing Rule 12, which directs the chair to issue temporary operational instructions when a required gauge fails between regular planning cycles.",
+          "selected_text_sha256": "b6a200d9460b15f4056c9de8e0b00cf24822cf635fa176335123114c7b224a7a",
+          "context_text": "The clerk then recorded a recess from 10:26 to 10:41. After the recess, Moss\nreported that the north intake gauge had failed overnight. He said the failure\ndid not interrupt supply but prevented preparation of the revised forecast.\nVenn cited Standing Rule 12, which directs the chair to issue temporary\noperational instructions when a required gauge fails between regular planning\ncycles. She instructed Moss to keep Pump Three below eighty percent load and to\npublish twice-daily reservoir readings until the gauge was restored. The clerk\nrecorded the instruction as a chair's ruling under the existing continuity\nrule.",
+          "context_text_sha256": "99fc3b3aac6aed987ef72a46a7e9c2a5d1ad51c32a603c8868856d80f1f86c56",
+          "review_state": "model_generated",
+          "lineage_ref": "pt-norchester-evi-rule12-chair-ruling"
+        }
+      ],
+      "method_payload": {
+        "target_hypothesis_id": "h1",
+        "rival_hypothesis_id": "h3",
+        "discriminator_candidate_id": "disc_014",
+        "basis": "predeclared_prediction",
+        "audit_disposition": "accepted",
+        "relative_likelihoods": {"h1": 0.4705180144405142, "h3": 5.646216173286171},
+        "analytic_consequence": "Weaken the new-delegation hypothesis relative to the standing-continuity-rule rival while retaining both in the rival set."
+      },
+      "method_specific_fields": [
+        "target_hypothesis_id",
+        "rival_hypothesis_id",
+        "discriminator_candidate_id",
+        "basis",
+        "audit_disposition",
+        "relative_likelihoods",
+        "analytic_consequence"
+      ]
+    }
+  ],
+  "non_claims": [
+    "The two methods do not use challenges identically.",
+    "Comparative likelihoods are not a shared challenge-strength score.",
+    "The process-tracing target is a deliberately strong synthetic canary; the standing-rule evidence challenges it but does not itself establish every counterfactual needed to adjudicate necessity and sufficiency.",
+    "This consumer does not adopt a Data Contracts schema.",
+    "The process-tracing example is an accepted synthetic methodology canary, not real-world historical evidence."
+  ]
+}

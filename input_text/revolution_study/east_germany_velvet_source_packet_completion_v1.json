@@ -1,0 +1,280 @@
+{
+  "schema_version": "revolution-ncase-source-packet-specification/v1",
+  "study_id": "revolution_ten_case_mvp_v1",
+  "cohort_id": "east_germany_velvet_source_cohort_v1",
+  "design_id": "east_germany_velvet_complete_source_packets_v1",
+  "ncase_study_sha256": "06f06cdc541647206c9ef0da090a628e25a3deb82f919b00e1c6943960ee43b8",
+  "accepted_selection_sha256": "ccfa0e91b8a79180314b03bed26e444d7e1bb3972495b5962749fc53e9b86a47",
+  "upstream_source_manifest_sha256": "09e75b7e706318062285b614f37648685d9a0c20060b578c900c636eccb8ab9d",
+  "frozen_at": "2026-08-14T06:15:00Z",
+  "shared_constructs": [
+    "nationally connected mass mobilization",
+    "domestic coercive cohesion and restraint",
+    "external coercive enforcement or nonintervention",
+    "elite defection, negotiation, and formal authority displacement",
+    "cross-border information and Soviet-bloc dependence"
+  ],
+  "shared_questions": [
+    "How did local protest become a broader challenge, and what evidence establishes its organizational and geographic reach?",
+    "What did domestic coercive institutions and Soviet authorities decide and do at pivotal moments?",
+    "Which sequence connects mobilization, coercive response or restraint, elite action, and the bounded authority endpoint?"
+  ],
+  "asymmetry_policy": "Repair the exact gaps identified by the first source review rather than equalizing document counts. The East German supplement targets domestic command transmission and the post-confrontation endpoint; the Czechoslovak supplement targets security implementation and Slovak or regional counter-perspectives.",
+  "stopping_policy": "Stop when the inherited need plus both targeted needs per case have exact admitted or source-limited dispositions, domestic coercive implementation and endpoint claims are directly reviewed, documentary dependence is explicit, and a separate reviewer licenses bounded source-conditional tracing or identifies a remaining block.",
+  "non_claims": [
+    "Targeted repair does not establish archive completeness, equal observability, or historical truth.",
+    "Trace readiness licenses only bounded source-conditional CaseTrace construction.",
+    "Repeated documents, translations, compilations, and shared archival ancestry are not independent corroboration.",
+    "The supplement cannot estimate an outcome effect or validate numerical likelihood judgments."
+  ],
+  "needs": [
+    {
+      "case_id": "case_0924a7811344e3cedeeb",
+      "need_id": "gdr1953_domestic_command_transmission",
+      "focal_need": {
+        "need_id": "gdr1953_domestic_command_transmission",
+        "case_id": "case_0924a7811344e3cedeeb",
+        "priority": "high",
+        "source_class": "contemporaneous_official_record",
+        "inferential_question": "What did a district People's Police command know, order, and implement on 17 June 1953, and how did its domestic response relate to Soviet intervention?",
+        "diagnostic_value": "The first review could distinguish Soviet force from domestic weakness only indirectly; a direct regional police record is needed to audit command transmission and implementation.",
+        "source_risks": [
+          "The report was produced inside the repressive state and uses official hostile categories.",
+          "One district cannot establish national police performance.",
+          "The documentary page may excerpt a longer archival report."
+        ],
+        "stop_when": "Exact passages anchor alerting, command composition, assigned tasks, implementation, and limits of geographic generalization."
+      },
+      "expected_trace_production": [
+        "A regional police account of information flow, alarm orders, operational staff, arrests, and coordination with party, security, military, and Soviet actors."
+      ],
+      "inclusion_rules": [
+        "Retain the direct documentary transcription and its archival citation.",
+        "Admit actions and orders separately from retrospective official attribution."
+      ],
+      "exclusion_rules": [
+        "Do not generalize Erfurt implementation to all GDR districts.",
+        "Do not treat official labeling of challengers as established identity or causation."
+      ],
+      "candidate_sources": [
+        {
+          "source_id": "gdr1953_erfurt_police_report",
+          "case_id": "case_0924a7811344e3cedeeb",
+          "need_id": "gdr1953_domestic_command_transmission",
+          "work_id": "gdr1953_work_erfurt_police_report",
+          "title": "Report of the Erfurt District Authority of the People's Police",
+          "author_or_originator": "Erfurt District Authority of the German People's Police",
+          "publisher": "17. Juni 1953 documentary project",
+          "publication_date": "1953 record; digital documentary edition current",
+          "language": "German",
+          "source_role": "incumbent_official",
+          "source_genre": "regional police operational report in a scholarly documentary site",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://17juni53.de/karte/erfurt/bdvp.html",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "Erfurt People's Police command report 17 June 1953",
+          "discovery_result_url": "https://17juni53.de/karte/erfurt/bdvp.html",
+          "access_and_license": "Public documentary transcription retained for research citation under project and archive terms.",
+          "translation_lineage": "German transcription; any English rendering must be labeled and checked against the retained German text.",
+          "expected_trace_production": "Direct evidence of regional alert orders, operational staffing, interagency liaison, arrests, and information failures.",
+          "known_pre_acquisition_limits": [
+            "The record is an interested institutional account written after the confrontation.",
+            "Its district scope and editorial transcription prevent national generalization."
+          ]
+        }
+      ],
+      "source_role_dispositions": [
+        {"source_role": "incumbent_official", "disposition": "candidate_supplied", "source_ids": ["gdr1953_erfurt_police_report"], "rationale": "The report directly records regional domestic command and implementation."},
+        {"source_role": "challenger_participant", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "Worker evidence remains in the inherited packet."},
+        {"source_role": "external_observer", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "Soviet reporting remains in the inherited packet."},
+        {"source_role": "scholarly_historiography", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "Archival synthesis is targeted in the endpoint need."}
+      ]
+    },
+    {
+      "case_id": "case_0924a7811344e3cedeeb",
+      "need_id": "gdr1953_archival_endpoint",
+      "focal_need": {
+        "need_id": "gdr1953_archival_endpoint",
+        "case_id": "case_0924a7811344e3cedeeb",
+        "priority": "high",
+        "source_class": "scholarly_case_study",
+        "inferential_question": "What exact archival records establish continued resistance, repression, and restoration of governing control after the main 17 June confrontation?",
+        "diagnostic_value": "The first packet exposed only the Bundesarchiv publication page; the full edition is needed before its underlying records can support a bounded endpoint.",
+        "source_risks": [
+          "The 2023 edition selects records from East and West German institutions.",
+          "Official reports may conflate control claims with effective restoration.",
+          "The large German edition can encourage decontextualized passage selection."
+        ],
+        "stop_when": "Exact passages directly anchor post-17 June resistance, coercive follow-through, and the bounded restoration claim while preserving record provenance and regional variation."
+      },
+      "expected_trace_production": [
+        "Edited archival records covering continued strikes, arrests, repression, party and police assessment, and stabilization after 17 June."
+      ],
+      "inclusion_rules": [
+        "Retain the full accessible archival edition and bind each proposition to a named underlying record.",
+        "Separate editorial commentary from primary documents and preserve their producer identities."
+      ],
+      "exclusion_rules": [
+        "Do not count the edition and its underlying records as independent sources.",
+        "Do not infer durable legitimacy or complete cessation of resistance from administrative control."
+      ],
+      "candidate_sources": [
+        {
+          "source_id": "gdr1953_bundesarchiv_full_edition",
+          "case_id": "case_0924a7811344e3cedeeb",
+          "need_id": "gdr1953_archival_endpoint",
+          "work_id": "gdr1953_work_bundesarchiv_edition",
+          "title": "Der 17. Juni 1953: Berichte über den Volksaufstand aus Ostberlin und Bonn",
+          "author_or_originator": "Ronny Heidenreich, editor, Bundesarchiv and Stasi Records Archive",
+          "publisher": "German Federal Archives",
+          "publication_date": "2023",
+          "language": "German",
+          "source_role": "scholarly_historiography",
+          "source_genre": "full archival documentary edition with scholarly apparatus",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://www.bundesarchiv.de/assets/bundesarchiv/de/Publikationen/BFi_46_Heidenreich_Edition-1953_barrierefrei_reduziert.pdf",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "Bundesarchiv full edition 17 June 1953 PDF",
+          "discovery_result_url": "https://www.bundesarchiv.de/publikationen/publikation/der-17-juni-1953/",
+          "access_and_license": "Public federal archive PDF retained for research citation under archive terms.",
+          "translation_lineage": "German documentary edition; any translated underlying record retains the editor's stated provenance.",
+          "expected_trace_production": "Full underlying records for regional spread, coercive implementation, continued resistance, repression, and endpoint assessment.",
+          "known_pre_acquisition_limits": [
+            "This is the same edition as the inherited metadata locator and must not be counted twice.",
+            "The large selected edition remains author- and institution-mediated."
+          ]
+        }
+      ],
+      "source_role_dispositions": [
+        {"source_role": "incumbent_official", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "Incumbent records appear inside the edition but retain their actual producer identities."},
+        {"source_role": "challenger_participant", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "Worker evidence remains inherited."},
+        {"source_role": "external_observer", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "Soviet evidence remains inherited."},
+        {"source_role": "scholarly_historiography", "disposition": "candidate_supplied", "source_ids": ["gdr1953_bundesarchiv_full_edition"], "rationale": "The full edition repairs the inherited metadata-only locator."}
+      ]
+    },
+    {
+      "case_id": "case_414625cdf018aed83266",
+      "need_id": "cz1989_army_security_implementation",
+      "focal_need": {
+        "need_id": "cz1989_army_security_implementation",
+        "case_id": "case_414625cdf018aed83266",
+        "priority": "high",
+        "source_class": "contemporaneous_official_record",
+        "inferential_question": "What did the Czechoslovak army leadership prepare, propose, and implement during the November crisis, and what constrained an army deployment against demonstrators?",
+        "diagnostic_value": "The first review had reported restraint and non-use claims but incomplete direct evidence about army command preparation and implementation.",
+        "source_risks": [
+          "The parliamentary inquiry was retrospective and produced after the transition.",
+          "Testimony and retained military records may reflect post-transition blame and self-justification.",
+          "Army preparation, party militia, police, and security-service actions must remain distinct."
+        ],
+        "stop_when": "Exact passages anchor army preparation, proposed or issued orders, nondeployment or restraint, and the inquiry's evidentiary basis, with causal priority left bounded."
+      },
+      "expected_trace_production": [
+        "An official parliamentary inquiry reconstructing army readiness, command deliberation, proposed intervention, and actual deployment or nondeployment."
+      ],
+      "inclusion_rules": [
+        "Retain the official inquiry text with its cited records, testimony, dates, and institutional scope.",
+        "Separate contemporaneous records quoted by the inquiry from its retrospective conclusions."
+      ],
+      "exclusion_rules": [
+        "Do not treat retrospective inquiry conclusions as contemporaneous observation or neutral adjudication.",
+        "Do not infer that army nondeployment establishes police restraint, absent capacity, or a single cause of transition."
+      ],
+      "candidate_sources": [
+        {
+          "source_id": "cz1989_parliamentary_army_inquiry",
+          "case_id": "case_414625cdf018aed83266",
+          "need_id": "cz1989_army_security_implementation",
+          "work_id": "cz1989_work_parliamentary_army_inquiry",
+          "title": "Federal Assembly Commission Report on the Czechoslovak People's Army in November 1989",
+          "author_or_originator": "Federal Assembly Commission of Inquiry into the Events of 17 November 1989",
+          "publisher": "Parliament of the Czech Republic digital parliamentary library",
+          "publication_date": "1992 retrospective report using 1989 records and testimony",
+          "language": "Czech",
+          "source_role": "incumbent_official",
+          "source_genre": "official parliamentary inquiry report with cited military records and testimony",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://www.psp.cz/eknih/1990fs/tisky/t1236_07.htm",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "Czechoslovak Federal Assembly inquiry army November 1989 report",
+          "discovery_result_url": "https://www.psp.cz/eknih/1990fs/tisky/t1236_07.htm",
+          "access_and_license": "Public parliamentary record retained for research citation under parliamentary-library terms.",
+          "translation_lineage": "Czech official HTML transcription; any English rendering must be labeled and checked against the retained text.",
+          "expected_trace_production": "Retrospective official reconstruction of military preparation, command proposals, force-use debate, and actual nondeployment or limited action.",
+          "known_pre_acquisition_limits": [
+            "The inquiry is retrospective and politically situated after regime change.",
+            "Its conclusions depend on the records and testimony selected for the parliamentary investigation."
+          ]
+        }
+      ],
+      "source_role_dispositions": [
+        {"source_role": "incumbent_official", "disposition": "candidate_supplied", "source_ids": ["cz1989_parliamentary_army_inquiry"], "rationale": "The official inquiry directly reviews army preparation, command, and implementation using identified records and testimony."},
+        {"source_role": "challenger_participant", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "Civic Forum evidence remains inherited."},
+        {"source_role": "external_observer", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "Diplomatic reporting remains inherited."},
+        {"source_role": "scholarly_historiography", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "Regional counter-perspective is targeted separately."}
+      ]
+    },
+    {
+      "case_id": "case_414625cdf018aed83266",
+      "need_id": "cz1989_slovak_regional_counterperspective",
+      "focal_need": {
+        "need_id": "cz1989_slovak_regional_counterperspective",
+        "case_id": "case_414625cdf018aed83266",
+        "priority": "high",
+        "source_class": "scholarly_case_study",
+        "inferential_question": "How do Slovak security and street records qualify a Prague-centered account of mobilization, coercive behavior, and challenger organization?",
+        "diagnostic_value": "The first review found Slovak and regional perspectives present but insufficient and requested a non-triumphal counter-perspective.",
+        "source_risks": [
+          "A commemorative documentary edition can still select toward a national transition narrative.",
+          "Security records and street images observe different constructs.",
+          "Slovak evidence cannot by itself establish whole-country uniformity."
+        ],
+        "stop_when": "Exact Slovak security and street records disposition regional mobilization and coercive response while remaining distinct from Prague and national claims."
+      },
+      "expected_trace_production": [
+        "A bilingual documentary edition juxtaposing Slovak State Security records with public protest and regional sequence."
+      ],
+      "inclusion_rules": [
+        "Retain source-specific passages with producer, location, date, and editorial context.",
+        "Separate security observation, participant action, and later editorial interpretation."
+      ],
+      "exclusion_rules": [
+        "Do not treat Bratislava or Slovak evidence as representative of all regions.",
+        "Do not count reproduced security records as independent from other editions using the same files."
+      ],
+      "candidate_sources": [
+        {
+          "source_id": "cz1989_slovak_stb_street_edition",
+          "case_id": "case_414625cdf018aed83266",
+          "need_id": "cz1989_slovak_regional_counterperspective",
+          "work_id": "cz1989_work_slovak_stb_street_edition",
+          "title": "November 1989 Through the Eyes of State Security and the Street",
+          "author_or_originator": "Nation's Memory Institute editors presenting Slovak State Security and public records",
+          "publisher": "Nation's Memory Institute, Slovakia",
+          "publication_date": "Documentary edition current, reproducing November-December 1989 records",
+          "language": "Slovak and English",
+          "source_role": "scholarly_historiography",
+          "source_genre": "bilingual scholarly documentary edition",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://www.upn.gov.sk/publikacie_web/november-89.pdf",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "November 1989 Slovakia State Security street documents PDF",
+          "discovery_result_url": "https://www.upn.gov.sk/publikacie_web/november-89.pdf",
+          "access_and_license": "Public institutional PDF retained for research citation under institute terms.",
+          "translation_lineage": "Bilingual Slovak-English edition; each passage must preserve whether translation is supplied by the editors.",
+          "expected_trace_production": "Regional Slovak evidence about security observation, demonstrations, organization, and the public-state interaction.",
+          "known_pre_acquisition_limits": [
+            "The later institutional edition selects and frames the underlying records.",
+            "Its Slovak focus complements but cannot independently validate Prague-centered national claims."
+          ]
+        }
+      ],
+      "source_role_dispositions": [
+        {"source_role": "incumbent_official", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "Security records inside the edition retain their producer identity rather than relabeling the edition."},
+        {"source_role": "challenger_participant", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "Participant material inside the edition remains source-specific and inherited Civic Forum evidence remains available."},
+        {"source_role": "external_observer", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "Diplomatic reporting remains inherited."},
+        {"source_role": "scholarly_historiography", "disposition": "candidate_supplied", "source_ids": ["cz1989_slovak_stb_street_edition"], "rationale": "The bilingual edition supplies the targeted Slovak and non-Prague counter-perspective."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "schema_version": "revolution-ncase-source-cohort-specification/v1",
+  "study_id": "revolution_ten_case_mvp_v1",
+  "cohort_id": "france_hungary_source_cohort_v1",
+  "ncase_study_sha256": "e6909d5a1b641075e48a57ae74c5c3def7d9d1aae1a25a1231d07b2c513aa294",
+  "accepted_selection_sha256": "ccfa0e91b8a79180314b03bed26e444d7e1bb3972495b5962749fc53e9b86a47",
+  "frozen_at": "2026-08-14T03:15:00Z",
+  "expectation": {
+    "expectation_id": "authority_displacement_and_coercive_reorganization",
+    "proposition": "Revolutionary transformation requires more than mass challenge: within the bounded episode, incumbent authority must be durably displaced or reorganized, while restoration or external coercive intervention may prevent a new sovereign order from stabilizing.",
+    "mechanism_candidates": [
+      "fiscal or institutional crisis produces elite fracture and contested sovereignty",
+      "popular mobilization changes the feasible use and organization of coercion",
+      "new governing institutions consolidate authority after incumbent displacement",
+      "domestic restoration or external military intervention reverses provisional authority transfer"
+    ],
+    "rival_expectations": [
+      "mass mobilization and ideological change may occur without durable sovereign displacement",
+      "elite institutional change may drive transformation without prior coercive rupture",
+      "external military capacity may determine failure despite substantial domestic authority transfer"
+    ],
+    "scope_conditions": [
+      "a bounded national political challenge with observable claims to sovereign authority",
+      "sources capable of distinguishing provisional authority displacement from a durable episode endpoint",
+      "case-local mechanism appraisal before any cross-case synthesis"
+    ],
+    "observable_contrast": "Trace when authority claims, coercive organization, and governing institutions change relative to mobilization, then distinguish durable reorganization in France from provisional displacement followed by Soviet-backed restoration in Hungary without treating the pair as an effect estimate."
+  },
+  "shared_constructs": [
+    "bounded sovereign-authority displacement",
+    "incumbent coercive cohesion, fracture, defection, or external reinforcement",
+    "mass mobilization and challenger coordination",
+    "institutional persistence, reorganization, or restoration",
+    "timing of provisional and durable authority transfer"
+  ],
+  "shared_questions": [
+    "When did incumbent coercive cohesion, defection, or external reinforcement change relative to mass mobilization and the bounded authority outcome?",
+    "Which contemporaneous traces distinguish domestic institutional breakdown from foreign intervention, and which transitions remain unobservable in the admitted corpus?",
+    "How do source genre, audience, purpose, access, survival, translation, and dependence limit rival-relative judgments in each case?"
+  ],
+  "asymmetry_policy": "Compare shared questions and constructs, not document counts. France's long multi-regime printed record and Hungary's compressed, multilingual crisis archive have different observation processes; retain those differences and never upgrade a mediated translation or retrospective synthesis to manufacture symmetry.",
+  "stopping_policy": "Do not freeze either CaseTrace until all four source roles are represented or explicitly unavailable, every pivotal proposition resolves to retained exact text and contextual criticism, the France phase-boundary and Hungary external-intervention questions are dispositioned, and remaining mechanism gaps are named rather than inferred away.",
+  "non_claims": [
+    "This cohort is an execution batch, not an independent matched pair or causal effect estimate.",
+    "Four represented source roles do not establish corpus completeness, equal observability, or source independence.",
+    "The source plan freezes candidates, not evidence; admission requires later source assessment and exact passage binding.",
+    "The cohort cannot license a ten-case conclusion or a calibrated numerical likelihood claim."
+  ],
+  "cases": [
+    {
+      "case_id": "case_829e1f5a806ecf64cd5d",
+      "need_id": "fr_authority_coercion_sequence",
+      "focal_need": {
+        "need_id": "fr_authority_coercion_sequence",
+        "case_id": "case_829e1f5a806ecf64cd5d",
+        "priority": "high",
+        "source_class": "event_chronology",
+        "inferential_question": "Across 1789-1799, which distinct sequences connect institutional crisis, popular mobilization, coercive reorganization, elite fracture, and successive transfers of governing authority, and where does the long episode combine mechanisms that should remain separate?",
+        "diagnostic_value": "The trace must distinguish initial monarchical breakdown, revolutionary institutionalization, radicalization, and later executive consolidation rather than treating the decade as one undifferentiated success.",
+        "source_risks": [
+          "The decade contains successive regimes and wars whose mechanisms may not form one connected causal chain.",
+          "Translated documentary editions can compress genre, audience, and contested wording.",
+          "Famous events invite pretrained background-knowledge contamination and retrospective teleology."
+        ],
+        "stop_when": "All four roles are assessed, pivotal claims have exact contextual anchors, and the trace either separates the episode into justified phases or records the boundary as unresolved."
+      },
+      "expected_trace_production": [
+        "Contemporaneous claims by the crown and revolutionary actors about representation, sovereignty, and lawful authority.",
+        "External observation of crowd action, military behavior, elite response, and immediate uncertainty in 1789.",
+        "Scholarly criticism that tests how popular violence and mobilization altered the revolutionary sequence without making the images or canonical narrative self-interpreting."
+      ],
+      "inclusion_rules": [
+        "Retain direct institutional locators for a contemporaneous official, participant, external observer, or scholarly work that bears on authority, coercion, mobilization, or phase boundaries inside 1789-1799.",
+        "Admit only after exact retained passages are evaluated with authorship, audience, purpose, competence, temporal proximity, translation, and dependence context."
+      ],
+      "exclusion_rules": [
+        "Do not admit Wikipedia, unlocated quotations, timeline labels without substantive text, or modern summaries lacking a named producer and edition.",
+        "Do not treat later constitutional or Napoleonic consolidation as the inevitable meaning of a 1789 source."
+      ],
+      "candidate_sources": [
+        {
+          "source_id": "fr_louis_royal_session_1789",
+          "case_id": "case_829e1f5a806ecf64cd5d",
+          "need_id": "fr_authority_coercion_sequence",
+          "work_id": "fr_work_louis_royal_session_1789",
+          "title": "The King Speaks to the National Assembly: Royal Session of 23 June 1789",
+          "author_or_originator": "Louis XVI",
+          "publisher": "Roy Rosenzweig Center for History and New Media, George Mason University",
+          "publication_date": "1789-06-23; English documentary edition published 1908",
+          "language": "English translation from French",
+          "source_role": "incumbent_official",
+          "source_genre": "royal-session declaration reproduced in a university documentary archive",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://revolution.chnm.org/d/303/",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "site:revolution.chnm.org Louis XVI royal session 23 June 1789",
+          "discovery_result_url": "https://revolution.chnm.org/items/show/547",
+          "access_and_license": "Public university-hosted documentary page; electronic reuse remains subject to the project's and underlying edition's terms.",
+          "translation_lineage": "English text from Frank Maloy Anderson, The Constitutions and Other Select Documents Illustrative of the History of France, 2nd ed. (1908); the original French and translation have not yet been independently collated.",
+          "expected_trace_production": "The crown's contemporaneous assertion that representation remained ordered by estate and that legislation required royal approval, immediately after the Third Estate claimed national authority.",
+          "known_pre_acquisition_limits": [
+            "The archive reproduces a later English documentary edition rather than the original manuscript or official French printing.",
+            "A formal royal declaration reveals the crown's public position and legal claim, not every private strategic option or coercive instruction."
+          ]
+        },
+        {
+          "source_id": "fr_sieyes_third_estate_1789",
+          "case_id": "case_829e1f5a806ecf64cd5d",
+          "need_id": "fr_authority_coercion_sequence",
+          "work_id": "fr_work_sieyes_third_estate_1789",
+          "title": "What Is the Third Estate?",
+          "author_or_originator": "Emmanuel-Joseph Sieyès",
+          "publisher": "Roy Rosenzweig Center for History and New Media, George Mason University",
+          "publication_date": "1789; English documentary edition published 1899",
+          "language": "English translation from French",
+          "source_role": "challenger_participant",
+          "source_genre": "revolutionary political pamphlet reproduced in a university documentary archive",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://revolution.chnm.org/d/365/",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "site:revolution.chnm.org What Is the Third Estate Sieyes",
+          "discovery_result_url": "https://revolution.chnm.org/exhibits/show/liberty--equality--fraternity/item/485",
+          "access_and_license": "Public university-hosted documentary page; electronic reuse remains subject to the project's and underlying edition's terms.",
+          "translation_lineage": "English text from Translations and Reprints from the Original Sources of European History, vol. 6 (University of Pennsylvania, 1899), pp. 32-35; no independent comparison to the 1789 French pamphlet is yet retained.",
+          "expected_trace_production": "A participant's pre-Estates-General claim that the Third Estate constituted the nation and that privilege obstructed common representation.",
+          "known_pre_acquisition_limits": [
+            "The retained page is an excerpt rather than the complete pamphlet.",
+            "The political program and rhetoric are evidence of claims and intended institutional change, not direct evidence that the proposed mechanism occurred."
+          ]
+        },
+        {
+          "source_id": "fr_jefferson_madison_1789",
+          "case_id": "case_829e1f5a806ecf64cd5d",
+          "need_id": "fr_authority_coercion_sequence",
+          "work_id": "fr_work_jefferson_madison_1789",
+          "title": "Thomas Jefferson to James Madison, 22 July 1789",
+          "author_or_originator": "Thomas Jefferson",
+          "publisher": "Founders Online, National Archives",
+          "publication_date": "1789-07-22",
+          "language": "English",
+          "source_role": "external_observer",
+          "source_genre": "contemporaneous private diplomatic correspondence in a documentary edition",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://founders.archives.gov/documents/Madison/01-12-02-0194",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "site:founders.archives.gov Jefferson Madison July 1789 Bastille French guards",
+          "discovery_result_url": "https://founders.archives.gov/documents/Madison/01-12-02-0194",
+          "access_and_license": "Public National Archives documentary edition; editorial text and notes are subject to Founders Online terms.",
+          "translation_lineage": "English-language letter transcribed by the Founders Online documentary editors; no translation is involved, but editorial transcription and annotation remain a mediation layer.",
+          "expected_trace_production": "Near-contemporaneous observation of troop behavior, crowd mobilization, the fall of the Bastille, court response, and the observer's explicit uncertainty about reported facts.",
+          "known_pre_acquisition_limits": [
+            "Jefferson observed Paris and Versailles but did not have direct access to every royal, military, or provincial decision.",
+            "The letter combines eyewitness observation, named eyewitness information, rumor, and interpretation, which must not be flattened into one reliability level."
+          ]
+        },
+        {
+          "source_id": "fr_roberts_popular_violence",
+          "case_id": "case_829e1f5a806ecf64cd5d",
+          "need_id": "fr_authority_coercion_sequence",
+          "work_id": "fr_work_roberts_popular_violence",
+          "title": "Images of Popular Violence in the French Revolution: Evidence for the Historian?",
+          "author_or_originator": "Warren Roberts",
+          "publisher": "Imaging the French Revolution, George Mason University and UCLA, developed for the American Historical Review",
+          "publication_date": "2005",
+          "language": "English",
+          "source_role": "scholarly_historiography",
+          "source_genre": "peer scholarly interpretive essay with explicit source criticism",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://revolution.chnm.org/imaging/essays/roberts.pdf",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "site:revolution.chnm.org imaging essays popular violence French Revolution historian",
+          "discovery_result_url": "https://revolution.chnm.org/imaging/essays.html",
+          "access_and_license": "Public project PDF; retained for research citation and exact-source audit subject to project and author terms.",
+          "translation_lineage": "English-language scholarly essay; its French visual and textual sources are interpreted through the author's cited editions and translations.",
+          "expected_trace_production": "A source-critical scholarly argument about how popular uprising and violence in July 1789 altered the revolutionary dynamic and how visual sources constrain that inference.",
+          "known_pre_acquisition_limits": [
+            "The essay focuses on popular violence and visual evidence in 1789 rather than the complete 1789-1799 authority sequence.",
+            "Its interpretation engages a historiographical debate and cannot serve as an independent eyewitness to the events depicted."
+          ]
+        }
+      ],
+      "source_role_dispositions": [
+        {
+          "source_role": "incumbent_official",
+          "disposition": "candidate_supplied",
+          "source_ids": ["fr_louis_royal_session_1789"],
+          "rationale": "Louis XVI's royal-session declaration supplies the incumbent legal claim at the initial authority rupture."
+        },
+        {
+          "source_role": "challenger_participant",
+          "disposition": "candidate_supplied",
+          "source_ids": ["fr_sieyes_third_estate_1789"],
+          "rationale": "Sieyès supplies a participant program for national representation and the displacement of privilege."
+        },
+        {
+          "source_role": "external_observer",
+          "disposition": "candidate_supplied",
+          "source_ids": ["fr_jefferson_madison_1789"],
+          "rationale": "Jefferson provides near-contemporaneous external observation with visible distinctions among eyewitness knowledge, report, and uncertainty."
+        },
+        {
+          "source_role": "scholarly_historiography",
+          "disposition": "candidate_supplied",
+          "source_ids": ["fr_roberts_popular_violence"],
+          "rationale": "Roberts supplies an explicit scholarly interpretation and source-criticism argument about popular violence and revolutionary dynamics."
+        }
+      ]
+    },
+    {
+      "case_id": "case_df5e5dd293f3bf14155c",
+      "need_id": "hu_intervention_authority_sequence",
+      "focal_need": {
+        "need_id": "hu_intervention_authority_sequence",
+        "case_id": "case_df5e5dd293f3bf14155c",
+        "priority": "high",
+        "source_class": "event_chronology",
+        "inferential_question": "Which domestic military, police, party, worker-council, and governmental traces show provisional authority displacement, and what evidence distinguishes domestic restoration from the Soviet decision and capacity to impose the bounded non-transformation endpoint?",
+        "diagnostic_value": "The trace must prevent eventual defeat from being read backward as continuous domestic incumbent cohesion and must identify what changed before external intervention reversed it.",
+        "source_risks": [
+          "Soviet, Hungarian regime, revolutionary, Western diplomatic, and UN records used competing political classifications of the uprising.",
+          "Published English translations often derive from later documentary projects and may share archival or editorial ancestry.",
+          "The UN committee lacked access to Hungary and relied on refugees, broadcasts, official publications, and third-party submissions."
+        ],
+        "stop_when": "All four roles are assessed, the Soviet intervention decision and domestic provisional authority claims have exact contextual anchors, source-family dependence is recorded, and the endpoint is not attributed solely from the observed outcome."
+      },
+      "expected_trace_production": [
+        "Soviet leadership deliberation about withdrawal, intervention, occupation, and the political order to restore.",
+        "Revolutionary-government claims about sovereignty, Warsaw Pact withdrawal, and Soviet military action.",
+        "Contemporaneous diplomatic observation of demonstrations, Hungarian troop behavior, AVH coercion, and evidentiary uncertainty.",
+        "Scholarly reconstruction capable of separating Chinese, Soviet, Hungarian, and international decisions and their timing."
+      ],
+      "inclusion_rules": [
+        "Retain direct institutional locators whose exact text bears on domestic authority change, coercive behavior, Soviet decision-making, or the intervention sequence inside 23 October through at least 12 November 1956.",
+        "Admit only after the assessment distinguishes original producer, archive, translator/editor, republication platform, audience, purpose, access, and shared ancestry."
+      ],
+      "exclusion_rules": [
+        "Do not admit Wikipedia, unattributed quotation pages, or summaries that omit the original producer and documentary lineage.",
+        "Do not treat Soviet, revolutionary, Western, or UN political labels as neutral descriptions of mechanism or outcome."
+      ],
+      "candidate_sources": [
+        {
+          "source_id": "hu_cpsu_presidium_notes_1956",
+          "case_id": "case_df5e5dd293f3bf14155c",
+          "need_id": "hu_intervention_authority_sequence",
+          "work_id": "hu_work_cpsu_presidium_notes_1956",
+          "title": "Working Notes from CPSU Central Committee Presidium Sessions on Hungary, October-November 1956",
+          "author_or_originator": "V. N. Malin, recording CPSU Central Committee Presidium deliberations",
+          "publisher": "National Security Archive, George Washington University",
+          "publication_date": "1956-10-23 through 1956-11-03; English web edition published 1990s",
+          "language": "English translation from Russian",
+          "source_role": "incumbent_official",
+          "source_genre": "internal party leadership working notes in a declassified documentary edition",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB14/doc9.htm",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "Soviet Presidium decision intervene Hungary October 31 1956 working notes",
+          "discovery_result_url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB14/doc9.htm",
+          "access_and_license": "Public National Security Archive documentary page; retained for research citation and exact-source audit subject to archive terms.",
+          "translation_lineage": "English translation of V. N. Malin's Russian working notes from TsKhSD/RGANI archival files; the retained page compiles multiple sessions and the original Russian images are not co-retained in this first cohort.",
+          "expected_trace_production": "Internal deliberative traces of changing Soviet assessments, the 31 October intervention decision, occupation planning, and views of Hungarian political alternatives.",
+          "known_pre_acquisition_limits": [
+            "Working notes are compressed records rather than verbatim minutes and may omit disagreement, sequencing, or off-record consultation.",
+            "The English compilation joins multiple meetings, so every admitted proposition must retain the exact session heading and local context."
+          ]
+        },
+        {
+          "source_id": "hu_nagy_last_message_1956",
+          "case_id": "case_df5e5dd293f3bf14155c",
+          "need_id": "hu_intervention_authority_sequence",
+          "work_id": "hu_work_nagy_last_message_1956",
+          "title": "Imre Nagy: Last Message, 4 November 1956",
+          "author_or_originator": "Imre Nagy",
+          "publisher": "Internet Modern History Sourcebook, Fordham University-hosted independent project",
+          "publication_date": "1956-11-04; electronic edition 1998",
+          "language": "English translation from Hungarian broadcast",
+          "source_role": "challenger_participant",
+          "source_genre": "revolutionary-government radio message reproduced from the U.S. Department of State Bulletin",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://sourcebooks.web.fordham.edu/mod/1956hungary.asp",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "institutional source Imre Nagy last message November 4 1956 transcript",
+          "discovery_result_url": "https://sourcebooks.web.fordham.edu/mod/1956hungary.asp",
+          "access_and_license": "Public educational sourcebook page; educational and personal reuse permissions are stated on the page, with no commercial reuse permission.",
+          "translation_lineage": "English text reproduced from Department of State Bulletin, 12 November 1956, pp. 746-747; the path from Hungarian broadcast to the Bulletin translation is not fully documented on the retained page.",
+          "expected_trace_production": "The revolutionary prime minister's contemporaneous public claim that Soviet armed forces were crushing Hungarian resistance and displacing the government.",
+          "known_pre_acquisition_limits": [
+            "The sourcebook page also reproduces a Soviet statement; those two texts share a republication page and must not be counted as independent works.",
+            "The translation and completeness of the broadcast cannot be independently verified from this electronic edition alone."
+          ]
+        },
+        {
+          "source_id": "hu_us_legation_telegram_98",
+          "case_id": "case_df5e5dd293f3bf14155c",
+          "need_id": "hu_intervention_authority_sequence",
+          "work_id": "hu_work_us_legation_telegram_98",
+          "title": "Telegram 154 from the Legation in Hungary to the Department of State, 23 October 1956",
+          "author_or_originator": "Edward T. Wailes and the United States Legation in Budapest; telegram signed Barnes",
+          "publisher": "Office of the Historian, United States Department of State",
+          "publication_date": "1956-10-23; FRUS documentary edition published later",
+          "language": "English",
+          "source_role": "external_observer",
+          "source_genre": "contemporaneous diplomatic telegram in an official documentary edition",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://history.state.gov/historicaldocuments/frus1955-57v25/d98",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "site:history.state.gov Hungary October 23 1956 Legation telegram troops refused fire",
+          "discovery_result_url": "https://history.state.gov/historicaldocuments/frus1955-57v25/d98",
+          "access_and_license": "Public U.S. government documentary-edition page; U.S. government source text is public domain, while editorial presentation should be cited.",
+          "translation_lineage": "English-language diplomatic telegram transcribed in Foreign Relations of the United States; Hungarian speech and crowd reports within it are translated or paraphrased by legation personnel.",
+          "expected_trace_production": "Near-contemporaneous observation distinguishing personally witnessed troop and crowd behavior from second-hand reports about Hungarian refusal to fire and AVH violence.",
+          "known_pre_acquisition_limits": [
+            "The telegram explicitly mixes direct observation, second-hand reports, anonymous calls, and rumor.",
+            "The Legation observed Budapest at the uprising's start and did not observe later Soviet internal decision-making or every domestic command channel."
+          ]
+        },
+        {
+          "source_id": "hu_1956_institute_revolution_2007",
+          "case_id": "case_df5e5dd293f3bf14155c",
+          "need_id": "hu_intervention_authority_sequence",
+          "work_id": "hu_work_1956_institute_revolution_2007",
+          "title": "The 1956 Hungarian Revolution: A History in Documents and Scholarly Essays",
+          "author_or_originator": "János M. Rainer and contributors associated with the Institute for the History of the 1956 Hungarian Revolution",
+          "publisher": "Institute for the History of the 1956 Hungarian Revolution; hosted by the Hungarian Electronic Library",
+          "publication_date": "2007",
+          "language": "English, including translated Hungarian, Russian, and Chinese materials",
+          "source_role": "scholarly_historiography",
+          "source_genre": "scholarly edited collection and documentary history",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://mek.oszk.hu/09600/09691/09691.pdf",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "1956 Hungarian Revolution Institute scholarly history documents English PDF Soviet intervention",
+          "discovery_result_url": "https://mek.oszk.hu/09600/09691/09691.pdf",
+          "access_and_license": "Public Hungarian Electronic Library PDF; retained for research citation and exact-source audit subject to the authors', institute's, and library's terms.",
+          "translation_lineage": "English edited volume containing scholarship and translated archival material from several languages; each admitted passage must retain its chapter author and cited archival or editorial lineage.",
+          "expected_trace_production": "Multi-archival scholarship on Soviet, Chinese, Hungarian, and international decisions, including the timing and stated rationale of the second Soviet intervention.",
+          "known_pre_acquisition_limits": [
+            "The volume is a collection of distinct chapters and documents, not one independent witness; chapter-level authorship and source ancestry must be retained.",
+            "Later archival interpretation can clarify decision sequences but cannot be counted as independent corroboration of the primary records it cites."
+          ]
+        }
+      ],
+      "source_role_dispositions": [
+        {
+          "source_role": "incumbent_official",
+          "disposition": "candidate_supplied",
+          "source_ids": ["hu_cpsu_presidium_notes_1956"],
+          "rationale": "The Malin working notes expose internal Soviet leadership deliberation and the intervention decision."
+        },
+        {
+          "source_role": "challenger_participant",
+          "disposition": "candidate_supplied",
+          "source_ids": ["hu_nagy_last_message_1956"],
+          "rationale": "Nagy's broadcast supplies a contemporaneous revolutionary-government account of external attack and threatened displacement."
+        },
+        {
+          "source_role": "external_observer",
+          "disposition": "candidate_supplied",
+          "source_ids": ["hu_us_legation_telegram_98"],
+          "rationale": "The U.S. Legation telegram records immediate observation and clearly labels its weaker report channels."
+        },
+        {
+          "source_role": "scholarly_historiography",
+          "disposition": "candidate_supplied",
+          "source_ids": ["hu_1956_institute_revolution_2007"],
+          "rationale": "The institute volume supplies multi-archival scholarship while preserving chapter and document lineage requirements."
+        }
+      ]
+    }
+  ]
+}

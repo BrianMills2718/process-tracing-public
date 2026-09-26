@@ -1,0 +1,39 @@
+Use these pre-specified frameworks to formulate rival explanations of the U.S.
+Senate's 10 June 1964 decision to invoke cloture on H.R. 7152. Treat them as
+theory lenses rather than evidence. They can be conjunctural; compare their
+primary proximate contribution without treating normalized support as truth
+probability.
+
+Framework 1: Bipartisan leadership bargain through substantive revision.
+Cloture became attainable because Democratic and Republican floor leaders
+created and formally advanced a substitute acceptable to the pivotal coalition.
+This predicts a filed bipartisan amendment or substitute, formal sponsorship,
+floor explanation of the compromise, a filed cloture motion, and a recorded
+cross-party voting coalition.
+
+Framework 2: Presidential leverage and party coordination.
+The administration and party organizations assembled the votes through
+presidential pressure, commitments, patronage, and coordinated whipping. This
+predicts contemporaneous presidential communications, whip records, and private
+commitment evidence. Floor records may show public alignment but are not
+positioned to exhaust private pressure or vote-counting.
+
+Framework 3: Public movement and electoral pressure.
+Sustained civil-rights mobilization, moral urgency, and perceived electoral
+costs changed pivotal senators' incentives sufficiently to end debate. This
+predicts constituency communications, movement strategy records, polling or
+electoral discussion, and senators explicitly connecting their procedural
+choice to public pressure. Formal floor speech can observe stated public
+justification but not exhaust external pressure or private motivation.
+
+Pre-specified opportunity tests:
+
+1. If a formal bipartisan substitute and cloture motion carried the legislative
+   bargain, their filing, sponsorship, disposition, and roll-call sequence
+   should appear in the official procedural record.
+2. If a distinct formal amendment or procedural motion was advanced as the
+   pivotal alternative, it should appear in the same bounded record even if it
+   failed.
+3. Silence in the Congressional Record about presidential calls, private whip
+   counts, constituent pressure, or movement strategy is qualitative only.
+

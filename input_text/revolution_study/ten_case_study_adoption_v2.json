@@ -1,0 +1,310 @@
+{
+  "schema_version": "revolution-ncase-study-adoption-specification/v2",
+  "study_id": "revolution_ten_case_mvp_v1",
+  "frozen_at": "2026-08-14T03:15:06Z",
+  "accepted_selection": {
+    "data_uri": "data://revolution_study/v1/selection/plan044_ten_case_v6/selected_set.json",
+    "file_sha256": "1db41d47da902669d22309b86b1b82147d8b2ed83c8a09e86209a5a1a170cc53",
+    "semantic_sha256": "ccfa0e91b8a79180314b03bed26e444d7e1bb3972495b5962749fc53e9b86a47"
+  },
+  "case_inventory": {
+    "data_uri": "data://revolution_study/v1/reconciliation/plan038_identity_v1/case_inventory.json",
+    "file_sha256": "0b8819d969dd642e45a23fe091a88921acc07ba11ab056eec18cdc2ae6ef229c",
+    "semantic_sha256": null
+  },
+  "inherited_trace_manifest": {
+    "data_uri": "data://revolution_study/v1/case_traces/plan041_slice_c_v1/manifest.json",
+    "file_sha256": "9751e12c471b252141fd49150b6d3f5641e10d75c5d6941f31c0a1879310d174",
+    "semantic_sha256": null
+  },
+  "inherited_case_traces": [
+    {
+      "case_id": "case_10ab0a304e6c740a3a19",
+      "artifact": {
+        "data_uri": "data://revolution_study/v1/case_traces/plan041_slice_c_v1/cases/case_10ab0a304e6c740a3a19/case_trace.json",
+        "file_sha256": "e32d4eebaca0eaef57125cf151220157e447aa012a1cdf6a06117f09cee58da7",
+        "semantic_sha256": "fdc35f5b28c854b7ad72bb4c54fe78f2ce379460b51490a27892be30564127db"
+      },
+      "inherited_selected_set_sha256": "7ce411a4cb647d26308c56a3c096f535df52c018e1bdcd97420fada90bcccd10",
+      "lineage_note": "The immutable Romanian trace remains bound to the accepted Plan 038 pair selected set; the N-case layer references it without rewriting that lineage."
+    },
+    {
+      "case_id": "case_0dd48cb9920ee1627483",
+      "artifact": {
+        "data_uri": "data://revolution_study/v1/case_traces/plan041_slice_c_v1/cases/case_0dd48cb9920ee1627483/case_trace.json",
+        "file_sha256": "6ccba753efa87e6fd2a89304a0f3632aebedf75f65acb91bff3ce0d8043ab487",
+        "semantic_sha256": "09df4e3c9fb30deb8d5b815125e4259de34f41845f99b544c07d1f258a161239"
+      },
+      "inherited_selected_set_sha256": "7ce411a4cb647d26308c56a3c096f535df52c018e1bdcd97420fada90bcccd10",
+      "lineage_note": "The immutable Myanmar trace remains bound to the accepted Plan 038 pair selected set; the N-case layer references it without rewriting that lineage."
+    }
+  ],
+  "stable_anchor_case_ids": [
+    "case_10ab0a304e6c740a3a19",
+    "case_0dd48cb9920ee1627483"
+  ],
+  "source_cohorts": [
+    {
+      "cohort_id": "france_hungary_source_cohort_v1",
+      "execution_order": 1,
+      "case_ids": [
+        "case_829e1f5a806ecf64cd5d",
+        "case_df5e5dd293f3bf14155c"
+      ],
+      "rationale": "France and Hungary provide the first new transformation/non-transformation execution cohort while exercising radically different source regimes. Cohort membership batches source development; it does not assert that this pair alone identifies a causal contrast.",
+      "shared_questions": [
+        "When did incumbent coercive cohesion, defection, or external reinforcement change relative to mass mobilization and the bounded authority outcome?",
+        "Which contemporaneous traces distinguish domestic institutional breakdown from foreign intervention, and which transitions remain unobservable in the admitted corpus?",
+        "How do source genre, audience, purpose, access, survival, translation, and dependence limit rival-relative judgments in each case?"
+      ],
+      "case_questions": {
+        "case_829e1f5a806ecf64cd5d": [
+          "Across 1789-1799, which sequences connect fiscal and institutional crisis, popular mobilization, coercive reorganization, elite fracture, and successive transfers of governing authority?",
+          "Does the long episode boundary combine distinct transformation mechanisms that must remain separate in the trace?"
+        ],
+        "case_df5e5dd293f3bf14155c": [
+          "Which domestic military, police, party, worker-council, and governmental traces show temporary authority displacement before Soviet intervention and restoration?",
+          "What evidence distinguishes failure caused by domestic coercive cohesion from failure caused by external military intervention?"
+        ]
+      },
+      "required_source_roles": [
+        "incumbent_official",
+        "challenger_participant",
+        "external_observer",
+        "scholarly_historiography"
+      ],
+      "stopping_rule": "Freeze no CaseTrace until every role is represented or explicitly unavailable, every admitted proposition resolves to exact retained source text with contextual criticism, and unresolved boundary or mechanism questions remain visible rather than being inferred away.",
+      "non_claims": [
+        "A source-development cohort is an execution batch, not an independent matched pair.",
+        "Equal source counts are not required and would not establish equal observability.",
+        "Wikipedia discovery material is orientation and cannot become confirmatory evidence without separate admission.",
+        "A completed cohort does not license a ten-case causal conclusion or numerical average."
+      ]
+    },
+    {
+      "cohort_id": "russia_1905_february_1917_source_cohort_v1",
+      "execution_order": 2,
+      "case_ids": [
+        "case_79dc55f30d6425331536",
+        "case_6102c81eae146d4f1bf2"
+      ],
+      "rationale": "Russia 1905 and February 1917 form a same-polity temporal comparison that holds much of the state and institutional setting closer while exposing change in mobilization, coercive cohesion, elite defection, and authority displacement. Shared institutions, actors, organizations, and historiography create dependence and historical sequencing; the cases are not independent replications.",
+      "shared_questions": [
+        "How did coercive command, cohesion, and defection change across mobilization, concession, repression, mutiny, and abdication?",
+        "How did concessions, repression, and organizational learning after 1905 shape the opportunity structure and sequence observed in February 1917?",
+        "Which exact traces distinguish mass mobilization, elite defection, military breakdown, and institutional concession in the two episodes?"
+      ],
+      "case_questions": {
+        "case_79dc55f30d6425331536": [
+          "What sequence connects Bloody Sunday, strikes, soviets and mutinies, the October Manifesto, repression, and the dissolution of the Second Duma?",
+          "Which mechanisms prevented contested authority from becoming durable sovereign displacement, and which later changes must remain outside the 1905 evidentiary judgment?"
+        ],
+        "case_6102c81eae146d4f1bf2": [
+          "What sequence connects strikes and demonstrations, Petrograd garrison mutiny, command and elite fracture, abdication, and the formation of the Provisional Government alongside the Soviet?",
+          "Which evidence shows that institutions or actors formed through 1905 causally shaped February 1917 rather than merely preceding it?"
+        ]
+      },
+      "required_source_roles": [
+        "incumbent_official",
+        "challenger_participant",
+        "external_observer",
+        "scholarly_historiography"
+      ],
+      "stopping_rule": "Freeze no CaseTrace until each required role is represented or explicitly unavailable, every admitted proposition resolves to exact retained text plus source criticism, same-polity evidentiary ancestry and dependence are recorded, both episode endpoints are directly evidenced, and source silence is not converted into absence.",
+      "non_claims": [
+        "The two Russian episodes are a dependent temporal comparison, not independent replication.",
+        "The design does not presume that 1905 was a deterministic dress rehearsal for February 1917.",
+        "The comparison does not estimate an outcome effect or license a general theory of revolution.",
+        "Knowledge of February 1917 cannot be used as confirmatory evidence when adjudicating the 1905 trace."
+      ]
+    },
+    {
+      "cohort_id": "east_germany_velvet_source_cohort_v1",
+      "execution_order": 3,
+      "case_ids": [
+        "case_0924a7811344e3cedeeb",
+        "case_414625cdf018aed83266"
+      ],
+      "rationale": "East Germany 1953 and Czechoslovakia 1989 provide a failed/successful Soviet-bloc contrast for tracing mass mobilization, domestic coercive behavior, external enforcement or nonintervention, elite fracture, negotiation, and restoration or displacement. The different periods, Soviet strategies, and source regimes prevent treatment as a controlled pair.",
+      "shared_questions": [
+        "How did local protest become a broader challenge, and what evidence establishes its organizational and geographic reach?",
+        "What did domestic coercive institutions and Soviet authorities decide and do at pivotal moments?",
+        "Which sequence connects mobilization, coercive response or restraint, elite action, and the bounded authority endpoint?"
+      ],
+      "case_questions": {
+        "case_0924a7811344e3cedeeb": [
+          "What sequence connected work-norm protest, wider political demands, domestic coercive response, Soviet intervention, and restoration of SED authority?",
+          "What evidence distinguishes domestic coercive capacity from the causal role of Soviet military enforcement?"
+        ],
+        "case_414625cdf018aed83266": [
+          "What sequence connected the 17 November repression, wider mobilization, Civic Forum coordination, coercive restraint, elite resignation and negotiation, and formal authority displacement?",
+          "What evidence distinguishes mass pressure, challenger organization, incumbent fracture, and Soviet nonintervention?"
+        ]
+      },
+      "required_source_roles": [
+        "incumbent_official",
+        "challenger_participant",
+        "external_observer",
+        "scholarly_historiography"
+      ],
+      "stopping_rule": "Freeze no CaseTrace until every role is represented or explicitly unavailable, pivotal claims resolve to exact retained source text with contextual criticism, coercive behavior and the formal endpoint are directly anchored, documentary dependence is recorded, and Soviet action or nonaction is evidenced rather than presumed.",
+      "non_claims": [
+        "The cohort is an execution batch, not a matched pair or independent replication.",
+        "Soviet intervention in 1953 and Soviet nonintervention in 1989 are not interchangeable treatments.",
+        "Equal source counts do not establish equal observability or source independence.",
+        "A completed cohort cannot estimate an outcome effect or license a ten-case general theory."
+      ]
+    },
+    {
+      "cohort_id": "iran_may1968_boundary_source_cohort_v1",
+      "execution_order": 4,
+      "case_ids": [
+        "case_c9a372ce5364d2c9f184",
+        "case_00adb6a1581564863393"
+      ],
+      "rationale": "Iran 1977-1979 supplies an alternative revolutionary-transformation pathway, while May 1968 is included only as a construct-boundary audit of whether a connected student-labor challenge targeted and threatened sovereign governing authority. The cohort is an execution convenience, not a controlled comparison, and May 1968 may remain non-comparable for substantive causal inference.",
+      "shared_questions": [
+        "What sequence connected mobilization, coalition or coordination, coercive behavior, elite action, and the bounded authority endpoint?",
+        "Did challengers seek or create a plausible alternative center of sovereign authority, or primarily demand policy, leadership, workplace, educational, or cultural change?",
+        "Which exact records distinguish temporary disruption, governmental crisis, and revolutionary authority displacement?"
+      ],
+      "case_questions": {
+        "case_c9a372ce5364d2c9f184": [
+          "How did clerical, bazaar, liberal, left, worker, and popular mobilization connect to coercive defection, elite collapse, the Shah's departure, and institutional replacement through February 1979?",
+          "What evidence distinguishes coalition coordination and coercive breakdown from economic crisis, foreign influence, or elite abandonment?"
+        ],
+        "case_00adb6a1581564863393": [
+          "Were the student and strike phases one connected challenge to sovereign authority, and what organizational links connected them?",
+          "Did the Grenelle negotiations, de Gaulle's temporary departure, dissolution of the Assembly, coercive posture, demobilization, and June election mark containment of a revolutionary challenge or reveal that the episode never crossed the study's authority threshold?"
+        ]
+      },
+      "required_source_roles": [
+        "incumbent_official",
+        "challenger_participant",
+        "external_observer",
+        "scholarly_historiography"
+      ],
+      "stopping_rule": "Freeze no CaseTrace until every role is represented or explicitly unavailable, pivotal claims resolve to exact retained source text with contextual criticism, coercive behavior and formal endpoints are anchored, and May 1968 receives an explicit construct-admissibility disposition before entering any substantive cross-case comparison.",
+      "non_claims": [
+        "The two cases are not a matched pair, independent replications, or a basis for estimating an outcome effect.",
+        "May 1968 is a boundary audit and may be excluded from substantive mechanism comparison after tracing.",
+        "Iranian coalition labels do not establish unified organization, shared objectives, or independent source support.",
+        "A completed cohort cannot validate numerical likelihoods or license a ten-case general theory."
+      ]
+    }
+  ],
+  "completed_cohort_traces": [
+    {
+      "cohort_id": "france_hungary_source_cohort_v1",
+      "trace_manifest": {
+        "data_uri": "data://revolution_study/v1/case_traces/plan044_france_hungary_v1/manifest.json",
+        "file_sha256": "60a78a8c92d7ccfc58e8487c5da9376d449ee82d3b6166c1916f5a22b4d6b611",
+        "semantic_sha256": null
+      },
+      "case_traces": [
+        {
+          "case_id": "case_829e1f5a806ecf64cd5d",
+          "artifact": {
+            "data_uri": "data://revolution_study/v1/case_traces/plan044_france_hungary_v1/cases/case_829e1f5a806ecf64cd5d/case_trace.json",
+            "file_sha256": "efd1d746bab714b689c67aef8c2e6ba927765ad266faeb063ffe67758d4172b8",
+            "semantic_sha256": "e1ca6c733472494b9043ae3ff65fb697d0dba0cfa01ae6d0b1d17df9e17c33c7"
+          }
+        },
+        {
+          "case_id": "case_df5e5dd293f3bf14155c",
+          "artifact": {
+            "data_uri": "data://revolution_study/v1/case_traces/plan044_france_hungary_v1/cases/case_df5e5dd293f3bf14155c/case_trace.json",
+            "file_sha256": "329d11af24fe7279df6bf5e1f479be33280fff68f17598520276d4710064a600",
+            "semantic_sha256": "b530db31876c96934a3fc10f492795fb3b4d8c994fc2a5a252f33228d53b1b12"
+          }
+        }
+      ]
+    },
+    {
+      "cohort_id": "russia_1905_february_1917_source_cohort_v1",
+      "trace_manifest": {
+        "data_uri": "data://revolution_study/v1/case_traces/plan044_russia_v1/manifest.json",
+        "file_sha256": "8a3f37270ee38da8a26ddefdc40bc12d2bec33729b877816dadcb3b401e464b7",
+        "semantic_sha256": null
+      },
+      "case_traces": [
+        {
+          "case_id": "case_79dc55f30d6425331536",
+          "artifact": {
+            "data_uri": "data://revolution_study/v1/case_traces/plan044_russia_v1/cases/case_79dc55f30d6425331536/case_trace.json",
+            "file_sha256": "1d85d4541d993c6f78025b53faec2a20c12da4201be0db3678470f163515f8b3",
+            "semantic_sha256": "08e8209c9f8449ee8d5b35454b37bf309906ee59401c19787aaa64518fbf0576"
+          }
+        },
+        {
+          "case_id": "case_6102c81eae146d4f1bf2",
+          "artifact": {
+            "data_uri": "data://revolution_study/v1/case_traces/plan044_russia_v1/cases/case_6102c81eae146d4f1bf2/case_trace.json",
+            "file_sha256": "dca976df75858af046042572e6bf4a12f7bd071c5cd7049b8ba51237a22c6c9b",
+            "semantic_sha256": "0afc815bcda47f13dd79d0825d35f5f4f11eafa8398b395e92044186e8cd7475"
+          }
+        }
+      ]
+    },
+    {
+      "cohort_id": "east_germany_velvet_source_cohort_v1",
+      "trace_manifest": {
+        "data_uri": "data://revolution_study/v1/case_traces/plan044_east_germany_velvet_v1/manifest.json",
+        "file_sha256": "0db11d70e6eac392720394f248e9c47158e8252d9f6e21bcc9430fd982bcc842",
+        "semantic_sha256": null
+      },
+      "case_traces": [
+        {
+          "case_id": "case_0924a7811344e3cedeeb",
+          "artifact": {
+            "data_uri": "data://revolution_study/v1/case_traces/plan044_east_germany_velvet_v1/cases/case_0924a7811344e3cedeeb/case_trace.json",
+            "file_sha256": "7736f1ab26a55a3655d6c0d06995635d0c8cc285ece9df8bfc801422e3fe2e28",
+            "semantic_sha256": "8cdae4ab34da9c9517ff9bbfbf2b5d29574b2c2fd7487c6c9efd47a2a5f3a787"
+          }
+        },
+        {
+          "case_id": "case_414625cdf018aed83266",
+          "artifact": {
+            "data_uri": "data://revolution_study/v1/case_traces/plan044_east_germany_velvet_v1/cases/case_414625cdf018aed83266/case_trace.json",
+            "file_sha256": "48f16f0af7e2e2b1953ed9896c29d67eb7697f31f284cbaa821377426cfe0414",
+            "semantic_sha256": "56eac527db9f4e47a13921d779c648441d367db6ba5edd7c67db867c3f6f64b6"
+          }
+        }
+      ]
+    },
+    {
+      "cohort_id": "iran_may1968_boundary_source_cohort_v1",
+      "trace_manifest": {
+        "data_uri": "data://revolution_study/v1/case_traces/plan044_iran_may1968_v1/manifest.json",
+        "file_sha256": "777558c2cd3e9ef0938d721feb87c3864d4e2d61206451ba4584f6c2d6fa297a",
+        "semantic_sha256": null
+      },
+      "case_traces": [
+        {
+          "case_id": "case_c9a372ce5364d2c9f184",
+          "artifact": {
+            "data_uri": "data://revolution_study/v1/case_traces/plan044_iran_may1968_v1/cases/case_c9a372ce5364d2c9f184/case_trace.json",
+            "file_sha256": "03fe466d4fe141a1da4b3ac0055355487aca5bb71892f3729b0df9ac8e860727",
+            "semantic_sha256": "1b3db3f1be08e192001dbadc26fd349574f07e7a31555a67333245c415f67557"
+          }
+        },
+        {
+          "case_id": "case_00adb6a1581564863393",
+          "artifact": {
+            "data_uri": "data://revolution_study/v1/case_traces/plan044_iran_may1968_v1/cases/case_00adb6a1581564863393/case_trace.json",
+            "file_sha256": "83a59406097249a928d0817c4276ef4c62ac2f2e04587630471527dc4ffc33e9",
+            "semantic_sha256": "312d8cd04f3b1818adaeec4ac8d3a709d06de0dbb6a6759a495eb385ed863eb6"
+          }
+        }
+      ]
+    }
+  ],
+  "numerical_inference_status": "experimental_post_mvp_calibration",
+  "non_claims": [
+    "The ten cases form a purposive mechanism-oriented design, not a representative sample.",
+    "The N-case layer does not average case-local evidentiary scores or treat cases as independent replications.",
+    "Inherited Romania and Myanmar traces retain their original pair-selected-set lineage and are not retroactively rebound to the ten-case selection.",
+    "Cases without source-developed traces remain selected design objects, not evidence for cross-case conclusions.",
+    "Automated numerical updating remains experimental and calibration is post-MVP."
+  ]
+}

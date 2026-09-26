@@ -1,0 +1,27 @@
+{
+  "case_count": 132,
+  "custody": {
+    "amendment_path": "docs/evaluations/plan043_likelihood_validity_v5_amendment.json",
+    "amendment_sha256": "3d8e8fe4115f798e9d2dbca06165ffdc8dd588cb88f06b0e2ea8d3a27ea7d56e",
+    "model_calls_before_freeze": 0,
+    "preregistration_commit": "217a00107ed12ba6dd80c6eb3170dde7deae2c5b",
+    "preregistration_schema_version": "plan043-likelihood-validity-preregistration-v1",
+    "public_latent_separation": true,
+    "supersedes_pre_exposure_manifest_sha256": "13d2917cff2a42a3cda08d71302ee08e894802daff09514025e49c973c233f03",
+    "supersession_reason": "Independent sign-off rejected the exposed v4 run because actual repairs breached the 900-call cap and duplicate overcounting did not implement the preregistered support-shift estimand. The v4 readout has no decision authority."
+  },
+  "generator_version": "plan043-known-dgp-v4",
+  "held_out_case_count": 96,
+  "held_out_family_counts": {
+    "context_reversal_and_partition": 16,
+    "duplicate_and_shared_ancestry": 16,
+    "hypothesis_specific_dependence": 16,
+    "independent_diagnostic": 16,
+    "null_and_weak": 16,
+    "trace_production_and_silence": 16
+  },
+  "packets_sha256": "b8914a420a3a583db7faf47286161372cfad32d2ffcb3f73e5a3b12a55c79956",
+  "schema_version": "plan043-case-manifest-v1",
+  "sealed_answers_sha256": "7de08e21c6cb3488a02e0f2a85fbcfa3248a5683ab32970d157f23d21c3a16e7",
+  "seed": 430044
+}

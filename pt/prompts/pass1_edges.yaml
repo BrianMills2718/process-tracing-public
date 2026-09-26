@@ -1,0 +1,40 @@
+name: pass1_edges
+version: "1.2"
+description: "Pass 1B: Construct grounded causal edges from the accepted extraction inventory"
+messages:
+  - role: user
+    content: |
+      You are constructing the CAUSAL-EDGE layer of an already accepted process-tracing
+      extraction. The node and evidence inventory below has passed source-anchor and
+      provenance validation. Do not revise it, add nodes, or introduce facts.
+
+      Return only directed causal/process relationships that the accepted inventory supports.
+      Every `source_id` and `target_id` must be copied exactly from the allowed endpoint list.
+      Text-hypothesis claims are deliberately excluded because claims about causation are not
+      themselves causal-process nodes.
+
+      Every edge MUST also list one or more exact `support_evidence_ids` from the accepted
+      inventory. Each evidence item carries its validated description and its exact
+      `source_quote` from an immutable source span (identified by `source_span_id`); full
+      source passages are deliberately not repeated here. A cited evidence item's
+      description and quote must substantively support the direction and relationship, not
+      merely mention one endpoint. Return no edge when the inventory lacks a source-grounded
+      evidence item for that relationship.
+
+      A causal edge represents a substantive process relation such as an actor initiating an
+      event, an event enabling or triggering a later event, or a mechanism producing an event.
+      It does not represent evidentiary support for a hypothesis. Do not emit `supports`,
+      `challenges`, `confirms`, or other evidence-to-hypothesis links. Evidence-hypothesis
+      relationships are handled later by the diagnostic matrix.
+
+      Direct temporal relationships from earlier to later when the inventory provides an order.
+      Do not invent a direction when chronology or mechanism is genuinely unclear. Return an
+      empty list rather than padding the graph. Do not emit self-loops or duplicate edges.
+
+      ## Allowed Endpoint IDs
+
+      {{ endpoint_ids }}
+
+      ## Accepted Extraction Inventory
+
+      {{ extraction_inventory }}

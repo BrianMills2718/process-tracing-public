@@ -1,0 +1,55 @@
+name: revolution_full_case_projection_repair
+version: "1.0"
+description: "Target-only repair of a separately rejected comparative projection"
+messages:
+  - role: user
+    content: |
+      Repair exactly the comparison-projection surfaces rejected by the separate
+      audit. Return only the typed repair object. Do not regenerate the case or
+      alter any retained projection surface.
+
+      ## Hard constraints
+
+      - Use only the supplied proposal, audit, accepted source catalog, and
+        frozen comparative context.
+      - Replace every blocked target exactly once and no retained target.
+      - Copy each target identity byte-for-byte from the blocked-target list.
+      - Keep `projection_status` and proposal lineage outside this patch; the
+        deterministic applier preserves all unreplaced fields.
+      - Resolve the auditor's exact objection by weakening or deleting
+        unsupported wording. Never invent a finding, anchor, relationship,
+        mechanism, source detail, or comparative equivalence.
+      - Finding and mechanism references must be subsets of the exact catalog
+        surfaces. Relationship classifications must be licensed by the catalog's
+        frozen local relationship types.
+      - Preserve source limits, uncertainty, strongest alternatives, and all
+        nonclaims. Do not add numerical support, prevalence, necessity,
+        sufficiency, effects, calibrated probability, or historical truth.
+
+      ## Lineage
+
+      `proposal_sha256`: {{ proposal_sha256 }}
+
+      `audit_sha256`: {{ audit_sha256 }}
+
+      Copy both exactly and use the proposal's exact `case_id`.
+
+      ## Exact blocked target keys
+
+      {{ blocked_targets_json }}
+
+      ## Proposed projection
+
+      {{ proposal_json }}
+
+      ## Separate audit
+
+      {{ audit_json }}
+
+      ## Accepted source catalog
+
+      {{ source_catalog_json }}
+
+      ## Frozen comparative context
+
+      {{ comparative_context_json }}

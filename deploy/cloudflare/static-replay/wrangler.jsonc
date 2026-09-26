@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "brian-process-tracing",
+  "compatibility_date": "2026-09-13",
+  "workers_dev": false,
+  "assets": {
+    "directory": "./assets",
+    "html_handling": "auto-trailing-slash"
+  },
+  "routes": [
+    {
+      "pattern": "brianmills.dev/process-tracing*",
+      "zone_name": "brianmills.dev"
+    }
+  ]
+}

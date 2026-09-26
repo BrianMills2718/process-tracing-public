@@ -1,0 +1,62 @@
+name: pass3_test_lineage
+version: "1.0"
+description: "Corpus-wide Pass 3 prediction classification and trace-production lineage"
+messages:
+  - role: user
+    content: |
+      You are constructing the corpus-wide inferential metadata for a Van Evera
+      process trace. Matrix rows are elicited separately. Return only complete
+      `prediction_classifications` and semantic `dependence_groups`.
+
+      ## Research question
+
+      {{ research_question }}
+
+      ## Prediction classifications
+
+      For every observable prediction under every hypothesis, return exactly one
+      classification with its owning hypothesis ID, exact prediction ID, Van Evera
+      diagnostic type, and explicit necessity and sufficiency reasoning. Classify the
+      logical test even when this limited corpus contains no direct observation; state
+      that limitation rather than omitting the prediction.
+
+      ## Hierarchical trace-production dependence
+
+      Infer semantic groups at `claim`, `event`, and `author` levels. Deterministic
+      code adds exact `source` groups from grounded source IDs, so never emit source
+      groups. Omit all evidence listed in the exclusion map.
+
+      Levels are ordered claim -> event -> source -> author. Groups must be disjoint
+      within a level and nested across levels. In the current nested model, claim and
+      event groups cannot span source IDs; cross-source corroboration remains separate.
+
+      - `claim`: duplicate, paraphrased, or atomized statements of one observation;
+        normally strength 0.9-1.0.
+      - `event`: distinct details produced by one source's narration of one bounded
+        event or decision episode; normally 0.6-0.9.
+      - `author`: items from separate source works by the same identifiable author or
+        originating institution, with shared production perspective; normally
+        0.7-0.95. Do not infer authorship from topical similarity.
+
+      Each group needs a unique schema-safe ID, at least two exact evidence IDs, a
+      concrete production-lineage reason, and strength in [0,1]. Uncertainty, shared
+      topic, or compatibility with the same mechanism is not dependence.
+
+      ## Hypotheses and predictions
+
+      {{ hypotheses_json }}
+
+      ## Evidence index
+
+      {{ evidence_index_json }}
+
+      ## Excluded evidence
+
+      {{ evidence_exclusions_json }}
+
+      ## Non-evidentiary source-scope metadata
+
+      Use this metadata only to identify source and author production lineage. It is
+      not evidence for or against any hypothesis.
+
+      {{ source_scope_context }}

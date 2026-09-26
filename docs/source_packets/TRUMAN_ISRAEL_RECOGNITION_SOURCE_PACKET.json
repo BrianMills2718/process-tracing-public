@@ -1,0 +1,153 @@
+{
+  "case_name": "Truman recognition of Israel",
+  "research_question": "Why did the United States grant immediate de facto recognition to Israel on 14 May 1948 despite State Department opposition and the contemporaneous trusteeship policy?",
+  "focal_window": "1948-05-10 to 1948-05-17",
+  "outcome": "Immediate U.S. de facto recognition of Israel after its declaration of statehood",
+  "source_candidates": [
+    {
+      "source_id": "israel_frus_introduction",
+      "title": "FRUS 1948, Volume V, Part 2: Introduction and sources",
+      "author_or_originator": "U.S. Department of State Office of the Historian",
+      "work_id": "frus1948v05p2",
+      "text_markers": ["[SOURCE israel_frus_introduction]"],
+      "source_group": "documentary edition scope statement",
+      "source_kind": "official editorial scope and provenance statement",
+      "date_coverage": "1948 volume editorial scope",
+      "locator": "https://history.state.gov/historicaldocuments/frus1948v05p2/introduction",
+      "provenance_note": "Official FRUS volume introduction describing editorial scope and source files.",
+      "reliability_note": "Documents editorial collection effort and acknowledged limits; it is metadata, not direct evidence of the recognition mechanism.",
+      "expected_observability": "Which official record systems were searched and what completeness limits the editors identify.",
+      "relevance_to_question": "Calibrates whether silence in the admitted official collection can support any source-opportunity claim."
+    },
+    {
+      "source_id": "israel_frus_d259",
+      "title": "FRUS 1948, Volume V, Part 2, Document 259",
+      "author_or_originator": "Chaim Weizmann; official documentary edition",
+      "work_id": "frus1948v05p2",
+      "text_markers": ["[SOURCE israel_frus_d259]"],
+      "source_group": "external political appeal to the President",
+      "source_kind": "letter in official documentary edition",
+      "date_coverage": "1948-05-13",
+      "locator": "https://history.state.gov/historicaldocuments/frus1948v05p2/d259",
+      "provenance_note": "Official FRUS publication of Weizmann's recognition request to President Truman.",
+      "reliability_note": "Direct evidence of the appeal and its stated rationale, not of how the President weighted it or all pressure reaching the White House.",
+      "expected_observability": "The timing and content of a prominent request for recognition immediately before statehood.",
+      "relevance_to_question": "Tests a trace linking organized advocacy and substantive commitments to immediate timing."
+    },
+    {
+      "source_id": "israel_frus_d269",
+      "title": "FRUS 1948, Volume V, Part 2, Document 269",
+      "author_or_originator": "President Harry S. Truman and the White House; official documentary edition",
+      "work_id": "frus1948v05p2",
+      "text_markers": ["[SOURCE israel_frus_d269]"],
+      "source_group": "formal recognition record",
+      "source_kind": "official recognition communication",
+      "date_coverage": "1948-05-14",
+      "locator": "https://history.state.gov/historicaldocuments/frus1948v05p2/d269",
+      "provenance_note": "Official FRUS publication of the recognition action.",
+      "reliability_note": "Authoritative for timing and legal form, but terse and not a complete statement of motive.",
+      "expected_observability": "Exact timing, de facto status, and institutional form of recognition.",
+      "relevance_to_question": "Pins the outcome and can test strategic or institutional claims about timing and legal form."
+    },
+    {
+      "source_id": "israel_frus_d283",
+      "title": "FRUS 1948, Volume V, Part 2, Document 283",
+      "author_or_originator": "Under Secretary Robert A. Lovett; official documentary edition",
+      "work_id": "frus1948v05p2",
+      "text_markers": ["[SOURCE israel_frus_d283]"],
+      "source_group": "State Department internal memorandum",
+      "source_kind": "official memorandum of conversation",
+      "date_coverage": "1948-05-17",
+      "locator": "https://history.state.gov/historicaldocuments/frus1948v05p2/d283",
+      "provenance_note": "Official FRUS publication of Lovett's internal record concerning recognition and White House pressure.",
+      "reliability_note": "Near-contemporaneous but authored by an institutional opponent after the decision; attributed statements and characterizations require source-position caution.",
+      "expected_observability": "State Department opposition, interaction with White House advisers, and recorded descriptions of political pressure.",
+      "relevance_to_question": "Provides a high-opportunity trace for bureaucratic conflict and claimed domestic political pressure."
+    },
+    {
+      "source_id": "israel_frus_d254_d270_window",
+      "title": "FRUS 1948, Volume V, Part 2, Documents 254-270 decision window",
+      "author_or_originator": "U.S. diplomatic, State Department, and White House officials in official documentary edition",
+      "work_id": "frus1948v05p2",
+      "text_markers": ["[SOURCE israel_frus_d254_d270_window]"],
+      "source_group": "decision-window diplomatic correspondence",
+      "source_kind": "bounded official documentary series",
+      "date_coverage": "1948-05-10 to 1948-05-14",
+      "locator": "https://history.state.gov/historicaldocuments/frus1948v05p2/comp1?start=254",
+      "provenance_note": "Predeclared bounded FRUS document window surrounding the recognition decision; individually fetched document locators will be retained in the manifest.",
+      "reliability_note": "Curated official correspondence is broad but not exhaustive of private political contacts, oral conversations, or undocumented presidential motives.",
+      "expected_observability": "The diplomatic sequence, departmental recommendations, White House-State conflict, legal form, and time-specific recognition proposals in the immediate window.",
+      "relevance_to_question": "Prevents inference from relying on isolated documents and tests the sequence across official institutions."
+    }
+  ],
+  "rival_interpretations": [
+    {
+      "interpretation": "Humanitarian and ideological commitments primarily drove Truman's decision.",
+      "supporting_sources": ["external political appeal to the President", "decision-window diplomatic correspondence"],
+      "discriminating_implication": "The decision record should connect immediate recognition to durable commitments to Jewish statehood, displaced persons, partition, or self-determination."
+    },
+    {
+      "interpretation": "Domestic political pressure and electoral incentives primarily drove the timing.",
+      "supporting_sources": ["external political appeal to the President", "State Department internal memorandum"],
+      "discriminating_implication": "The immediate decision should follow documented constituency or adviser pressure whose time-specific political consequences are recorded as decisive."
+    },
+    {
+      "interpretation": "Strategic and institutional action in response to imminent statehood primarily drove rapid recognition.",
+      "supporting_sources": ["formal recognition record", "decision-window diplomatic correspondence"],
+      "discriminating_implication": "The record should emphasize timing, legal form, international positioning, or White House preemption of an existing departmental course."
+    }
+  ],
+  "observability_notes": [
+    "FRUS editorial scope increases opportunity for major official policy traces but does not make the record exhaustive.",
+    "Private electoral conversations, donor contacts, and undocumented presidential reflection may be absent even if politically important.",
+    "State and White House records represent institutionally situated accounts; conflictual descriptions are evidence with provenance, not neutral adjudication.",
+    "The volume introduction governs opportunity claims but is not itself causal evidence."
+  ],
+  "known_gaps": [
+    {
+      "missing_source_class": "Complete contemporaneous private political and electoral communications reaching Truman",
+      "why_it_matters": "Domestic political pressure may operate through oral or private channels not captured in official diplomatic files.",
+      "expected_location": "Truman presidential papers, adviser files, appointment logs, political correspondence, and contemporaneous diaries.",
+      "priority": "high"
+    },
+    {
+      "missing_source_class": "Complete contemporaneous record of Truman's private weighting of humanitarian, electoral, and strategic considerations",
+      "why_it_matters": "The official action and institutional correspondence may establish sequence without uniquely identifying presidential motive.",
+      "expected_location": "Private diary, authenticated meeting notes, oral-history material assessed for retrospection, and presidential papers.",
+      "priority": "high"
+    }
+  ],
+  "pre_specified_tests": [
+    {
+      "test_name": "Durable commitment trace",
+      "target_rival_pair": "humanitarian/ideological commitment vs domestic political pressure",
+      "expected_trace": "Contemporaneous records link recognition to a presidential commitment predating the final political-pressure window and carry that commitment into the decision.",
+      "contrary_trace": "Immediate timing is explained chiefly by time-specific political costs or pressure despite no recorded durable commitment carrying the decision.",
+      "source_classes": ["presidential papers", "official correspondence", "external appeal"]
+    },
+    {
+      "test_name": "Time-specific domestic pressure trace",
+      "target_rival_pair": "domestic political pressure vs strategic/institutional action",
+      "expected_trace": "White House or departmental records attribute the timing to constituency, adviser, donor, or electoral pressure with concrete near-term consequences.",
+      "contrary_trace": "The timing follows statehood and international/legal considerations without a documented political-pressure mechanism carrying the choice.",
+      "source_classes": ["presidential adviser records", "State Department memoranda", "political correspondence"]
+    },
+    {
+      "test_name": "Recognition-form and timing trace",
+      "target_rival_pair": "strategic/institutional action vs humanitarian/ideological commitment",
+      "expected_trace": "The record connects immediate de facto recognition to the declaration's timing, legal status, international positioning, or a White House effort to preempt the departmental course.",
+      "contrary_trace": "Immediate recognition follows primarily from substantive prior commitment without the strategic timing or institutional-control mechanism.",
+      "source_classes": ["formal recognition record", "decision-window diplomatic correspondence"]
+    }
+  ],
+  "proposed_next_steps": [
+    "Acquire the FRUS introduction, named documents, and bounded Documents 254-270 window with individual hashes.",
+    "Treat silence about private electoral pressure as qualitative unless a later version admits the relevant presidential and political files.",
+    "Run the successor theory-first evaluation only after marker and corpus-hash verification."
+  ],
+  "limitations": [
+    "The bounded FRUS packet is well positioned for formal diplomatic sequence and institutional conflict but weak for undocumented private political pressure.",
+    "No source-silence update may infer absence of domestic pressure from FRUS silence alone.",
+    "The mechanisms may interact and must not be reported as exhaustive truth probabilities."
+  ]
+}

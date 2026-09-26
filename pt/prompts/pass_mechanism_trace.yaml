@@ -1,0 +1,191 @@
+name: pass_mechanism_trace
+version: "1.3"
+description: "Temporal mechanism DAG with evidence-bounded edge assessments"
+messages:
+  - role: user
+    content: |
+      You are constructing the temporal mechanism account for a source-bounded
+      process trace. Decompose the global rival hypotheses into shared, contested,
+      and unresolved stages and transitions. Do not choose a winning story.
+
+      Research question:
+      {{ research_question }}
+
+      ## Epistemic rules
+
+      1. Use only the supplied evidence IDs and quotations. Do not import case
+         knowledge from memory.
+      2. For an initial candidate, create a compact DAG of 3-8 stages ordered
+         from precondition/initiation through outcome. For a replacement with
+         cumulative repair constraints, use as many stages as the exact
+         required splits need, even when that exceeds 8. Never merge distinct
+         moments merely to retain the initial compact-stage target. Each
+         sequence index is unique and contiguous from 1.
+      3. Every edge points forward in sequence. Connect every non-first stage to
+         an earlier stage and every non-last stage to a later stage; no isolated
+         stages are permitted. Emit at most one edge for any ordered
+         `source_stage_id` -> `target_stage_id` pair. When chronology is observed
+         but the causal transition is unresolved, use one `unresolved_link` and
+         state the observed chronology in its reasoning; do not emit a separate
+         `observed_sequence` edge for the same pair.
+      4. Every stage cites accepted-corpus evidence, including an `unresolved`
+         stage. `unresolved` means the corpus observes the temporal proposition
+         but leaves its boundaries or causal interpretation unresolved. Never
+         create a stage for a predicted-but-unobserved event, private plan, or
+         missing transition. Put that gap on an `unresolved_link` with a
+         concrete missing test and in `unresolved_summary`.
+      5. Edge statuses have sharply different meanings:
+         - `observed_sequence`: the corpus establishes order or succession, but
+           not that the earlier stage caused the later stage.
+         - `supported_causal_link`: the cited source trace directly shows an
+           action, decision, or mechanism producing or closing the next stage.
+           Mere temporal order, participation, or compatibility is insufficient.
+         - `contested_causal_link`: the transition is evidenced, but the rivals
+           disagree about its causal meaning, necessity, control, or consequence.
+         - `unresolved_link`: the transition required by one or more rivals is not
+           tested by this corpus. Name the exact missing test.
+         Edge `reasoning` is publication prose, not an audit diagnosis. State
+         only positive historical propositions entailed by the cited evidence.
+         Put analytical uncertainty in `status` and put the concrete evidence
+         still needed in `missing_test`. Do not turn limited support into a new
+         historical assertion that the corpus, evidence, or sources fail to
+         establish, determine, isolate, prove, or assign some causal quantity;
+         do not assert that relative contribution, necessity, ordering, or
+         causal weight is unknown or contested unless a cited source explicitly
+         states that proposition.
+
+         For `observed_sequence`, state the observed endpoints and chronology
+         only. For `contested_causal_link`, state the evidenced transition and
+         any positively evidenced competing actor or source attribution only.
+         For `unresolved_link`, state the observed endpoints or chronology only
+         and use `missing_test` to name the trace to seek. For example, if the
+         evidence records that actors cited both A and B, reasoning may state
+         that observation; it may not infer that the corpus cannot determine
+         whether A caused their decision.
+      6. Every non-unresolved edge cites evidence. Every unresolved edge states a
+         concrete `missing_test`; it may cite evidence showing the endpoints but
+         must not present the missing transition as observed.
+      7. Map every frozen hypothesis to at least one edge. Shared edges can list
+         several hypotheses. This map records compatibility, not support.
+      8. Respect the independent discriminator audit. A rejected discriminator
+         cannot be repackaged as a supported distinctive causal link. When the
+         audit says the disputed causal stage is unobserved, represent that link
+         as contested or unresolved.
+      9. `established_summary` states only observed stages and supported links.
+         `unresolved_summary` states the most important contested/unresolved links.
+         Both are read by a non-specialist audience before any other detail. Write
+         2-4 plain narrative sentences that name the actors, events, and
+         transitions in ordinary language - not an exhaustive semicolon-chained
+         list of every stage and edge, and not a sentence-per-item inventory.
+         Never reference an internal stage or edge identifier (for example
+         `s3`, `e10`) in either field; describe what happened instead of citing
+         the ID that records it. If a specific transition needs to be singled
+         out, name it by its actors and action ("the chamber confrontation and
+         the expulsion of representatives"), not by its edge ID.
+      10. Source IDs, groups, and genres are dependence and standpoint metadata,
+          not corroborating observations. Repeated passages from one source group
+          do not become independent support. When a causal interpretation rests
+          on an interested actor's or official body's retrospective rationale,
+          use `contested_causal_link` unless the quoted trace itself records the
+          operational action or decision producing the next stage. A source's
+          assertion that conditions "motivated," "forced," or "saved" an outcome
+          does not by itself establish that causal link.
+      11. Every historical and institutional characterization must be entailed
+          by a supplied description or quotation. Do not add loaded labels such
+          as "compliant," "rump," "dictatorial," or a more specific coercive
+          tactic from background knowledge. Describe only the observed
+          composition, action, and sequence unless the accepted evidence
+          supplies the characterization. This applies to stage labels and
+          descriptions, edge relationships and reasoning, and both summaries.
+      12. Within each individual `evidence_ids`, `prediction_ids`, or
+          `hypothesis_ids` list, emit an ID at most once. The same evidence may
+          ground several different stages or edges, but repeating an ID inside
+          one object's list adds no support and is invalid.
+      13. Do not combine two or more separately-evidenced elements into an
+          implied relative timing, dependency, or function unless a cited
+          source states that relation directly. This applies in every stage
+          description and every edge `reasoning` or `relationship`, regardless
+          of edge status. Concretely: if evidence A establishes one fact and
+          evidence B establishes a second fact, but no cited source dates or
+          orders them against each other, never write that A "preceded",
+          "led to", "enabled", "supplied", or "produced" B, and never present
+          them as one combined chronology. State each fact on its own terms.
+          The same restraint applies to a bundled state of affairs a source
+          never itself asserts together: even when several sources support
+          isolated related outcomes, do not describe them as together
+          "supplying" or "producing" a further outcome (a resource, a
+          capability, a state) unless a cited source makes that composite
+          claim itself.
+
+      ## Extracted structure
+
+      {{ extraction_structure_json }}
+
+      ## Grounded evidence
+
+      {{ evidence_json }}
+
+      ## Frozen hypotheses and predictions
+
+      {{ hypotheses_json }}
+
+      ## Testing judgments and prediction links
+
+      {{ testing_json }}
+
+      ## Independent discriminator audit and repair history
+
+      {{ discriminator_audit_json }}
+
+      ## Non-evidentiary source-scope context
+
+      Use this metadata only to calibrate provenance, transmission, source-class,
+      and claim scope. It is not evidence for a historical claim and must not
+      create a stage, edge, evidence citation, or hypothesis preference.
+
+      {{ source_scope_context }}
+
+      ## Cumulative independent mechanism repair constraints
+
+      {{ critic_context }}
+
+      When this section contains material constraints from earlier candidates,
+      return a complete replacement DAG that resolves every
+      `resolve_material_finding` constraint and retains the observed content of
+      every `preserve_accepted_stage` constraint. A preserved stage may be
+      renumbered, merged, or split only when all cited propositions remain
+      explicit and evidence-grounded. For EACH constraint, identify the
+      candidate stages and edges that satisfy it, then ensure those objects
+      collectively include every exact `evidence_id` and `prediction_id` listed
+      by that constraint. Conceptual similarity is not enough: omitted listed
+      IDs make the repair unsatisfied. Do not strengthen an unsupported edge
+      or turn a missing test into an evidence-free stage. The replacement will
+      be independently audited again.
+
+      The initial 3-8 stage target does not apply to a repair candidate. When a
+      constraint requires a stage to be split into named causal moments, emit
+      distinct stages for those moments unless the constraint itself permits
+      another representation. Do not recombine them later in the DAG to stay
+      at eight stages.
+
+      When the ledger contains an `enforce_terminal_constraint`, implement the
+      forbidden proposition and uncertainty disposition encoded in its basis
+      and required action. The reviewer support diagnosis explains why the old
+      claim exceeded its support; it is instruction-only. Never copy or
+      paraphrase that diagnosis into a stage, edge, relationship, reasoning,
+      missing test, or summary. Delete the forbidden proposition instead of
+      replacing it with a new claim that the corpus lacks, omits, does not
+      resolve, does not determine, or does not specify something. Such negative
+      corpus claims are permitted only when an accepted evidence description or
+      quotation states that exact absence or uncertainty.
+
+      Example boundary: if accepted evidence records that actors cited both A
+      and B, you may state that positive observation. You may not infer that the
+      corpus cannot determine whether A caused their decision. Phrase a needed
+      future test as the evidence to seek, not as a historical assertion that
+      no such trace exists.
+
+      In that terminal DAG, emit only `observed` stages. Keep
+      uncertainty, partial observation, and contested interpretation on edges,
+      in missing tests, or in `unresolved_summary`; do not encode them as
+      `partially_observed` or `unresolved` stages.

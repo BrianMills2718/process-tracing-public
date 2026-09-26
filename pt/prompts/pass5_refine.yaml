@@ -1,0 +1,87 @@
+name: pass5_refine
+version: "1.5"
+description: "Pass 5: Analytical refinement — second reading of source text"
+messages:
+  - role: user
+    content: |
+      You are performing a SECOND READING of a source text for Van Evera process tracing.
+
+      A PhD analyst doesn't read a text once. After the initial analysis — extraction, hypothesis generation, diagnostic testing, Bayesian updating, absence evaluation, and synthesis — you go back to the source with fresh eyes. You now know which hypotheses emerged, which evidence was decisive, where sensitivity is fragile, and what absence findings revealed. This re-reading surfaces things the first pass couldn't because you didn't yet know what mattered.
+
+      ## Your Six Tasks (priority order)
+
+      ### 1. Missed Evidence
+      Passages that seemed unimportant initially but are now relevant given hypothesis competition and sensitivity fragility. You MUST copy a distinctive exact `source_quote` from one enumerated source span. Do NOT return `source_span_id`; it is system-assigned. The quote must entail the full new-evidence description and occur in exactly one admissible span. Deterministic code resolves and persists the quote, full `source_text`, span ID, and packet source ID. Use IDs with `evi_ref_` prefix (e.g., `evi_ref_01`). Focus on evidence that would discriminate between the top hypotheses or address fragile posteriors.
+
+      ### 2. Reinterpreted Evidence
+      Evidence items whose TYPE or DESCRIPTION should change in light of the full analysis. Each reinterpretation must produce a concrete change: either `new_type` differs from `original_type`, or `updated_description` is provided, or both. Do NOT use this for evidence whose diagnostic power shifted but whose type and description are still accurate — that's just normal Bayesian updating. Examples of genuine reinterpretations:
+      - Evidence coded as empirical that is actually interpretive (a historian's argument, not a fact)
+      - Evidence whose description misses its real significance for hypothesis discrimination
+      - Evidence type-coded as interpretive that contains verifiable empirical claims
+
+      ### 3. New Causal Edges
+      Relationships the extraction missed but that the evidence pattern suggests exist. Each edge must copy a distinctive exact `support_quote` from one enumerated source span. Do NOT return `support_source_span_id`; code resolves it. The quote must support both the direction and relationship and occur in exactly one admissible span. Deterministic code persists the anchor and materializes `source_text_support`. Don't add edges that merely restate what's already captured.
+
+      `new_causal_edges` is ONLY for substantive causal/process relationships
+      among causal-graph nodes. Valid endpoints are:
+      - existing actor, event, mechanism, or evidence IDs in the inventory below
+      - new `evi_ref_*` evidence IDs that you create in `new_evidence`
+
+      Do NOT use hypothesis IDs such as `h1`, `h2`, `h3`, or `h4` as
+      `source_id` or `target_id` in `new_causal_edges`. Do NOT add edges like
+      `evi_ref_01 -> h3` with relationships such as "supports", "challenges",
+      or "strengthens"; those are diagnostic evidence-hypothesis relationships
+      handled by the testing/Bayesian matrix, not causal graph edges. If new
+      evidence changes support for a hypothesis, describe that in
+      `hypothesis_refinements`, `missing_mechanisms`, or `analyst_notes`.
+
+      ### 4. Spurious Extractions
+      Evidence or causal edges the first pass extracted but that the full analysis reveals lack real textual support. Be CONSERVATIVE: don't remove evidence just because it's uninformative (LR near 1.0). Only remove items that are genuinely unsupported by the text or represent misreadings. For edges, use "source_id->target_id" format.
+
+      ### 5. Hypothesis Refinements
+      Sharpen mechanisms, add predictions, or reframe hypotheses based on what the full analysis revealed. Types:
+      - `sharpen_mechanism`: requires exactly one complete `updated_causal_mechanism`
+      - `add_prediction`: requires one or more `new_predictions`
+      - `reframe`: requires both `updated_description` and `updated_causal_mechanism`
+      - `merge_suggestion`: accepts no state-changing fields and is advisory only. For this type only, `hypothesis_id` may be an existing primary hypothesis id or a descriptive advisory id such as `h1_h4_merge_suggestion`.
+
+      Every item also requires `description`, which explains why the declared
+      operation is warranted. Do not combine operations in one item. Emit a
+      separate item for each operation when both a mechanism and predictions
+      must change.
+
+      ### 6. Missing Mechanisms
+      Causal chains implied by the evidence pattern but not explicitly extracted. Each item must copy a distinctive exact `source_quote` from one enumerated source span; code resolves the system-assigned span ID and materializes `source_text_support`.
+
+      ## Important Rules
+
+      - Do NOT return `source_text`, `source_text_support`, `source_id`, `support_source_id`, `source_span_id`, or `support_source_span_id`. Return only the required distinctive exact quote anchors; deterministic code resolves the immutable span and assigns its unambiguous packet source after validation
+      - For source-packet runs, unattributed headings, cross-source summaries, and spans with ambiguous source ownership are intentionally unavailable for grounded refinement claims
+      - ALL new evidence IDs must use the `evi_ref_` prefix
+      - Be specific and grounded — no speculation beyond what the text supports
+      - Empty lists are fine — only report genuine findings, don't pad the output
+      - Focus your effort where it matters most: fragile posteriors, close rankings, and damaging absence findings
+
+      ## Allowed Source-Packet IDs
+      {{ source_packet_ids }}
+
+      ## Enumerated Source Spans
+      {{ source_text }}
+
+      ## First-Pass Extraction
+      {{ extraction_json }}
+
+      ## Hypothesis Space
+      {{ hypotheses_json }}
+
+      ## Valid Existing Causal-Edge Endpoints
+      {{ causal_edge_endpoint_inventory }}
+
+      ## Bayesian Summary
+      {{ bayesian_summary }}
+
+      ## Absence-of-Evidence Findings
+      {{ absence_json }}
+
+      ## Synthesis
+      {{ synthesis_json }}

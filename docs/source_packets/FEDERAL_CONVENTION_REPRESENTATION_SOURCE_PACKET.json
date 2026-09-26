@@ -1,0 +1,168 @@
+{
+  "case_name": "Federal Convention Senate representation compromise",
+  "research_question": "Why did the Federal Convention adopt equal state representation in the Senate in July 1787 despite opposition from delegates favoring proportional representation?",
+  "focal_window": "1787-07-02 to 1787-07-17",
+  "outcome": "Convention adoption of equal state representation in the Senate",
+  "source_candidates": [
+    {
+      "source_id": "convention_farrand_v1_journal",
+      "title": "Farrand, Records of the Federal Convention, Volume I: official Journal extracts",
+      "author_or_originator": "Federal Convention secretary; edited by Max Farrand",
+      "work_id": "farrand_records_federal_convention",
+      "text_markers": ["[SOURCE convention_farrand_v1_journal]"],
+      "source_group": "official convention journal",
+      "source_kind": "official journal in documentary edition",
+      "date_coverage": "1787-07-02 to 1787-07-13",
+      "locator": "https://tile.loc.gov/storage-services/service/ll/llscd/llfr001/llfr001.pdf",
+      "provenance_note": "Library of Congress scan of Max Farrand's public-domain documentary edition, including the Convention's official Journal.",
+      "reliability_note": "Strong for formally recorded motions, committees, votes, and adjournments; deliberately sparse on speeches, motives, and private caucuses.",
+      "expected_observability": "The formal sequence of committee referral, proposals, motions, and state votes in the focal window; not complete delegate reasoning.",
+      "relevance_to_question": "Provides high opportunity for whether a formal package and decisive vote occurred, but low opportunity for private motive."
+    },
+    {
+      "source_id": "convention_farrand_v1_madison",
+      "title": "Farrand, Records of the Federal Convention, Volume I: Madison's Notes",
+      "author_or_originator": "James Madison; edited by Max Farrand",
+      "work_id": "farrand_records_federal_convention",
+      "text_markers": ["[SOURCE convention_farrand_v1_madison]"],
+      "source_group": "participant convention notes",
+      "source_kind": "participant notes in documentary edition",
+      "date_coverage": "1787-07-02 to 1787-07-13",
+      "locator": "https://tile.loc.gov/storage-services/service/ll/llscd/llfr001/llfr001.pdf",
+      "provenance_note": "Library of Congress scan of Farrand's edition of Madison's participant notes.",
+      "reliability_note": "Detailed but selective participant record, later revised in places and shaped by Madison's position; not a verbatim transcript.",
+      "expected_observability": "Arguments voiced on the floor, attributed reasons, compromise proposals, and the recorded decision sequence; not every caucus or unspoken motive.",
+      "relevance_to_question": "Tests threat, bargaining, and Union-preservation mechanisms through attributed debate."
+    },
+    {
+      "source_id": "convention_farrand_v1_yates",
+      "title": "Farrand, Records of the Federal Convention, Volume I: Yates's Notes",
+      "author_or_originator": "Robert Yates; edited by Max Farrand",
+      "work_id": "farrand_records_federal_convention",
+      "text_markers": ["[SOURCE convention_farrand_v1_yates]"],
+      "source_group": "participant convention notes",
+      "source_kind": "participant notes in documentary edition",
+      "date_coverage": "1787-07-02 to 1787-07-05",
+      "locator": "https://tile.loc.gov/storage-services/service/ll/llscd/llfr001/llfr001.pdf",
+      "provenance_note": "Library of Congress scan of Farrand's edition of Yates's participant notes, bounded by his attendance.",
+      "reliability_note": "Independent perspective but incomplete because Yates left the Convention; selective notes cannot establish silence across the full focal window.",
+      "expected_observability": "Early deadlock arguments and committee referral from a recorder distinct from Madison.",
+      "relevance_to_question": "Checks whether early threat and accommodation traces depend entirely on Madison's account."
+    },
+    {
+      "source_id": "convention_farrand_v2_journal",
+      "title": "Farrand, Records of the Federal Convention, Volume II: official Journal extracts",
+      "author_or_originator": "Federal Convention secretary; edited by Max Farrand",
+      "work_id": "farrand_records_federal_convention",
+      "text_markers": ["[SOURCE convention_farrand_v2_journal]"],
+      "source_group": "official convention journal",
+      "source_kind": "official journal in documentary edition",
+      "date_coverage": "1787-07-14 to 1787-07-17",
+      "locator": "https://tile.loc.gov/storage-services/service/ll/llscd/llfr002/llfr002.pdf",
+      "provenance_note": "Library of Congress scan of Max Farrand's public-domain documentary edition, including the Convention's official Journal.",
+      "reliability_note": "Strong for formally recorded motions, reports, votes, and adjournments; deliberately sparse on speeches, motives, and private caucuses.",
+      "expected_observability": "The formal sequence and vote on the Grand Committee report in the decisive 14-17 July window; not complete delegate reasoning.",
+      "relevance_to_question": "Provides high opportunity for the package terms and decisive state vote that Volume I cannot contain."
+    },
+    {
+      "source_id": "convention_farrand_v2_madison",
+      "title": "Farrand, Records of the Federal Convention, Volume II: Madison's Notes",
+      "author_or_originator": "James Madison; edited by Max Farrand",
+      "work_id": "farrand_records_federal_convention",
+      "text_markers": ["[SOURCE convention_farrand_v2_madison]"],
+      "source_group": "participant convention notes",
+      "source_kind": "participant notes in documentary edition",
+      "date_coverage": "1787-07-14 to 1787-07-17",
+      "locator": "https://tile.loc.gov/storage-services/service/ll/llscd/llfr002/llfr002.pdf",
+      "provenance_note": "Library of Congress scan of Farrand's edition of Madison's participant notes.",
+      "reliability_note": "Detailed but selective participant record, later revised in places and shaped by Madison's position; not a verbatim transcript.",
+      "expected_observability": "Attributed arguments, reactions to the package, and the decisive vote sequence; not every private caucus or unspoken motive.",
+      "relevance_to_question": "Extends the same recorder through the decisive vote while keeping volume and page custody explicit."
+    },
+    {
+      "source_id": "convention_farrand_v2_king",
+      "title": "Farrand, Records of the Federal Convention, Volume II: Rufus King's Notes",
+      "author_or_originator": "Rufus King; edited by Max Farrand",
+      "work_id": "farrand_records_federal_convention",
+      "text_markers": ["[SOURCE convention_farrand_v2_king]"],
+      "source_group": "participant convention notes",
+      "source_kind": "participant notes in documentary edition",
+      "date_coverage": "1787-07-14 to 1787-07-15",
+      "locator": "https://tile.loc.gov/storage-services/service/ll/llscd/llfr002/llfr002.pdf",
+      "provenance_note": "Library of Congress scan of Farrand's edition of King's participant notes.",
+      "reliability_note": "Terse, selective participant notes with incomplete date coverage; useful as a partly independent recorder, not an exhaustive check.",
+      "expected_observability": "Selected delegate positions and reactions relevant to representation from a large-state-aligned participant.",
+      "relevance_to_question": "Adds a distinct recorder for dependence and attribution checks."
+    }
+  ],
+  "rival_interpretations": [
+    {
+      "interpretation": "Credible small-state refusal or exit threat forced the equality concession.",
+      "supporting_sources": ["participant convention notes"],
+      "discriminating_implication": "Notes should record coordinated refusal, exit or separate-confederacy threats, and concession explicitly linked to keeping small states in the Union."
+    },
+    {
+      "interpretation": "A committee-brokered package of reciprocal institutional concessions resolved the deadlock.",
+      "supporting_sources": ["official convention journal", "participant convention notes"],
+      "discriminating_implication": "The formal and deliberative records should connect Senate equality to a committee package and reciprocal lower-house or money-bill concessions that moved pivotal votes."
+    },
+    {
+      "interpretation": "Large-state coalition fragmentation and prioritization of Union survival allowed equality to prevail.",
+      "supporting_sources": ["official convention journal", "participant convention notes"],
+      "discriminating_implication": "The decisive sequence should show pivotal abstention, absence, cross-bloc movement, or explicit Union-preservation reasoning even where first preferences did not change."
+    }
+  ],
+  "observability_notes": [
+    "The Journal is high-opportunity for formal motions and votes but low-opportunity for reasons and private bargaining.",
+    "Participant notes are selective accounts, not stenographic transcripts; silence cannot prove an argument was never made.",
+    "Farrand is a shared editorial container, while the underlying Journal, Madison, Yates, and King records have different authorship and coverage.",
+    "Yates's departure and King's terse coverage make their silence especially weak outside their recorded sessions."
+  ],
+  "known_gaps": [
+    {
+      "missing_source_class": "Complete records of private state-delegation caucuses and informal bargaining",
+      "why_it_matters": "Could directly show credible threats, vote trades, and pivotal preference changes not voiced on the floor.",
+      "expected_location": "Delegate correspondence, diaries, and surviving state-delegation papers for July 1787.",
+      "priority": "high"
+    },
+    {
+      "missing_source_class": "Complete independent recorder coverage of every focal-window session",
+      "why_it_matters": "Would distinguish Madison-specific omission from broader recorded silence.",
+      "expected_location": "Other delegate notes and documentary editions beyond the bounded Farrand selections.",
+      "priority": "medium"
+    }
+  ],
+  "pre_specified_tests": [
+    {
+      "test_name": "Credible refusal trace",
+      "target_rival_pair": "small-state threat vs package bargain",
+      "expected_trace": "Participant records attribute explicit withdrawal, separate-confederacy, ratification, or nonparticipation leverage to small-state delegates before concession.",
+      "contrary_trace": "The movement occurs through reciprocal committee concessions without a recorded credible refusal affecting pivotal delegates.",
+      "source_classes": ["participant notes", "delegate correspondence"]
+    },
+    {
+      "test_name": "Package-bargain sequence",
+      "target_rival_pair": "package bargain vs coalition fragmentation",
+      "expected_trace": "The Journal and notes record a committee package linking Senate equality to proportional lower-house representation or money-bill provisions, with pivotal support tied to accommodation.",
+      "contrary_trace": "Equality prevails through abstention, absence, or coalition breakdown without reciprocal provisions moving the decisive votes.",
+      "source_classes": ["official journal", "participant notes"]
+    },
+    {
+      "test_name": "Pivotal coalition movement",
+      "target_rival_pair": "coalition fragmentation/Union preservation vs small-state threat",
+      "expected_trace": "The decisive state vote changes through a documented abstention, absence, cross-bloc vote, or explicit priority given to saving the Union.",
+      "contrary_trace": "The large-state coalition remains intact until it explicitly concedes to a credible small-state refusal.",
+      "source_classes": ["official journal", "participant notes"]
+    }
+  ],
+  "proposed_next_steps": [
+    "Acquire the two predeclared Library of Congress Farrand volumes and extract the bounded recorder sections.",
+    "Retain page numbers and recorder ownership for every extracted passage.",
+    "Version any later addition of delegate correspondence separately rather than silently expanding this packet."
+  ],
+  "limitations": [
+    "The bounded packet does not observe complete private bargaining or every delegate's motives.",
+    "Shared editorial transmission and selective participant note-taking require dependence-aware interpretation.",
+    "Mechanisms may combine; the evaluation must not force whole-story exclusivity."
+  ]
+}

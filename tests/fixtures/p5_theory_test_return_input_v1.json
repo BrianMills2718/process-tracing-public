@@ -1,0 +1,93 @@
+{
+  "schema_version": "pt_theory_test_return_input_v1",
+  "return_id": "p5-psychosisbank-case-20260811a",
+  "analysis_repository_revision": "3775f783acf3e619d91f0d7acb667604c5c59272",
+  "result_artifact": {
+    "artifact_id": "p5-psychosisbank-case-20260811a/run-exact-p5/result_blocked_prepublication.json",
+    "sha256": "7de3e7cf2fdce6c38f7aff78411aa0491da53b3677846b40aa0a9a9d66c0a962"
+  },
+  "central_review_artifact": {
+    "artifact_id": "p5-psychosisbank-case-20260811a/run-exact-p5/central_claim_review.json",
+    "sha256": "c9660e7d32c061f300609182a9f89b979213c7d9f1294c31ca314fe6e9d0aa28"
+  },
+  "theory_input_receipt_artifact": {
+    "artifact_id": "p5-psychosisbank-case-20260811a/run-exact-p5/theory_input_receipt.json",
+    "sha256": "5b40d6063bf36425fd534467e04c27e62ee0286ebe4a2e4a667eb63d1497d7d8"
+  },
+  "target": {
+    "repository": "qualitative_coding",
+    "revision": "d921baaf6f2b661e68d24aa243ee05da7fbe1823",
+    "theory_id": "open-science-theory",
+    "theory_version": "p5-v1",
+    "theory_sha256": "7dc4da5a56dbc9db15e3f526f57ecb7f604a893ef4ff453e282af93696a7170e",
+    "proposition_id": "P5",
+    "authoritative_wording": "Where cleaning, anonymization, repository curation, permissions, priority concerns, criticism, and publication pressure remain individualized, researchers may favor delayed, restricted, or minimum-compliance disclosure even while valuing openness.",
+    "hypothesis_id": "h1"
+  },
+  "reviewed_update": {
+    "disposition": "retain_unconfirmed",
+    "headline": "New case evidence is consistent with P5, but does not confirm it.",
+    "summary": "The packet documents disclosure burdens, several possible responses, and PsychosisBank's controlled-access outcome. It weakens a direct-rule-only rival, but it does not distinguish P5 from stable prior preference or routine and lacks the contemporaneous decision record needed to establish P5's deliberative mechanism.",
+    "findings": [
+      {
+        "finding_id": "documented_burdens_and_responses",
+        "wording": "The new sources document consent, deidentification, credit, and misuse burdens alongside several possible disclosure controls.",
+        "evidence_ids": [
+          "c01_evi_commentary_barriers_open_science",
+          "c01_evi_consent_multiple_responses",
+          "c01_evi_deidentification_options",
+          "c01_evi_credit_embargo_controls",
+          "c01_evi_misuse_vetting_controls"
+        ]
+      },
+      {
+        "finding_id": "multiple_options_not_one_rule",
+        "wording": "The documented response set contains alternatives rather than showing that one external rule directly dictated every access feature.",
+        "evidence_ids": [
+          "c01_evi_consent_multiple_responses",
+          "c01_evi_deidentification_options"
+        ]
+      },
+      {
+        "finding_id": "controlled_access_outcome",
+        "wording": "The current TalkBank policy places PsychosisBank in controlled access with an interview and CITI-training requirement.",
+        "evidence_ids": [
+          "c01_evi_four_talkbank_levels",
+          "c01_evi_psychosisbank_controlled_requirements"
+        ]
+      }
+    ],
+    "unresolved": [
+      {
+        "question_id": "selection_mechanism",
+        "wording": "The packet lacks a contemporaneous PsychosisBank decision record linking recognized burdens to the selected access strategy.",
+        "mechanism_edge_ids": ["e1"],
+        "rival_pairs": [],
+        "source_gap_labels": ["Contemporaneous PsychosisBank decision records"]
+      },
+      {
+        "question_id": "routine_rival",
+        "wording": "The packet does not distinguish P5's deliberative account from a stable prior preference or established TalkBank routine.",
+        "mechanism_edge_ids": [],
+        "rival_pairs": [["h1", "h3"]],
+        "source_gap_labels": ["Timestamped policy and repository change history"]
+      },
+      {
+        "question_id": "unsupported_chronology",
+        "wording": "The accepted evidence does not establish that the documented conditional controls preceded AdminView's recorded funding date.",
+        "mechanism_edge_ids": ["e2"],
+        "rival_pairs": [],
+        "source_gap_labels": ["Timestamped policy and repository change history"]
+      }
+    ],
+    "allowed_uses": [
+      "Review the case-specific Process Tracing appraisal of P5.",
+      "Retain P5 as an unconfirmed candidate while planning targeted evidence acquisition."
+    ],
+    "excluded_inferences": [
+      "The case independently confirms or rejects P5.",
+      "Comparative support is a probability that P5 is true or a qualitative confidence score.",
+      "The publication-blocked mechanism narrative is a publishable causal conclusion."
+    ]
+  }
+}

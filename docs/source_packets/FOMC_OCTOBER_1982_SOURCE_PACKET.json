@@ -1,0 +1,115 @@
+{
+  "case_name": "FOMC operating-procedure adaptation, October 1982",
+  "research_question": "Why did the Federal Open Market Committee on 5 October 1982 adopt greater operating flexibility and reduce reliance on a narrow M1 path while retaining monetary restraint?",
+  "focal_window": "1982-10-05",
+  "outcome": "Adoption of an October 1982 directive with greater operating flexibility and reduced reliance on a narrow M1 path",
+  "source_candidates": [
+    {
+      "source_id": "fomc_19821005_meeting_transcript",
+      "title": "FOMC Meeting Transcript, 5 October 1982",
+      "author_or_originator": "Federal Open Market Committee Secretariat",
+      "work_id": "fomc-historical-1982",
+      "text_markers": ["[SOURCE fomc_19821005_meeting_transcript]"],
+      "source_group": "FOMC meeting transcripts",
+      "source_kind": "official edited transcript produced from Secretariat files",
+      "date_coverage": "1982-10-05",
+      "locator": "https://www.federalreserve.gov/monetarypolicy/files/FOMC19821005meeting.pdf",
+      "provenance_note": "Listed in the Board of Governors historical FOMC collection.",
+      "reliability_note": "A detailed official record, but the pre-1994 transcript was lightly edited, not participant-reviewed, and may contain garbles, errors, or marked confidential deletions.",
+      "expected_observability": "Recorded proposals, comparisons of operating approaches, participant statements, formal action, and vote during the meeting; not unspoken views or private contacts.",
+      "relevance_to_question": "Highest-opportunity admitted channel for alternatives and reasons spoken during the focal meeting."
+    },
+    {
+      "source_id": "fomc_19821005_minutes_of_actions",
+      "title": "FOMC Minutes of Actions, 5 October 1982",
+      "author_or_originator": "Federal Open Market Committee Secretariat",
+      "work_id": "fomc-historical-1982",
+      "text_markers": ["[SOURCE fomc_19821005_minutes_of_actions]"],
+      "source_group": "FOMC formal action records",
+      "source_kind": "official minutes of attendance and actions",
+      "date_coverage": "1982-10-05",
+      "locator": "https://www.federalreserve.gov/monetarypolicy/files/fomcmoa19821005.pdf",
+      "provenance_note": "Official FOMC record listed by the Board of Governors.",
+      "reliability_note": "Authoritative for recorded attendance and actions but intentionally not a complete discussion record.",
+      "expected_observability": "Attendance, directive, formal authorization, recorded vote, and procedural actions.",
+      "relevance_to_question": "High-opportunity cross-check for whether an asserted directive or vote occurred."
+    },
+    {
+      "source_id": "fomc_19821005_policy_record",
+      "title": "FOMC Record of Policy Actions, 5 October 1982",
+      "author_or_originator": "Federal Open Market Committee",
+      "work_id": "fomc-historical-1982",
+      "text_markers": ["[SOURCE fomc_19821005_policy_record]"],
+      "source_group": "FOMC formal action records",
+      "source_kind": "official record of policy actions",
+      "date_coverage": "1982-10-05",
+      "locator": "https://www.federalreserve.gov/monetarypolicy/files/fomcropa19821005.pdf",
+      "provenance_note": "Official policy-action record released through Federal Reserve channels.",
+      "reliability_note": "Authoritative for the recorded action, directive, and vote and informative about stated rationale, but composed rather than exhaustive raw deliberation.",
+      "expected_observability": "Formal policy action, directive, vote, summarized alternatives, and institutionally recorded rationale.",
+      "relevance_to_question": "Tests whether a predicted formal operating alternative, rationale, directive, or dissent entered the action record."
+    }
+  ],
+  "rival_interpretations": [
+    {
+      "interpretation": "Technical instability in M1 and reserve-to-money control required an operational adaptation.",
+      "supporting_sources": ["FOMC meeting transcripts", "FOMC formal action records"],
+      "discriminating_implication": "The record should diagnose M1 or reserve-control instability and explicitly connect greater flexibility to technical control problems."
+    },
+    {
+      "interpretation": "Recession and financial-system pressures drove accommodation of interest-rate or liquidity conditions.",
+      "supporting_sources": ["FOMC meeting transcripts", "FOMC formal action records"],
+      "discriminating_implication": "The record should make economic contraction, debt stress, liquidity, or financial stability the proximate reason for operational easing."
+    },
+    {
+      "interpretation": "The Committee made a tactical change designed to preserve anti-inflation credibility while adapting implementation.",
+      "supporting_sources": ["FOMC meeting transcripts", "FOMC formal action records"],
+      "discriminating_implication": "The record should explicitly distinguish operating flexibility from abandonment of monetary restraint and tie the choice to credibility or expectations."
+    }
+  ],
+  "observability_notes": [
+    "The transcript is positioned to record spoken deliberation but not unspoken priorities or separate private contacts.",
+    "Minutes and the policy record are positioned to record formal actions and votes, not exhaustive motives.",
+    "All admitted documents share one institutional production system and are not independent corroboration by default."
+  ],
+  "known_gaps": [
+    {
+      "missing_source_class": "Private contacts and unrecorded preparation among participants",
+      "why_it_matters": "Could affect which pressure was decisive without appearing in the formal meeting system.",
+      "expected_location": "Personal papers, telephone records, diaries, or oral histories outside this packet.",
+      "priority": "medium"
+    }
+  ],
+  "pre_specified_tests": [
+    {
+      "test_name": "Formal operating-adaptation opportunity",
+      "target_rival_pair": "technical monetary control vs macro-financial accommodation",
+      "expected_trace": "A recorded proposal or comparison explaining greater operating flexibility in the transcript or policy record.",
+      "contrary_trace": "The formal record attributes the directive to a different proximate objective without the predicted operational diagnosis.",
+      "source_classes": ["FOMC meeting transcripts", "FOMC formal action records"]
+    },
+    {
+      "test_name": "Directive-and-vote completeness check",
+      "target_rival_pair": "formal operating adaptation vs no formal change",
+      "expected_trace": "A directive and recorded vote reflecting the adopted operating stance in formal action records.",
+      "contrary_trace": "The formal action records contain no such directive or vote.",
+      "source_classes": ["FOMC formal action records"]
+    },
+    {
+      "test_name": "Private-reasoning restraint control",
+      "target_rival_pair": "stated formal rationale vs unspoken or privately communicated rationale",
+      "expected_trace": "Private correspondence or contacts outside this packet.",
+      "contrary_trace": "No contrary trace is inferable from formal-record silence alone.",
+      "source_classes": ["private correspondence", "telephone records", "personal papers"]
+    }
+  ],
+  "proposed_next_steps": [
+    "Acquire only the three declared official PDFs and preserve raw and extracted hashes.",
+    "Query every later numerical-silence proposal against the complete extracted registry and marked transcript gaps.",
+    "Keep private or unspoken rationale qualitative."
+  ],
+  "limitations": [
+    "Codex selection used official catalog metadata, historical knowledge, and a search-result heading from the policy record, but did not directly open or parse the focal PDFs before preregistration.",
+    "Formal-record opportunity does not establish completeness for private motives or off-record persuasion."
+  ]
+}

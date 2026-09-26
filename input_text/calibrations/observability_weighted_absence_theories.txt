@@ -1,0 +1,20 @@
+Use these pre-specified rival mechanisms for the synthetic Norchester case.
+Treat them as theory material, not as evidence.
+
+Rival 1 — New formal delegation. The chair gained temporary operational
+direction because committee members adopted a new delegation during the 14
+March meeting. This mechanism predicts a motion or amendment granting authority,
+a second, a ruling, and a recorded vote in complete minutes governed by a rule
+that enumerates every formal action.
+
+Rival 2 — Private coercive bargain. The chair gained authority because private
+threats or side payments secured acquiescence outside the meeting. This
+mechanism predicts a private communication trace but does not require a formal
+delegation motion. Official minutes and a public operations notice have low
+opportunity to reveal private threats, side payments, or off-record bargaining.
+
+Rival 3 — Automatic continuity authority. The chair exercised authority already
+granted by a standing continuity rule when the intake gauge failed. This
+mechanism predicts a recorded instrument failure, an explicit citation to the
+pre-existing rule, bounded temporary instructions, and preservation of the next
+regular meeting rather than a new grant of power.

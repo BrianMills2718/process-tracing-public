@@ -1,0 +1,33 @@
+{
+  "schema_version": "revolution-ncase-source-packet-correction/v1",
+  "base_specification_sha256": "2851825d9e265a3a58e6e2de31b94a9a1d048ec02eb78919091292e727b80692",
+  "corrected_at": "2026-08-14T03:32:00Z",
+  "failed_source_id": "fr_constitution_1791_perpignan",
+  "failure": "Authentic open_web_retrieval failed before content receipt because mjp.univ-perp.fr presented a TLS chain that the governed client could not verify: SSL CERTIFICATE_VERIFY_FAILED, unable to get local issuer certificate.",
+  "replacement": {
+    "source_id": "fr_constitution_1791_elysee",
+    "case_id": "case_829e1f5a806ecf64cd5d",
+    "need_id": "fr_institutional_phase_transitions",
+    "work_id": "fr_work_constitution_1791",
+    "title": "Constitution of 3 September 1791",
+    "author_or_originator": "French National Constituent Assembly",
+    "publisher": "Élysée, Presidency of the French Republic",
+    "publication_date": "1791-09-03",
+    "language": "French",
+    "source_role": "incumbent_official",
+    "source_genre": "constitutional text reproduced with French National Archives lineage",
+    "source_use": "case_evidence_candidate",
+    "requested_url": "https://www.elysee.fr/la-presidence/la-constitution-du-3-septembre-1791",
+    "discovery_method": "analyst_reviewed_direct_locator",
+    "discovery_query": "site:elysee.fr constitution du 3 septembre 1791",
+    "discovery_result_url": "https://www.elysee.fr/la-presidence/la-constitution-du-3-septembre-1791",
+    "access_and_license": "Public French presidency page with National Archives reference, retained for research citation and exact-source audit.",
+    "translation_lineage": "French constitutional text; no English translation is supplied or independently aligned in this packet.",
+    "expected_trace_production": "Formal location of sovereignty, representative institutions, royal executive power, public force, and abdication conditions in the 1791 settlement.",
+    "known_pre_acquisition_limits": [
+      "A constitutional text establishes enacted institutional design rather than actual obedience or governing capacity.",
+      "The modern state reproduction has not been independently collated against Archives nationales record AE/I/10/1."
+    ]
+  },
+  "rationale": "The replacement preserves the exact underlying constitutional work, case, source need, date, language, and incumbent-official role while moving custody to a retrievable French state page that identifies the archival record. The failed locator remains frozen in the base specification."
+}

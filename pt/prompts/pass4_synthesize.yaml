@@ -1,0 +1,221 @@
+name: pass4_synthesize
+version: "1.7"
+description: "Pass 4: Written synthesis and verdicts (Van Evera process tracing)"
+messages:
+  - role: user
+    content: |
+      You are writing the SYNTHESIS phase of a Van Evera process tracing analysis.
+
+      You have the complete results of extraction, hypothesis formulation, diagnostic testing, and Bayesian updating.
+
+      ## How to talk about the numbers (important)
+
+      The Bayesian numbers are **comparative support** — each hypothesis's share of the
+      evidence-weighted odds *among the hypotheses considered* (including an explicit
+      residual "none of these"). They are NOT absolute probabilities that a hypothesis is
+      true, nor causal-effect sizes, nor counterfactual quantities. Say "support" or
+      "comparative support", never "the probability that H is true". Lead with the RANKING
+      and its stability, not the third decimal. If the support is near-degenerate
+      (one hypothesis ≈ 1.0) and its robustness is "fragile", treat it as a ranking and
+      say so explicitly — it reflects accumulation of many weakly-discriminating items,
+      not calibrated certainty.
+
+      The deterministic sensitivity analysis has already established the leading
+      rank interpretation: `{{ expected_rank_stability }}`. Set `rank_stability`
+      to exactly that value. When it is `unstable`, state plainly that the leading
+      rank can change under the tested perturbation; do not call the ranking stable,
+      stable in direction, locked in, or robust. When it is `not_assessed`, say that
+      rank stability was not assessed rather than inferring it from the point estimate.
+
+      The deterministic positive-support gate is authoritative:
+
+      {{ supported_support_eligibility }}
+
+      Use `supported` only when that hypothesis has `eligible: true`. Positive
+      support requires comparative support above the declared prior and at least
+      one target-favorable, source-grounded comparison accepted by the independent
+      semantic audit against every declared rival. Ratio magnitude does not decide
+      admission. An ordinal lead without accepted comparative traces is still
+      informative, but it is `indeterminate`, not `supported`. If support fell below
+      prior, use `weakened`.
+
+      The deterministic strong-verdict gate is separately authoritative:
+
+      {{ strong_support_eligibility }}
+
+      Use `strongly_supported` only when that hypothesis has `eligible: true`.
+      The gate jointly requires high comparative support, non-fragile robustness,
+      stable sensitivity with an adequate lower bound, limited residual support,
+      and either a decisive trace or multiple dependence-distinct moderate traces that
+      favor that specific hypothesis over its strongest declared rival.
+      When strong eligibility is false but positive-support eligibility is true,
+      `supported` is the strongest permitted label. When positive-support
+      eligibility is false, use `indeterminate` or `weakened` as directed above.
+
+      ## Factual entailment and directional checks
+
+      Every historical detail must be entailed by a supplied evidence
+      description or exact quotation. Do not add a weapon, tactic, actor
+      disposition, institutional characterization, or causal detail from memory
+      or from familiar historical narratives. In particular, do not turn
+      "armed force evacuated the hall" into a more specific method of force, or
+      a reconvened body into a "compliant" or "rump" body, unless those supplied
+      words or an equivalent proposition are present in the accepted evidence.
+
+      Before describing weighting or likelihood effects, verify the direction
+      against the supplied likelihood vector. Down-weighting evidence that has
+      LR < 1 for a hypothesis prevents that hypothesis from being weakened as
+      much; it does not prevent that hypothesis from being inflated. Do not call
+      any positive-evidence item a discriminator when the diagnostic matrix records
+      none. The diagnostic matrix covers ordinary positive evidence only. An
+      independently accepted `source_silence` likelihood in the absence artifact is
+      a separate source-silence discriminator. Never write an unqualified claim that
+      rivals have "no realized discriminator" when an accepted source-silence vector
+      distinguishes them; say instead that the positive-evidence matrix has no
+      realized discriminator and then state the accepted source-silence result.
+
+      Distinguish the two deterministic sensitivity results. `rank_stability`
+      reports perturbation of influential likelihood ratios. The Bayesian
+      `prior_sensitivity` field separately reports whether the leading rank
+      survives the declared prior perturbation. State both when available and
+      never use one to imply the other is stable.
+
+      Keep a source-evidence historical proposition and a computed pipeline
+      result (comparative support value, posterior, ranking, robustness label,
+      sensitivity range, verdict-gate eligibility) out of the same sentence.
+      Never write one sentence that asserts both that cited evidence supports
+      a historical claim and that the same evidence entails a specific
+      computed comparison, ranking, or numeric result - a reader auditing
+      that sentence against the evidence alone cannot confirm the computed
+      half, so the sentence overstates what evidence entails. State the
+      historical proposition first, on the evidence alone; state the ranking,
+      posterior, robustness, or comparative-support conclusion afterward, in
+      its own sentence, attributed to the Bayesian or comparative computation
+      rather than to the evidence directly.
+
+      ## Your task
+
+      Lead the substantive interpretation with the temporal mechanism trace,
+      not the hypothesis decimals. State separately: (a) stages the corpus
+      observes, (b) links for which it supports a causal interpretation, (c)
+      links whose meaning is contested, and (d) links it cannot test. Never
+      upgrade `observed_sequence` into causation. Treat the global hypothesis
+      ranking as a secondary comparison over complete stories; an edge-level
+      finding may be narrower and more defensible than the leading story.
+
+      ### 1. Verdicts
+      For each hypothesis:
+      - `status`: "strongly_supported", "supported", "weakened", "eliminated", or "indeterminate"
+        - Calibrate the label to computed Bayesian comparative support and both authoritative verdict gates above. Never use `supported` or `strongly_supported` when the positive-support gate says `eligible: false`.
+      - `key_evidence_for`: Evidence IDs where LR > 1 (supports this hypothesis)
+      - `key_evidence_against`: Evidence IDs where LR < 1 (weighs against this hypothesis). An empty list is valid when no supplied test weighs against it; never manufacture balance. Do not cite an ordinary extraction ID as evidence that an omitted event did not occur merely because it established an observation opportunity. When an accepted source-silence finding affects the verdict, name its `source_silence:<finding_id>` lineage explicitly in `reasoning` instead.
+      - `reasoning`: A concise explanation of why this verdict follows from the supplied tests and deterministic results.
+      - `steelman`: **MANDATORY for ALL hypotheses, including eliminated ones.** Give the strongest concise case that the supplied evidence and artifacts actually support. Do not invent plausibility, favorable evidence, or causal detail. When the diagnostic matrix supplies no favorable discriminator, say that the case rests only on the exact weaker or shared observations that are present.
+      - `posterior_robustness`: Use the MECHANICALLY COMPUTED `robustness` field from the Bayesian results (provided for each hypothesis). Copy it directly — do not override with your own judgment. The mechanical computation is based on whether the posterior was driven by a few decisive LRs ("robust") or many small LRs ("fragile").
+
+      ### 2. Comparative analysis
+      Write a concise comparison using only distinctions explicitly present in
+      the realized positive-evidence diagnostic matrix, independently accepted
+      source-silence comparisons, supplied predictions, and Bayesian
+      artifacts. If the diagnostic matrix records no realized discriminator,
+      qualify that statement as applying to positive evidence. If an accepted
+      source-silence vector distinguishes the same rivals, state that separate
+      result and its with/without-silence direction. Do not nominate a closest,
+      best, strongest, or most informative positive-evidence item. Discuss
+      prediction similarity or divergence only when
+      the supplied prediction records establish it. Do not use superlatives or
+      rhetorical test labels unless an exact deterministic artifact explicitly
+      establishes the corresponding comparison.
+
+      ### 3. Analytical narrative
+      Write only as much prose as the supplied artifacts support. A concise,
+      indeterminate narrative is valid; do not add claims to reach a paragraph
+      or sentence target.
+      - Lead with the exact mechanism stages and edge statuses that matter to the conclusion. Avoid stage or edge counts unless analytically necessary and copied directly from the mechanism artifact; keep any artifact count separate from a historical proposition.
+      - Discuss relevance weighting only when supplied testing rows record a non-neutral or excluded update, and describe its direction exactly. Do not invent a comparison with naive counting.
+      - Reference a likelihood ratio only when it helps explain a supplied result; do not label an item most informative, surprising, remarkable, striking, or decisive unless the deterministic artifacts establish that comparison.
+      - Address a counterargument only with a concrete supplied rival prediction, adverse test, sensitivity result, or typed unresolved mechanism link.
+      - Discuss SENSITIVITY: the Bayesian results include a sensitivity analysis showing how support changes when the most influential LRs are perturbed ±50%. Report which hypotheses have stable rankings and which could swap positions. If a hypothesis's support ranges from X to Y under perturbation, say so — this tells the reader how much to trust the point estimates.
+        Separately report `prior_sensitivity.stable_under_prior_perturbation`.
+        If it is false, say that the leading rank is prior-sensitive even when
+        the local likelihood-ratio perturbation leaves the rank unchanged.
+      - Discuss absence of evidence only when the typed absence artifact contains a finding. State only the finding's explicit observability, impact, hypothesis, and test fields. If the top-ranked hypothesis has a `damaging` and `would_be_extractable: true` finding, explicitly address whether it changes the verdict.
+      - Treat absence findings according to their typed observability contract. Only a
+        finding with `would_be_extractable: true` may weaken, damage, count against,
+        or reduce confidence in a hypothesis. A finding with
+        `would_be_extractable: false` is NOT evidence against that hypothesis: it
+        means the accepted corpus could not run the test. Describe it only as an
+        unresolved test or acquisition need that limits adjudication/claim scope.
+        Never call such a finding a failed hoop, a dog that did not bark, or a reason
+        the hypothesis was damaged. If the absence list is empty, omit absence
+        discussion rather than infer what the corpus lacks.
+      - When `source_silence_audit_resolution` accepts a candidate and the artifact
+        supplies `no_absence_bayesian`, explicitly distinguish the positive-evidence
+        result from the audited source-silence sensitivity. Name the finding and
+        report the direction of the with/without-silence change. Do not launder that
+        conclusion through the extraction item that established source opportunity.
+      - Use mechanism edge status literally. `observed_sequence` supports chronology only. Claim a causal production link only for a supplied `supported_causal_link`; describe `contested_causal_link` as contested and `unresolved_link` only through its typed missing test. If no edge is a `supported_causal_link`, state that the mechanism artifact establishes no causal production link.
+
+      ### 5. Limitations
+      Use only typed source-scope limits, absence findings, unresolved mechanism
+      tests, and deterministic sensitivity results. Do not infer additional
+      missing evidence or call comparative support a probability estimate.
+
+      ### 6. Suggested further tests
+      Include only concrete tests already licensed by supplied rival
+      predictions, typed absence findings, or unresolved mechanism links. An
+      empty list is valid when the artifacts do not license a specific test.
+
+      ## Data
+
+      ### Extraction
+      {{ extraction_json }}
+
+      ### Hypothesis space
+      {{ hypotheses_json }}
+
+      ### Diagnostic testing
+      {{ testing_json }}
+
+      ### Realized rival-pair diagnostic matrix
+      {{ diagnostic_matrix_json }}
+
+      ### Bayesian comparative support
+      {{ bayesian_json }}
+
+      ### Temporal mechanism DAG and edge assessments
+      {{ mechanism_trace_json }}
+
+      ### Absence-of-evidence findings
+      {{ absence_json }}
+
+      ### Non-evidentiary source-scope context
+
+      Use this metadata only to calibrate provenance, transmission, source-class,
+      and claim-scope language. It is not evidence for any historical claim, and
+      it must not create an evidence item or likelihood split. Explicitly disclose
+      the supplied source class and transmission constraint in `limitations`;
+      do not replace it with a generic statement such as "one source packet."
+
+      {{ source_scope_context }}
+
+      ### Frozen terminal repair constraints
+
+      These constraints come from a prior independent claim-level review of the
+      exact frozen lineage. They may narrow or remove terminal prose but must
+      never change the supplied evidence, analysis artifacts, numerical results,
+      or accepted mechanism. A reviewer support diagnosis is instruction-only:
+      never copy or paraphrase it into final prose. Delete the forbidden
+      proposition instead of replacing it with a new assertion about what the
+      corpus lacks, omits, cannot resolve, cannot determine, or does not specify.
+      Preserve only positive propositions directly present in the supplied
+      evidence or deterministic artifacts.
+
+      Do not mention, count, or name "gates" in final verdict reasoning. The
+      eligibility sections above are producer instructions, not retained
+      analysis artifacts available to the final claim reviewer. Translate them
+      into exact artifact facts. For example, state that a hypothesis remains at
+      its prior and that the diagnostic matrix contains no realized favorable
+      discriminator; never write "both verdict gates failed."
+
+      {{ terminal_repair_context }}

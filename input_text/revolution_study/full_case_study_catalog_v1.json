@@ -1,0 +1,15 @@
+{
+  "schema_version": "revolution-full-case-study-catalog/v1",
+  "studies": [
+    {"case_id":"case_10ab0a304e6c740a3a19","data_uri":"data://revolution_study/v1/full_case_canaries/plan044_full_repair_v23/cases/case_10ab0a304e6c740a3a19/full_case.json","file_sha256":"e06c0b764a7f5130faa0f7d2b90fb5cb7d8fa4fc47ee089caa3dbc77f467dfa2"},
+    {"case_id":"case_0dd48cb9920ee1627483","data_uri":"data://revolution_study/v1/full_case_canaries/plan044_full_repair_v23/cases/case_0dd48cb9920ee1627483/full_case.json","file_sha256":"d07250de2bb6059432895b2b6bf13a8a20218f5268fb0aa2fee450afca30face"},
+    {"case_id":"case_829e1f5a806ecf64cd5d","data_uri":"data://revolution_study/v1/full_case_canaries/plan044_france_hungary_v31/cases/case_829e1f5a806ecf64cd5d/full_case.json","file_sha256":"70b798bb37eb8af207a07ded18e0c4add4ab24430a91323adae413e4893ddbd8"},
+    {"case_id":"case_df5e5dd293f3bf14155c","data_uri":"data://revolution_study/v1/full_case_canaries/plan044_france_hungary_v31/cases/case_df5e5dd293f3bf14155c/full_case.json","file_sha256":"43352fe6f0a2f66f4ddd727004430f8ae5b84b14ab16cc41d0b78ff4a26d6033"},
+    {"case_id":"case_79dc55f30d6425331536","data_uri":"data://revolution_study/v1/full_case_canaries/plan044_remaining_cohort_dispatch_v5/russia_1905_february_1917/cases/case_79dc55f30d6425331536/full_case.json","file_sha256":"fe1418a6860bbf4debf1d8b8ca1162887af172688aa7a7e1dccd63bb18f782c6"},
+    {"case_id":"case_6102c81eae146d4f1bf2","data_uri":"data://revolution_study/v1/full_case_canaries/plan044_remaining_cohort_dispatch_v5/russia_1905_february_1917/cases/case_6102c81eae146d4f1bf2/full_case.json","file_sha256":"e3e4c47c996cc91898df9645576dd2616da9cbe547f545be154365fc5f783d44"},
+    {"case_id":"case_0924a7811344e3cedeeb","data_uri":"data://revolution_study/v1/full_case_canaries/plan044_remaining_cohort_dispatch_v10/east_germany_velvet/cases/case_0924a7811344e3cedeeb/full_case.json","file_sha256":"c8515e419be45bc2ecaf298e8696a307992e70fa1453f9cfbc67baf3094784b2"},
+    {"case_id":"case_414625cdf018aed83266","data_uri":"data://revolution_study/v1/full_case_canaries/plan044_remaining_cohort_dispatch_v10/east_germany_velvet/cases/case_414625cdf018aed83266/full_case.json","file_sha256":"376e56fcd3a8714637e8b1187b4386770cf8356c610bc6b95b64eb857e7b6e13"},
+    {"case_id":"case_c9a372ce5364d2c9f184","data_uri":"data://revolution_study/v1/full_case_canaries/plan044_remaining_cohort_dispatch_v11/iran_may1968/cases/case_c9a372ce5364d2c9f184/full_case.json","file_sha256":"8949196b25334c04246f8dae67f54c9f76987ac740d4a52fbe7b138aec0d0571"},
+    {"case_id":"case_00adb6a1581564863393","data_uri":"data://revolution_study/v1/full_case_canaries/plan044_remaining_cohort_dispatch_v11/iran_may1968/cases/case_00adb6a1581564863393/full_case.json","file_sha256":"b38f04ef3ff8267a14c7cd99b24927244fda011755148483b5249c8a6f1a3ddb"}
+  ]
+}

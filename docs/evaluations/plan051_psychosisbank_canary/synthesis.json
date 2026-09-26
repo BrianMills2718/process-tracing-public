@@ -1,0 +1,53 @@
+{
+  "verdicts": [
+    {
+      "hypothesis_id": "h1",
+      "status": "indeterminate",
+      "key_evidence_for": [
+        "c01_evi_multiple_access_responses",
+        "c01_evi_misuse_vetted_access"
+      ],
+      "key_evidence_against": [],
+      "reasoning": "H1 ranks first with comparative support of 0.288179, above its 0.25 prior, but remains indeterminate because the positive-evidence matrix provides no accepted favorable comparison against h3. Its support is fragile and sensitivity ranges from 0.268777 to 0.308148.",
+      "steelman": "The strongest case is that the corpus links identified privacy, misuse, permission, and administrative burdens to multiple access responses, including vetted access and rejection of a burdensome agreement method. These observations fit project-specific risk and burden deliberation, but they do not establish the PsychosisBank decision sequence.",
+      "posterior_robustness": "fragile"
+    },
+    {
+      "hypothesis_id": "h2",
+      "status": "weakened",
+      "key_evidence_for": [],
+      "key_evidence_against": [
+        "c01_evi_multiple_access_responses",
+        "c01_evi_misuse_vetted_access"
+      ],
+      "reasoning": "H2 ranks fourth with comparative support of 0.214533, below its 0.25 prior. The accepted comparisons favor alternatives to a single binding rule, and the matrix contains no favorable discriminator for h2. Support is fragile and ranges from 0.197927 to 0.231903.",
+      "steelman": "The strongest case is that institutional interpretations of regulations, NIH approval status, IRB requirements, consent, and committee review appear in the corpus and could have constrained feasible access arrangements. The supplied record does not show that an external rule mandated PsychosisBank's outcome.",
+      "posterior_robustness": "fragile"
+    },
+    {
+      "hypothesis_id": "h3",
+      "status": "weakened",
+      "key_evidence_for": [],
+      "key_evidence_against": [],
+      "reasoning": "H3 ranks second with comparative support of 0.248644, marginally below its 0.25 prior. The diagnostic matrix contains no realized favorable discriminator for h3, and its mechanical robustness is unknown. Sensitivity ranges from 0.239428 to 0.257864.",
+      "steelman": "The strongest case is that TalkBank documents a standing graduated-access architecture, authorized-password procedures, and controlled PsychosisBank access. These observations fit routine reproduction, but they do not establish that the routine predated or caused the project-specific choice.",
+      "posterior_robustness": "unknown"
+    }
+  ],
+  "comparative_analysis": "The positive-evidence matrix contains two limited discriminators, both favoring h1 over h2: c01_evi_multiple_access_responses and c01_evi_misuse_vetted_access. It records no realized discriminator for h1 versus h3 or h2 versus h3. The Bayesian ranking is h1, h3, residual, h2, but the leading rank is not stable under the declared prior perturbation.",
+  "analytical_narrative": "The corpus observes a sequence from public barrier commentary and proposed responses, through reported 2023 AdminView funding, to a later documented four-level access architecture and controlled PsychosisBank access with interview, training, consent, clinical-data, and video-related controls. It supports causal links from commentary to barrier identification and from identified barriers to proposed responses. The funding-to-policy connection is unresolved, while funding preceding the documented architecture and the architecture containing the later controls are observed sequences only. Thus, the mechanism supports chronology and some barrier-to-response production, but not a complete causal account of the PsychosisBank selection. Comparative support ranks h1 first at 0.288179, followed by h3 at 0.248644, the residual at 0.248644, and h2 at 0.214533; this ranking is fragile for h1 and h2 and h3's robustness is unknown. Local likelihood perturbation leaves the ranking stable, but prior sensitivity is false: the leading rank does not survive the declared prior perturbation. The source-scope artifact identifies a 2022 secondary-analysis commentary and current primary TalkBank policy and guidance snapshots; their transmission constraint is that the commentary is public design reasoning and the web pages are current policy documents rather than complete contemporaneous decision records.",
+  "rank_stability": "stable",
+  "limitations": [
+    "Source-scope constraint: this synthesis is conditional on the supplied source packet and its provenance, transmission, coverage, and gap metadata. That metadata is non-evidentiary and cannot create evidence items or likelihood splits.",
+    "The source class combines one 2022 secondary-analysis commentary with current primary policy and guidance snapshots retrieved 2026-08-11.",
+    "The commentary is public and normative, while the policy pages are authoritative for the captured snapshot but not full historical change records.",
+    "The observed sequence does not establish the unresolved funding-to-policy causal link.",
+    "Comparative support is not an absolute probability estimate; local sensitivity is stable, but prior sensitivity is not."
+  ],
+  "suggested_further_tests": [
+    "Seek contemporaneous project records or an AdminView change history linking the 2022 responses to the 2023 implementation.",
+    "Compare archived TalkBank policies and earlier or later project records to test persistence of the access routine across differing burdens and rules.",
+    "Examine PsychosisBank IRB approvals, consent forms, governance determinations, and NIH or funder conditions for a binding requirement.",
+    "Seek project correspondence, design tickets, governance minutes, or decision-maker accounts identifying whether controlled access was an inherited default."
+  ]
+}

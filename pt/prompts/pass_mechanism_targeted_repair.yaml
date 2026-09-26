@@ -1,0 +1,105 @@
+name: pass_mechanism_targeted_repair
+version: "1.0"
+description: "Targeted repair of exactly the frozen mechanism defects; every other stage and edge is carried forward by code"
+messages:
+  - role: user
+    content: |
+      An independent source-bounded audit found the defects listed below in a
+      causal mechanism. The defect list is frozen. You are not regenerating the
+      mechanism. Return operations that resolve each listed defect, and nothing
+      else. Code will copy every stage and edge you do not name unchanged, and
+      will reject any operation on an object no defect names.
+
+      Research question:
+      {{ research_question }}
+
+      Base mechanism trace SHA-256:
+      {{ base_mechanism_trace_sha256 }}
+
+      Defect inventory SHA-256:
+      {{ inventory_sha256 }}
+
+      ## Operations
+
+      Each operation lists the `defect_ids` it resolves. Every defect must be
+      resolved by exactly one operation. One operation may resolve several
+      defects on the same object.
+
+      - `stage_revisions`: for a `stage_revision` defect, or a `constraint`
+        defect on an existing stage. Return the complete replacement stage with
+        the same `stage_id`. Stages carry no position number; code keeps the
+        existing order.
+      - `stage_splits`: for a `stage_revision` (or `constraint`) defect whose
+        requirement says the stage combines distinct events that must be
+        separated. Give `stage_id` (the existing stage), `parts` in time order
+        (at least two; the first part keeps the same `stage_id`, later parts
+        get new IDs), and `edges` connecting each consecutive pair of parts
+        exactly once. Code keeps transitions into the stage arriving at the
+        first part and moves transitions out of it to leave from the last part.
+        Use a split instead of a revision whenever the requirement asks to
+        separate, divide or distinguish events; a revision cannot resolve it.
+      - `edge_revisions`: for an `edge_revision` defect, or a `constraint`
+        defect on an existing transition. Return the complete replacement edge
+        with the same `edge_id`, `source_stage_id` and `target_stage_id`. Its
+        status may stay the same or weaken. It must never be stronger than the
+        status the defect's requirement names.
+      - `stage_insertions`: for an `omission` defect on a stage (or a transition
+        omission that needs a new stage). Give the new stage a new `stage_id`,
+        name the stage it follows in time in `insert_after_stage_id` (null if
+        it comes first; when two new stages are consecutive, the second may
+        name the first), and supply the edges that connect it: an
+        incoming edge unless it comes first, and an outgoing edge unless it
+        comes last. When two new stages are consecutive, supply the edge
+        between them once, with the later stage only. Code assigns the
+        position from `insert_after_stage_id`.
+      - `transition_insertions`: for an `omission` defect on a transition. Add
+        one new edge between stages that exist after the repair.
+
+      ## Rules
+
+      1. Use only the supplied evidence descriptions and quotations. Case
+         knowledge from memory and source-scope metadata are not evidence.
+         Cite only evidence IDs that appear in the evidence list below.
+      2. Every factual clause in a stage description or edge reasoning must be
+         entailed by its cited evidence. Implement each defect's requirement;
+         do not copy the audit's diagnosis into publication prose.
+      3. An inserted stage or edge must cite every evidence ID its defect names.
+      4. Every inserted edge, including edges between split parts, must have
+         status `observed_sequence` or `unresolved_link`. A targeted repair records an observed ordering or
+         names a missing link; it cannot introduce a causal claim.
+         `unresolved_link` requires a `missing_test`.
+      5. Edges must point forward in time: the source stage must come before
+         the target stage after insertion. Do not duplicate an existing ordered
+         stage pair. New IDs must not reuse an existing stage or edge ID.
+      6. Do not delete, merge or reorder existing stages, split only through
+         `stage_splits`, and do not
+         change any stage or edge that no defect names.
+      7. Rewrite `established_summary` and `unresolved_summary` so they remain
+         accurate for the repaired mechanism: 2-4 plain sentences each, naming
+         actors and events, never internal stage or edge IDs.
+      8. Every edge you return, revised or inserted, must list at least one
+         hypothesis ID in `hypothesis_ids`, drawn only from the hypotheses
+         below. A revised edge keeps its current `hypothesis_ids` unless its
+         defect requires a change. An inserted edge names the hypotheses whose
+         account of events the ordering bears on. Never return an empty list.
+      9. Copy both SHA-256 values exactly.
+
+      ## Frozen defects
+
+      {{ defects_json }}
+
+      ## Current mechanism (read-only except for the objects the defects name)
+
+      {{ mechanism_trace_json }}
+
+      ## Evidence you may cite
+
+      {{ evidence_json }}
+
+      ## Hypotheses and predictions
+
+      {{ hypotheses_json }}
+
+      ## Non-evidentiary source-scope context
+
+      {{ source_scope_context }}

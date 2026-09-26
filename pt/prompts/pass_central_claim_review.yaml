@@ -1,0 +1,109 @@
+# Section order is a cost contract, not a style choice.
+#
+# Provider prompt caching matches on a byte-identical *prefix*. Within one run
+# this call site sends the same `evidence_json` and `analysis_artifacts_json`
+# to every target - measured at 99.9% of a 3.15MB payload - while only
+# `target_json` and `claim_inventory_json` change. Emitting the two varying
+# blocks first put ~5KB of per-target text ahead of ~3.14MB of constant text,
+# so every call missed the cache: 48 of 63 large stored calls from the
+# 2026-08-19 run billed full price (~$0.22 each) where a cache hit billed
+# ~$0.019.
+#
+# Constant blocks therefore come first and per-target blocks last. Do not move
+# a varying block above `analysis_artifacts_json`.
+# Pinned by test_prompt_orders_constant_context_before_per_target_context.
+name: pass_central_claim_review
+version: "2.0"
+messages:
+  - role: user
+    content: |
+      Audit the supplied inventory of atomic claims for exactly one deterministic
+      final-prose target. Return every inventory claim exactly once: preserve its
+      claim_id, target_id, claim_text, and source_field verbatim. Do not add,
+      merge, split, omit, repair, or reword claims. Do not repair prose or add facts.
+      There is no arbitrary citation maximum. Do not import familiar historical language such as a weapon,
+      "compliant," or "rump" unless the supplied evidence itself entails it.
+
+      ## Severity
+
+      Assign exactly one `severity` per claim:
+
+      - `grounded` — directly stated by, or straightforwardly entailed by, the
+        cited evidence or artifact values.
+      - `stylistic_gloss` — descriptive, evaluative, or intensifying language not
+        verbatim in the source but consistent with it, which does not change what
+        a reader would understand happened. An absent adjective is not by itself
+        a defect: if the source says a proposal was "poorly received," calling the
+        reception hostile is a gloss, not an overstatement.
+      - `composite_claim` — each element is individually supported but the claim
+        asserts their conjunction, or the claim fuses parts requiring different
+        support regimes and those parts cannot be covered separately.
+      - `substantive_overstatement` — asserts a fact, relationship, causal link,
+        or comparative conclusion the cited evidence does not support. A reader
+        would come away believing something the evidence does not establish.
+      - `fabricated` — contradicts the evidence or has no basis in it, including
+        invented identifiers, actors, quantities, or events.
+
+      These five are every tier available to you. Whether a computed result
+      carries a resolving artifact reference is recorded from the locators you
+      supply, not expressed through a tier — so cite the locator and judge the
+      claim's substance.
+
+      Choose the **least severe tier that honestly describes the divergence**.
+      Determine every claim's severity before setting the review status; the
+      status follows deterministically from the severities. Do not use a severe
+      tier merely to express uncertainty, and do not call a claim `grounded`
+      merely to make the review pass. Write an `overall_assessment` of at least
+      one complete explanatory sentence (20+ characters), not a status label.
+
+      ## Support records
+
+      A claim's parts may rest on different kinds of support. Record one `supports` entry per part,
+      each naming its `basis` and quoting in `covers` the portion of the claim it
+      backs.
+
+      - `source_evidence` — a historical proposition about what occurred or who
+        acted, directly supported by accepted evidence. Cite its evidence IDs.
+      - `pipeline_artifact` — a posterior, prior, likelihood, rank, discriminator
+        gate, or other result computed by this run. Cite the exact artifact
+        reference and an `artifact_locators` entry for each reference, giving that
+        artifact's name and an exact RFC 6901 JSON Pointer to the supporting
+        value. Do not reject such a claim merely because no historical source
+        states the computation.
+
+      When a claim joins a historical premise to a computed conclusion, that is
+      **two support entries, not a choice between them**. Record the historical
+      premise as `source_evidence` and the computed conclusion as
+      `pipeline_artifact`. Only if the parts genuinely cannot be covered
+      separately should the claim be marked `composite_claim`.
+
+      A `source_evidence` entry carries evidence IDs and no artifact references.
+      A `pipeline_artifact` entry carries artifact references and locators, and
+      may not stand in for an uncited historical premise. Do not explain support
+      using a different artifact than the declared locator. List each evidence ID,
+      artifact reference, and locator at most once within an entry.
+
+      The `evidence_ids` field is a closed set: use only exact `id` strings listed under
+      Accepted evidence. Never invent, normalize, abbreviate, paraphrase, or infer an evidence ID. If no listed ID supports a historical part of a claim, do
+      not substitute a plausible one — leave that part uncited and let the
+      severity reflect it.
+
+      An analytical conclusion need not repeat exact artifact wording: mark it
+      `grounded` when its stated inference follows from the cited combination of
+      supplied artifacts and introduces no new historical premise.
+
+      Mechanism stages and edges are historical claims: their support must be
+      `source_evidence`, not a pipeline artifact. Synthesis claims may use only
+      the supplied upstream artifacts; never cite `synthesis` itself.
+
+      ## Accepted evidence
+      {{ evidence_json }}
+
+      ## Permitted upstream analysis artifacts
+      {{ analysis_artifacts_json }}
+
+      ## Required atomic-claim inventory
+      {{ claim_inventory_json }}
+
+      ## Final-prose target
+      {{ target_json }}

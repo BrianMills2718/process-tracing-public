@@ -1,0 +1,37 @@
+{
+  "schema_version": "terminal-repair-plan-v1",
+  "directives": [
+    {
+      "target_kind": "stage",
+      "target_id": "stage_s4",
+      "accepted_statement": "The supplied evidence only reports that AdminView was funded in 2023; it does not establish creation, NIH, or FAIR grant funding.",
+      "forbidden_statement": "AdminView creation received NIH FAIR grant funding.",
+      "required_disposition": "Delete the forbidden proposition without replacement. Do not copy, paraphrase, or publish the reviewer diagnosis.",
+      "evidence_ids": [],
+      "prediction_ids": []
+    },
+    {
+      "target_kind": "transition",
+      "target_id": "edge_relationship_e2",
+      "accepted_statement": "The evidence supports barriers and proposed responses, but does not establish that the responses followed the barriers in a temporal or causal sequence.",
+      "forbidden_statement": "barriers were followed by proposed consent and governance responses",
+      "required_disposition": "Narrow the forbidden proposition exactly as the independent review requires; do not add a replacement claim that exceeds its cited support.",
+      "evidence_ids": [
+        "c01_evi_six_barriers_regulatory_public",
+        "c01_evi_multiple_access_responses"
+      ],
+      "prediction_ids": []
+    },
+    {
+      "target_kind": "transition",
+      "target_id": "edge_relationship_e4",
+      "accepted_statement": "The evidence supports funding for formatting and curation, but does not establish that funding preceded the documented access architecture or support the claimed temporal relationship.",
+      "forbidden_statement": "funding preceded the documented access architecture",
+      "required_disposition": "Narrow the forbidden proposition exactly as the independent review requires; do not add a replacement claim that exceeds its cited support.",
+      "evidence_ids": [
+        "c01_evi_curation_support"
+      ],
+      "prediction_ids": []
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "schema_version": "p5-prerun-acquisition-view/v0.1",
+  "status": "experimental_prerun_agenda",
+  "source": {
+    "repository": "qualitative_coding",
+    "revision": "562660a4885f4087de0a511576a08d9663ea1095",
+    "artifacts": [
+      {"path": "public_demo_assets/open_science/grounded_theory_full_corpus.json", "sha256": "538a26465bb91cfe79bb62a2f16b6e0ea8b0017412f8fe1874fef4045ea66e3b"},
+      {"path": "public_demo_assets/open_science/grounded_theory_theory_view.json", "sha256": "63725012c2a184060d55b27e4164b407104d9abd1570fcfe7f04bfacf20628e0"},
+      {"path": "public_demo_assets/open_science/project_state.json.gz", "sha256": "a16375a135dc15bffce81c6bc3c2c3fadf1c0ec1a74ea195c2ebfdc71039c40f"}
+    ]
+  },
+  "proposition": {
+    "proposition_id": "P5",
+    "proposition_version_id": "p5-v1",
+    "authoritative_wording": "Where cleaning, anonymization, repository curation, permissions, priority concerns, criticism, and publication pressure remain individualized, researchers may favor delayed, restricted, or minimum-compliance disclosure even while valuing openness.",
+    "question": "When and through what decision process do individualized disclosure burdens and risks lead researchers toward delayed, restricted, or minimum-compliance disclosure?",
+    "current_evidence_role": "The interviews generate the candidate mechanism, boundaries, rivals, and case-selection needs; they do not independently test P5.",
+    "prohibited_claim": "The Open Science interviews independently confirm P5 or complete a process-tracing test of its mechanism."
+  },
+  "source_fitness": "exploratory_appraisal_supported",
+  "independent_test_supported": false,
+  "process_tracing_execution_supported": false,
+  "rationale": "The same interviews generated P5. They contain two partial retrospective disclosure-decision narratives and one contrast, but lack a contemporaneous, corroborated case record.",
+  "cases": [
+    {
+      "case_id": "a18-required-archive-minimum-compliance",
+      "participant_id": "A18",
+      "label": "Required project archive and minimum-compliance decision",
+      "comparison_role": "partial_pathway_instance",
+      "condition_or_context": "Archiving was required, responsibility was assigned to one researcher, and incomplete materials had accumulated.",
+      "reported_process": "An estimated days or week of curation competed with publication pressure; requirements and support could alter the response.",
+      "reported_outcome": "The participant reports that the burden sometimes tipped the decision toward doing less or minimum-compliance work.",
+      "permitted_use": "Inspect a retrospective account that partially instantiates the burden to deliberation to minimum-compliance pathway.",
+      "evidence": [
+        {
+          "source_unit_id": "segment-c3184943e914d3a9506076b3caf8c2dd",
+          "document_id": "open-science-interview-a18",
+          "document_name": "Open Science interview A18",
+          "speaker": "Interviewee 18",
+          "start_char": 20911,
+          "end_char": 22871,
+          "text": "Maybe, I don't know, less publishing pressure. So sort of, I recently noticed when I got some old data out of the archives, like in the PROJECT, we are not just supposed to, we are required to archive our data. And I'm the person who does that in our project. And when I got the data, my to-do list got longer and longer and I thought, you know, I do have to write an article right now. I'm not going to do it right now, but, so, so it's, it's, it's fixable, but like, you know, just, okay, this experiment is missing like one of the subjects because they were recorded like half a year after everyone else. And I never archived them. Um, so these sorts of things accumulate over time and to really fix that we require sitting down for a day, maybe a week. Really just doing data archiving. And that's very, very a tough sell. You know, it's kind of like that's sort of data janitor stuff. But I'm the only one, I think, who sort of has the overview. To be able to do it, and now I need to figure out okay yeah I need to find the time for that. And yeah so this is really like the. Obligatory open access part. It's not like this would be nice. It's actually required. For the stuff that would be nice, it's also time. If you're about to publish a journal article and you think, hey, wouldn't it be nice if we didn't have just our stimuli as text so that people can check the items, but also upload all of the actual audio and images that we presented, And at that point, it's always like, yeah, sure, it would be nice, but it would also be nice to publish the thing with, I mean, it's more than the bare minimum, but I do catch myself thinking, okay, am I just doing like the bare minimum that's required or can I also go the extra mile? And usually going the extra mile would add a couple of days or weeks and not weeks, plural, but maybe a week. And yeah, that has sometimes sort of tipped the scales in favor of doing less. So yeah, my answer is more time.",
+          "text_sha256": "9de26fb258dfc59e09c5287abb3e0651c389ca2fb43d2d56e7e05196b0770e01"
+        },
+        {
+          "source_unit_id": "segment-df50d4d5a6310aaaee31c7adf8022286",
+          "document_id": "open-science-interview-a18",
+          "document_name": "Open Science interview A18",
+          "speaker": "Interviewee 18",
+          "start_char": 23096,
+          "end_char": 24092,
+          "text": "I can't think of anything right now. I think just that like maybe to sort of round off some of the edges that I've pointed out. Like I started with, yeah, OK, it can be annoying having to do it. And oh, now I need to fix our archives. That would take a while. I like when it's made a requirement, like, for example, in the PROJECT, because you can't then weasel out of it. I like when people say, hey, we want to incentivize open access publications. If you have any choice at all, do open access. Or that we have funds for it to cover the cost of open access publications, stuff like that. I think it's really good. So that we also have the support to actually increase the amount of open science that we can do. And here in CITY, I think it's, we're in a good position with that, at least in linguistics, but it would surprise me if like in, the humanities at large if it was any different. So yeah. So to end on a positive note I like when it's required and I like when there's support for it.",
+          "text_sha256": "cd97ee319eecf7a51a6d43faf6aae42315f4e2ae4e3623004fed5f59e0a6c7ee"
+        }
+      ],
+      "missing_for_process_tracing": ["Timestamped repository or archive history for the named project.", "Contemporaneous correspondence or decision records showing the options considered.", "Corroboration of the final disclosure outcome and competing demands."]
+    },
+    {
+      "case_id": "a23-one-year-osf-delay",
+      "participant_id": "A23",
+      "label": "One-year OSF deposit delay",
+      "comparison_role": "partial_pathway_instance",
+      "condition_or_context": "The participant intended to share through OSF but still had to clean scripts and data and check anonymization.",
+      "reported_process": "Individualized preparation made deposit harder and slower than intended.",
+      "reported_outcome": "The participant reports depositing the data one year after publication.",
+      "permitted_use": "Inspect a bounded retrospective account of intended disclosure, preparation work, delay, and eventual deposit.",
+      "evidence": [
+        {
+          "source_unit_id": "segment-1a04c0a8390558804598dd1684655796",
+          "document_id": "open-science-interview-a23",
+          "document_name": "Open Science interview A23",
+          "speaker": "Interviewee 23",
+          "start_char": 5750,
+          "end_char": 7014,
+          "text": "Okay, so definitely less than what I'd like. That's the main point here. I consider myself as a person that's willing to put everything transparently and open and etc. And at the same time, I was quite disappointed by how much I've done it, I've actually done it. For example, when I published PROJECT in 2022, I said the data was going to be on OSF. I had created the repo and it took me one year to put the data there. So that's kind of terrible, but I mean, the intention was there. But what I mean is, yeah, I have more the intention and sometimes I don't have the, or I don't know, the necessary discipline to actually clean the script and clean the data files and put everything there. Because it's not just putting everything you have. It's also cleaning it for anonymization, making sure there's nothing you don't want. I mean, nothing that is not harmful for yourself, but for others, right? And that really made it more difficult than what I wanted. And so I've also not been published. I mean, I haven't published a lot of empirical studies yet. So this is still something quite new to me in general. But my intention is definitely to share data and scripts of everything I can for the papers I publish. Yeah. Do you want more details in terms of where?",
+          "text_sha256": "c146f7cbbf76ae9b4620d7e31f27e2d12ad5714e7a785a86281ea8608f894f40"
+        }
+      ],
+      "missing_for_process_tracing": ["The repository's timestamped creation and deposit history.", "A decision timeline separating anonymization work from other possible causes of delay.", "Contemporaneous records or a focused follow-up interview about that project."]
+    },
+    {
+      "case_id": "a21-early-sharing-contrast",
+      "participant_id": "A21",
+      "label": "Early sharing despite recognized work and risk",
+      "comparison_role": "contrasting_outcome",
+      "condition_or_context": "The participant recognizes documentation work, criticism, and priority risk and reports no journal requirement to share.",
+      "reported_process": "The participant reports a routine of sharing at submission; the interview does not identify a specific project-level deliberation.",
+      "reported_outcome": "The participant reports routinely sharing data at manuscript submission despite recognized burdens.",
+      "permitted_use": "Challenge any deterministic reading of P5 and ask what routines, support, or dispositions allow disclosure despite recognized burdens.",
+      "evidence": [
+        {
+          "source_unit_id": "segment-9043d15f0b8ede30e3fc993ce4a2ac89",
+          "document_id": "open-science-interview-a21",
+          "document_name": "Open Science interview A21",
+          "speaker": "Interviewee 21",
+          "start_char": 14221,
+          "end_char": 15272,
+          "text": "Yes, possibly, yeah. I think, so I mean, I'm biased. I mainly think of data publication and code publication. And yeah, so I guess for data publication, there's two things. The first one is the one that's always named you don't want anyone else sniffing around in your data, possibly detecting mistakes you made, and even worse, using your data for academic success, whatever. So kind of the piracy slash criticism argument. But the other one, I think if you publish data, for instance, using TROLLing, it's work. It's quite a lot of work. So especially documenting your data and the whole thing goes through a review process with back and forth communication, you know, you have to change this and that, and this isn't a permanent file format and so on. So the second argument is I think that it takes time. And even to prepare a well-structured OSF project for your paper where you have a Wiki and you link stuff and so on, that's also work and you have to update it, de-anonymize it and so on. So it's just, I think that's one important factor. So.",
+          "text_sha256": "eb82dfb142774805d70e6d2138c443bf584712cace4baed22668848e931644dc"
+        },
+        {
+          "source_unit_id": "segment-07cca01624610bc7929b468a6833186e",
+          "document_id": "open-science-interview-a21",
+          "document_name": "Open Science interview A21",
+          "speaker": "Interviewee 21",
+          "start_char": 9172,
+          "end_char": 9602,
+          "text": "No, I think. No, I, maybe from 2018 onwards, I've always shared my data. So that also included my dissertation then. So no, maybe I was a step ahead because I usually already share the data when I submit a manuscript to a journal, but none of the journals had any specific policy that required authors to share their data. I think every time when I was reviewing a paper and I kindly asked for the data, I got it from the authors.",
+          "text_sha256": "514584e35a476e5194313ca3b5fa1b4a9352cffdeb30ad7be28bee1e21ca46ea"
+        }
+      ],
+      "missing_for_process_tracing": ["Evidence that the reported burdens were present in the same specific disclosure decision.", "A bounded project timeline and records of the participant's actual deliberation.", "Information about support, routines, and other conditions that may explain the contrast."]
+    }
+  ],
+  "acquisition_agenda": [
+    {"priority": 1, "title": "Select the case", "requirement": "Name one research project and bound one disclosure decision in time.", "source_opportunities": ["Analyst case declaration", "Project and decision dates"], "analytic_purpose": "Define the within-case outcome before retrieval."},
+    {"priority": 2, "title": "Recover the contemporaneous record", "requirement": "Obtain repository history, project correspondence, governance records, and decision documents.", "source_opportunities": ["Repository event history", "Email or issue history", "Governance and permission records", "Decision notes"], "analytic_purpose": "Reconstruct what happened and when without relying only on retrospective interview accounts."},
+    {"priority": 3, "title": "Interview the specific decision", "requirement": "Conduct a focused interview about the named decision rather than general Open Science attitudes.", "source_opportunities": ["Decision-maker interview", "Collaborator interview"], "analytic_purpose": "Recover the options considered, deliberation, and perceived constraints."},
+    {"priority": 4, "title": "Discriminate among rivals", "requirement": "Seek observations that differ under burden/risk deliberation, external rules, stable preference, and retrospective justification.", "source_opportunities": ["Comparable decisions by the same researcher", "Rule and mandate history", "Contemporaneous explanations"], "analytic_purpose": "Let later process tracing compare P5 with rival explanations."},
+    {"priority": 5, "title": "Keep confirmation evidence independent", "requirement": "Reserve or collect evidence not used to generate P5 before making any independent-confirmation claim.", "source_opportunities": ["New case-specific records", "Independent participant or custodian account"], "analytic_purpose": "Prevent the theory-generating interviews from being presented as an independent test."}
+  ],
+  "rival_explanations": [
+    "The strategy reflects stable researcher preference rather than project-specific deliberation.",
+    "Journal, funder, or repository rules determine the strategy directly.",
+    "The apparent burden is a retrospective justification for a decision made for another reason."
+  ],
+  "analyst_gate": {
+    "status": "analyst_case_selection_required",
+    "required_inputs": ["named_research_project", "decision_time_window"],
+    "retrieval_allowed": false,
+    "process_tracing_inference_allowed": false,
+    "next_state": "reviewed_case_specific_acquisition_request"
+  },
+  "ownership": {
+    "qualitative_coding": "P5, interview evidence, and qualitative appraisal",
+    "process_tracing": "source opportunities, rival discrimination, and later inference",
+    "retrieval": "obtaining candidate sources after analyst review",
+    "workbench": "orchestration and presentation"
+  },
+  "architecture_trigger": "If this vertical proves useful and a second method needs the same orchestration surface, establish the dedicated mixed_methods_workbench before adding that second integration."
+}

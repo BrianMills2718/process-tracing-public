@@ -1,0 +1,131 @@
+{
+  "units": [
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "plan035-execute-high-opportunity-evaluation",
+      "initiative_id": "process-tracing-source-silence-calibration",
+      "goal_id": "exercise-real-archive-numerical-source-silence-admission",
+      "design_revision": "plan035-preregistered-v1",
+      "spec_revision": "plan035-high-opportunity-evaluation@1",
+      "title": "Implement and execute the frozen Plan 035 evaluation",
+      "class": "research",
+      "objective": "Run the current Luna Medium source-silence producer and independent audit on the three accepted Plan 034 formal-record cases with complete controls, custody, recovery, and decision readout.",
+      "profile": "standard",
+      "execution_class": "independently_executable",
+      "claimability": "ready_for_execution",
+      "authorization_mode": "registry_claim",
+      "scope": {
+        "included": [
+          "Focused deterministic runner and tests for the frozen Plan 035 contract",
+          "Authentic sequential Luna Medium execution under one aggregate cap",
+          "Live positive and restraint controls",
+          "Independent review of every admission and non-admission",
+          "Durable partial artifacts, exact resume custody, and deterministic readout"
+        ],
+        "excluded": [
+          "Changes to the source-silence producer, prompt, typed audit schema, cases, or frozen Plan 034 contracts",
+          "Final report publication or terminal prose review",
+          "Population accuracy, historical truth, model comparison, or deployment claims",
+          "Adoption of the provisional decision before fresh independent sign-off"
+        ]
+      },
+      "inputs": [
+        {
+          "kind": "design",
+          "id": "plan035-preregistration",
+          "revision": "commit-to-be-recorded-before-implementation-and-dispatch"
+        },
+        {
+          "kind": "dataset",
+          "id": "plan034-accepted-formal-record-corpora",
+          "revision": "manifest-sha256:76ba7d5bc830f605107595a5bdb1759ca7ddc67a704b3e424f12a2b5b46552c7"
+        }
+      ],
+      "outputs": [
+        "Focused Plan 035 runner and tests",
+        "Immutable execution manifest and per-case results",
+        "Blinded reviews, conditional adjudications, controls, and sensitivity readouts",
+        "Complete shared-client trace and bounded resume ledger",
+        "Provisional decision package for independent sign-off"
+      ],
+      "dependencies": [],
+      "conflict_surfaces": [
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "scripts/run_high_opportunity_source_silence_evaluation.py",
+          "access": "write"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "tests/test_run_high_opportunity_source_silence_evaluation.py",
+          "access": "write"
+        },
+        {
+          "kind": "data",
+          "target": "process_tracing/calibrations/source_silence/plan035_high_opportunity_v*",
+          "access": "exclusive"
+        }
+      ],
+      "acceptance": [
+        {
+          "id": "plan035-ac-frozen-custody",
+          "criterion": "The clean execution commit records the pushed Plan 035 preregistration and rejects any Plan 034 manifest, corpus, source-marker, packet, theory, design, model-policy, or control drift before dispatch.",
+          "evidence_required": [
+            "git_revision",
+            "execution_manifest",
+            "focused_test_output"
+          ],
+          "negative_control": "A one-byte corpus or contract mutation fails before any semantic call."
+        },
+        {
+          "id": "plan035-ac-authentic-complete-run",
+          "criterion": "All three cases and both live semantic controls complete under the shared Luna Medium cap with complete observed traces and immutable per-stage artifacts.",
+          "evidence_required": [
+            "observed_run",
+            "trace_summary",
+            "case_results",
+            "control_results"
+          ]
+        },
+        {
+          "id": "plan035-ac-independent-unit-coverage",
+          "criterion": "Every numerical admission and qualitative non-admission has the frozen independent review coverage, exact registry custody, and any required final adjudication.",
+          "evidence_required": [
+            "review_inventory",
+            "adjudication_inventory",
+            "deterministic_reproduction"
+          ],
+          "negative_control": "A missing, duplicate, leaked, malformed, or stale unit fails readout construction."
+        },
+        {
+          "id": "plan035-ac-decision-signoff",
+          "criterion": "A fresh execution-based verifier accepts or rejects the provisional decision and explicitly limits transfer beyond the purposive three-case population.",
+          "evidence_required": [
+            "eval_decision_signoff",
+            "artifact_hashes",
+            "decision_replay"
+          ]
+        }
+      ],
+      "readiness": {
+        "status": "ready",
+        "required_approval_types": [],
+        "approvals": [],
+        "failed_guards": []
+      },
+      "claim_policy": {
+        "eligibility_rule": "One active registry claimant may implement and execute only the frozen Plan 035 contract after the preregistration commit is pushed.",
+        "lease_policy": "renewable",
+        "lease_duration_minutes": 720,
+        "max_active_per_claimant": 1
+      },
+      "status": "ready",
+      "record_version": 1,
+      "created_at": "2026-08-07T00:00:00Z",
+      "updated_at": "2026-08-07T00:00:00Z"
+    }
+  ]
+}

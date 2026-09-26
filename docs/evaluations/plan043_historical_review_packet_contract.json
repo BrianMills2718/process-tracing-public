@@ -1,0 +1,48 @@
+{
+  "schema_version": "plan043-historical-review-packet-contract-v1",
+  "stage": "pre-exposure build adequacy",
+  "claim": "A first-pass blinded historical review packet can be constructed only when the frozen question/rival design, contextual evidence, ten-field source criticism, admitted/rejected/nondiagnostic universe, search protocol, ancestry graph, dependence partition, claim limits, and receipt are retained without revealing system identity or judgment.",
+  "decision": "Admit a case to reviewer assignment or require lineage-preserving repair/replacement.",
+  "unit_of_analysis": "one case-level first-pass blinded review packet",
+  "population": "the twelve frozen Plan 043 historical candidates",
+  "baseline": "the frozen source artifact and hash-linked upstream lineage; missing fields are not inferred",
+  "minimum_useful_quality": "all typed custody validators pass before reviewer exposure",
+  "decision_rule": {
+    "continue": "The exact packet validates and receives a hash-bound eligibility record.",
+    "revise": "A required surface exists upstream and can be assembled deterministically without loss.",
+    "replace": "A required surface was never retained and requires new acquisition or evaluation exposure."
+  },
+  "nonclaims": [
+    "Structural validity does not establish historical truth or source adequacy.",
+    "A complete packet does not validate automated likelihood magnitudes.",
+    "The synthetic positive control is not evidence of real-case representativeness."
+  ],
+  "system_under_test": {
+    "contract": "pt.historical_review_packet.BlindedHistoricalReviewPacket",
+    "provider_fields_allowed": false,
+    "system_judgment_allowed_in_first_pass": false,
+    "prior_reviewer_judgments_allowed": false
+  },
+  "controls": {
+    "positive": "A synthetic committee packet containing all custody surfaces must validate.",
+    "negative": ["remove source criticism", "remove the candidate universe", "remove the ancestry graph", "remove dependence clusters"],
+    "corruption": [
+      "remove the nondiagnostic candidate class",
+      "mutate a candidate after the universe hash is frozen",
+      "hide rejected-candidate ancestry",
+      "detach an exact quote from its context window",
+      "assign admitted evidence to an unknown dependence cluster",
+      "reveal provider, model, system judgment, or prior reviewer judgment"
+    ]
+  },
+  "invalid_run_conditions": [
+    "artifact or candidate-universe hash drift",
+    "unknown rival, prediction, candidate, evidence, span, source, or author reference",
+    "candidate source without complete criticism",
+    "admitted evidence not exactly matching admitted candidates",
+    "candidate ancestry path missing",
+    "dependence clusters do not partition admitted evidence exactly once"
+  ],
+  "reproduction": "python -m pytest -q tests/test_historical_review_packet.py tests/test_plan043_historical_packet_eligibility.py tests/test_plan043_historical_design.py",
+  "handoff": "Only packets passing this contract may proceed to reviewer recruitment and blinded historical adjudication; the completed empirical readout still requires independent execution-based signoff."
+}

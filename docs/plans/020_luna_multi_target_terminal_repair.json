@@ -1,0 +1,54 @@
+{
+  "schema_version": "terminal-repair-plan-v1",
+  "directives": [
+    {
+      "target_kind": "stage",
+      "target_id": "s8",
+      "accepted_statement": "The corpus separately records the deputy roundup, a later proposal, and the decree abolishing the Directory and installing provisional consuls.",
+      "forbidden_statement": "After deputies were rounded up, a reduced session abolished the Directory.",
+      "required_disposition": "Represent the roundup, later proposal, and decree as distinct observed moments; do not attribute the decree itself to a reduced session unless the accepted evidence directly does so."
+    },
+    {
+      "target_kind": "stage",
+      "target_id": "s11",
+      "accepted_statement": "The corpus records disappointing plebiscite returns that Lucien effectively doubled, followed by later consolidation evidence.",
+      "forbidden_statement": "The regime achieved plebiscitary validation.",
+      "required_disposition": "Describe the reported returns and manipulation without calling them validation; keep any later consolidation claim tied to its own accepted evidence."
+    },
+    {
+      "target_kind": "transition",
+      "target_id": "e2",
+      "accepted_statement": "The corpus directly reports that Bonaparte reshaped the project in a more personalist direction.",
+      "forbidden_statement": "Whether Bonaparte converted the project is unresolved.",
+      "required_disposition": "Treat the reported conversion as observed; place only the continuity of civilian control, if still relevant, in an unresolved link or concrete missing test."
+    },
+    {
+      "target_kind": "transition",
+      "target_id": "e4",
+      "accepted_statement": "The corpus separately observes the cited endpoint events around Directory resignation and the later legislative transfer and military command.",
+      "forbidden_statement": "The sequence is observed without identifying the supported sequence.",
+      "required_disposition": "Name and cite the exact observed endpoints and order, or mark the link unresolved; never assert an unspecified observed sequence without evidence IDs."
+    },
+    {
+      "target_kind": "transition",
+      "target_id": "e11",
+      "accepted_statement": "The corpus records pre-coup planning and Bonaparte's later reshaping of the project.",
+      "forbidden_statement": "The corpus does not test continuity of civilian control or Bonapartist conversion.",
+      "required_disposition": "Keep any desired future test about civilian-control continuity in missing_test only; do not describe Bonapartist conversion as untested because the accepted evidence reports it."
+    },
+    {
+      "target_kind": "synthesis",
+      "target_id": "verdict_h3",
+      "accepted_statement": "The accepted evidence records pre-coup revision planning and later constitutional design.",
+      "forbidden_statement": "Those projects were not reducible to institutional breakdown.",
+      "required_disposition": "Report the observed planning and design without inferring that they are incompatible with or irreducible to the rival institutional-breakdown explanation."
+    },
+    {
+      "target_kind": "synthesis",
+      "target_id": "comparative",
+      "accepted_statement": "The Bayesian artifact records substantial residual comparative support, and the accepted diagnostic artifacts record the realized discriminators and verdict inputs.",
+      "forbidden_statement": "No hypothesis passes the positive-support gate when that gate is not a supplied review artifact.",
+      "required_disposition": "State only the supplied comparative-support values, diagnostic findings, and calibrated verdict labels; do not name an unavailable positive-support gate result."
+    }
+  ]
+}

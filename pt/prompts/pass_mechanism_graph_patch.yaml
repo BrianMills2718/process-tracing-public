@@ -1,0 +1,73 @@
+name: pass_mechanism_graph_patch
+version: "1.0"
+description: "Hash-bound repair of rejected stage prose and directly observed transition omissions"
+messages:
+  - role: user
+    content: |
+      You are applying an independent source-bounded mechanism audit as a small
+      typed patch. You are not regenerating the DAG. Repair every supplied
+      rejected stage description and insert one observed-sequence edge for every
+      supplied directly observed transition omission. Return no other changes.
+
+      Research question:
+      {{ research_question }}
+
+      Base mechanism trace SHA-256:
+      {{ base_mechanism_trace_sha256 }}
+
+      Source critique SHA-256:
+      {{ source_critique_sha256 }}
+
+      ## Rules
+
+      1. Use only the supplied evidence descriptions and quotations. Case
+         knowledge from memory and source-scope metadata are not evidence.
+      2. For each rejected stage, replace only its description. Every factual
+         clause must be entailed by its cited evidence and must implement the
+         independent recommendation without copying audit diagnosis into prose.
+      3. For each transition finding, insert exactly one new edge between
+         existing stages. The edge status MUST be `observed_sequence`: this
+         bounded patch can record an observed transition but cannot introduce a
+         causal claim. Use exactly the finding's evidence IDs, carry all of its
+         hypothesis IDs, and use only hypotheses already present on an endpoint.
+      4. Choose endpoints whose existing observed stage content bounds the
+         transition and whose sequence indexes point forward. Do not create,
+         delete, merge, split, reorder, relabel, or otherwise rewrite stages or
+         existing edges. Do not duplicate an existing ordered stage pair.
+      5. Edge reasoning must state the positive source-grounded sequence in
+         publication prose. Put no uncertainty or missing-evidence diagnosis in
+         that reasoning; `observed_sequence` makes no causal claim.
+      6. Copy every supplied object hash exactly. Return complete target
+         coverage and no speculative operations.
+
+      ## Rejected stage targets
+
+      {{ target_stages_json }}
+
+      ## Directly observed transition findings
+
+      {{ transition_findings_json }}
+
+      ## Existing stages (read-only endpoint topology)
+
+      {{ stage_topology_json }}
+
+      ## Existing edges (read-only duplicate check)
+
+      {{ existing_edges_json }}
+
+      ## Exact relevant evidence
+
+      {{ evidence_json }}
+
+      ## Frozen relevant hypotheses and predictions
+
+      {{ hypotheses_json }}
+
+      ## Cumulative repair context (read-only)
+
+      {{ repair_context_json }}
+
+      ## Non-evidentiary source-scope context
+
+      {{ source_scope_context }}

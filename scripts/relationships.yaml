@@ -1,0 +1,114 @@
+# Minimal governed-repo relationships graph scaffold.
+
+required_reading:
+  defaults:
+    - AGENTS.md
+    - docs/START_HERE.md
+
+governance: []
+couplings:
+  - sources:
+      - pt/bounded_mechanism_audit.py
+      - pt/pass_mechanism_repair_verify.py
+    docs:
+      - docs/START_HERE.md
+      - docs/CURRENT_STATUS.md
+      - docs/ARCHITECTURE.md
+      - docs/plans/046_bounded_mechanism_audit_convergence.md
+    description: >-
+      Plan 046 owns the finite mechanism-audit path: one discovery audit, a
+      frozen defect inventory, at most one repair, and closed-world
+      verification. These active documents state whether that path is opt-in or
+      default, its compatibility boundary, and the observed Romania convergence
+      evidence. Changing the bounded orchestration/verifier without updating
+      those claims makes fresh-agent orientation and architecture stale.
+
+  - sources:
+      - pt/bayesian.py
+    docs:
+      - docs/ARCHITECTURE.md
+      - docs/METHODOLOGY.md
+      - docs/BUILDPLAN_pragmatic_process_tracing.md
+    description: >-
+      pt/bayesian.py is the deterministic log-space Bayesian update (softmax
+      over log-prior + sum of log-LRs, dependence pooling, sensitivity
+      analysis). docs/ARCHITECTURE.md documents its BayesianResult contract
+      and sequence/class diagrams, docs/METHODOLOGY.md documents it as the
+      one deductive (non-LLM) stage, and BUILDPLAN names it as the file for
+      the coherent-update and dependence-pooling slices. A change to the
+      update math, dependence pooling, or sensitivity behavior here makes
+      those documented claims stale.
+
+  - sources:
+      - pt/export.py
+    docs:
+      - docs/ARTIFACTS.md
+      - docs/VALIDATION.md
+      - docs/INITIATIVE_ROADMAP.md
+    description: >-
+      pt/export.py produces the versioned pt_export_v2 workbench-facing
+      projection (the one contract external consumers may rely on instead of
+      parsing internal result.json). docs/ARTIFACTS.md documents the export
+      artifact and how to generate/verify it, docs/VALIDATION.md records the
+      exact export command and artifact hash, and docs/INITIATIVE_ROADMAP.md
+      (O4/R18) names pt/export.py as the estimand-preserving cross-method
+      seam. Changing the export projection without updating these makes the
+      documented public contract wrong.
+
+  - sources:
+      - pt/cli.py
+    docs:
+      - AGENTS.md
+    description: >-
+      pt/cli.py defines every `make run` / `python -m pt` CLI flag (--model,
+      --extraction-model, --theories, --research-question, --source-packet,
+      --review, --partition-repair-attempts, --priors, --inference-design,
+      --reasoning-effort, etc). AGENTS.md's "Running the Pipeline" section
+      documents that exact flag list as the operator-facing contract. Adding,
+      renaming, or removing a CLI flag without updating AGENTS.md leaves
+      agents and operators reading a wrong interface.
+
+  - sources:
+      - pt/schemas.py
+    docs:
+      - docs/ontology.md
+    description: >-
+      pt/schemas.py is the Pydantic definition of every analytic object in
+      the pipeline. docs/ontology.md is the reading contract that names each
+      object (Evidence, Hypothesis, Prediction, EvidenceLikelihood,
+      EvidenceCluster, HypothesisPosterior, HypothesisVerdict, ...) against
+      its exact code contract and explains the inference semantics those
+      fields carry. A schema field added, renamed, or reinterpreted here
+      without an ontology update creates a silent mismatch between the code
+      contract and the documented meaning analysts rely on.
+
+  - sources:
+      - scripts/check_doc_coupling.py
+    docs:
+      - docs/meta-patterns/10_doc-code-coupling.md
+    description: >-
+      check_doc_coupling.py is the enforcement implementation for the
+      doc-code coupling pattern; docs/meta-patterns/10_doc-code-coupling.md
+      is that pattern's own design writeup (problem, config format, strict
+      vs. soft enforcement, escape hatch). A change to how the checker
+      resolves couplings, matches patterns, or enforces strict/soft mode
+      makes the pattern doc's description of its own mechanism wrong.
+architecture: []
+adrs: {}
+
+# Optional scoped file coverage policy.
+# - managed: files under managed include that are NOT explicitly registered
+#   in governance/couplings/architecture will trigger policy actions.
+# - unmanaged: files outside managed scope.
+#
+# Set managed.mode: hard-fail to require an explicit registration for every
+# managed file before edits are allowed. Set managed.mode: warn to log soft warnings
+# instead. Keep generated/large directories out of scope with managed.exclude.
+#
+# file_scope:
+#   managed:
+#     include: ["**"]
+#     exclude: [".venv/**", ".claude/**", "generated/**"]
+#     mode: warn
+#   unmanaged:
+#     mode: ignore

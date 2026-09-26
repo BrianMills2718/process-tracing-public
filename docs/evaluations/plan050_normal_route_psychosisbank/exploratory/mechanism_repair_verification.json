@@ -1,0 +1,55 @@
+{
+  "schema_version": "mechanism-repair-verification-v1",
+  "inventory_sha256": "b913a40b1ec4f9f3f9fcf9fa7212f16e3d5256b066663f63c22a6d2b27f08494",
+  "repaired_mechanism_trace_sha256": "35441890dd99585f065bc66bf8c12d0042bb4ec79d4de9a888a8b687edac4642",
+  "defect_judgments": [
+    {
+      "defect_id": "md_9fd75dfcc22e63e15597615a",
+      "disposition": "resolved",
+      "satisfied_by_stage_ids": [
+        "s1"
+      ],
+      "satisfied_by_edge_ids": [],
+      "reasoning": "s1 retains barrier identification and resistance while limiting the claim to at least six barriers; both cited evidence items remain."
+    },
+    {
+      "defect_id": "md_72674b6afa6a8f66c371a314",
+      "disposition": "resolved",
+      "satisfied_by_stage_ids": [
+        "s5"
+      ],
+      "satisfied_by_edge_ids": [
+        "e5"
+      ],
+      "reasoning": "s5 adds the dated 2023 AdminView infrastructure with the required evidence; e5 explicitly preserves unresolved chronology rather than assuming precedence or causation."
+    }
+  ],
+  "protected_stage_judgments": [
+    {
+      "source_stage_id": "s2",
+      "disposition": "preserved",
+      "preserved_by_stage_ids": [
+        "s2"
+      ],
+      "reasoning": "The stage proposition, safeguards, evidence, and predictions are retained explicitly."
+    },
+    {
+      "source_stage_id": "s3",
+      "disposition": "preserved",
+      "preserved_by_stage_ids": [
+        "s3"
+      ],
+      "reasoning": "The nonuse of the pre-access agreement method and its burden and NIH rationale remain explicitly represented and grounded."
+    },
+    {
+      "source_stage_id": "s4",
+      "disposition": "preserved",
+      "preserved_by_stage_ids": [
+        "s4"
+      ],
+      "reasoning": "PsychosisBank controlled access, special interview, and CITI training remain explicitly represented with the cited evidence."
+    }
+  ],
+  "status": "accepted",
+  "overall_assessment": "accepted: all frozen defects are resolved and all protected stages are preserved"
+}

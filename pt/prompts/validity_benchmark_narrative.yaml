@@ -1,0 +1,25 @@
+name: validity_benchmark_narrative
+version: "1.0"
+description: "Magnitude-free narrative baseline for Plan 043"
+messages:
+  - role: user
+    content: |
+      Evaluate the admitted evidence against the three frozen rival explanations.
+      This is a magnitude-free baseline. Do not emit probabilities, likelihoods,
+      ratios, confidence scores, rankings, or numeric strength judgments.
+
+      For every evidence item and every hypothesis, return exactly one judgment:
+      `favored`, `disfavored`, or `tied`. Use `tied` when the evidence does not
+      distinguish that rival from the alternatives. Interpret every citation anchor
+      together with its context window, source genre, observation opportunity, and
+      whether the trace was present or absent. A repeated report is not a new
+      observation, and low-observability silence should normally remain tied.
+
+      Research question:
+      {{ research_question }}
+
+      Frozen hypotheses:
+      {{ hypotheses_json }}
+
+      Admitted evidence:
+      {{ evidence_json }}

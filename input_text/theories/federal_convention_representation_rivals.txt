@@ -1,0 +1,27 @@
+Use these pre-specified frameworks to formulate rival explanations of why the
+Federal Convention adopted equal state representation in the Senate in July
+1787 despite opposition from delegates favoring proportional representation.
+Treat them as theory lenses, not as source facts. Explanations may interact;
+formulate rivals around the primary proximate mechanism that moved the vote.
+
+Framework 1: Credible small-state resistance and exit threat.
+Institutional minorities obtain a veto-protecting concession when their refusal
+to join, threat to seek another confederation, or capacity to block ratification
+makes a majoritarian design infeasible. This predicts persistent small-state
+coordination, explicit refusal or exit language, and large-state concessions
+made to preserve participation.
+
+Framework 2: Committee brokerage and package bargain.
+A deadlock is resolved by a brokered package that links concessions across
+institutions or issue areas. This predicts a committee-generated proposal,
+reciprocal concessions such as proportional lower-house representation and
+money-bill privileges alongside Senate equality, and delegates supporting the
+package as accommodation rather than first preference.
+
+Framework 3: Large-state coalition fragmentation and Union preservation.
+The proportional coalition loses because pivotal delegates prioritize a viable
+Union over continued distributive conflict or cease to support a unified
+large-state position. This predicts abstention, absence, cross-bloc movement,
+or explicit Union-preservation reasoning at the decisive stage, even without a
+new credible threat or fully reciprocal bargain.
+

@@ -1,0 +1,117 @@
+{
+  "schema_version": "control002-ladder-metrics/v1",
+  "trace_scope": "plan049-canary-cia-doc57-r3",
+  "run_dir": "/home/brian/projects/data/process_tracing/plan049-canary-cia-doc57-r3-20260924",
+  "documents": 1,
+  "explicit_budget_usd": 1.0,
+  "models": [
+    "openrouter/openai/gpt-5.6-luna"
+  ],
+  "total_calls": 10,
+  "failed_calls": 0,
+  "calls_per_document": 10.0,
+  "total_cost_usd": 0.04884355,
+  "cost_per_document_usd": 0.04884355,
+  "prompt_tokens_total": 100537,
+  "completion_tokens_total": 19759,
+  "by_task": {
+    "process_tracing.extract_inventory": {
+      "calls": 2,
+      "errors": 0,
+      "prompt_tokens": 10437,
+      "completion_tokens": 8067,
+      "cost_usd": 0.012289350000000001,
+      "max_prompt_tokens_observed": 5579,
+      "max_prompt_chars_observed": 19988,
+      "prompt_ceiling_tokens": 32000,
+      "max_prompt_ceiling_fraction": 0.17434375
+    },
+    "process_tracing.extract_structure": {
+      "calls": 1,
+      "errors": 0,
+      "prompt_tokens": 9004,
+      "completion_tokens": 1690,
+      "cost_usd": 0.00427885,
+      "max_prompt_tokens_observed": 9004,
+      "max_prompt_chars_observed": 31061,
+      "prompt_ceiling_tokens": 150000,
+      "max_prompt_ceiling_fraction": 0.060026666666666666
+    },
+    "process_tracing.extract_edges": {
+      "calls": 1,
+      "errors": 0,
+      "prompt_tokens": 6824,
+      "completion_tokens": 2444,
+      "cost_usd": 0.00463865,
+      "max_prompt_tokens_observed": 6824,
+      "max_prompt_chars_observed": 22035,
+      "prompt_ceiling_tokens": 60000,
+      "max_prompt_ceiling_fraction": 0.11373333333333334
+    },
+    "process_tracing.hypothesize": {
+      "calls": 1,
+      "errors": 0,
+      "prompt_tokens": 7234,
+      "completion_tokens": 1528,
+      "cost_usd": 0.00364195,
+      "max_prompt_tokens_observed": 7234,
+      "max_prompt_chars_observed": 30696,
+      "prompt_ceiling_tokens": 200000,
+      "max_prompt_ceiling_fraction": 0.03617
+    },
+    "process_tracing.partition": {
+      "calls": 3,
+      "errors": 0,
+      "prompt_tokens": 12966,
+      "completion_tokens": 3623,
+      "cost_usd": 0.00758865,
+      "max_prompt_tokens_observed": 4481,
+      "max_prompt_chars_observed": 17214,
+      "prompt_ceiling_tokens": 200000,
+      "max_prompt_ceiling_fraction": 0.022405
+    },
+    "process_tracing.partition_repair": {
+      "calls": 2,
+      "errors": 0,
+      "prompt_tokens": 54072,
+      "completion_tokens": 2407,
+      "cost_usd": 0.0164061,
+      "max_prompt_tokens_observed": 27134,
+      "max_prompt_chars_observed": 110793,
+      "prompt_ceiling_tokens": 200000,
+      "max_prompt_ceiling_fraction": 0.13567
+    }
+  },
+  "forecast_reservations": {
+    "count": 10,
+    "reserved_usd_total": 1.875,
+    "settled_usd_total": 0.048848,
+    "unsafe": [],
+    "statuses": [
+      "settled"
+    ]
+  },
+  "extraction": {
+    "result_json_present": false,
+    "checkpoint_inventories": 2,
+    "retained_grounded_items": 39,
+    "excluded_grounded_items": 0,
+    "anchor_exclusion_rate": 0.0
+  },
+  "edge_prompt_tokens": 6824,
+  "thresholds": {
+    "max_anchor_exclusion_rate": 0.2,
+    "max_prompt_ceiling_fraction": 0.5,
+    "max_per_document_growth": 2.0
+  },
+  "gates": {
+    "result_json_written": false,
+    "luna_only_no_fallback": true,
+    "zero_anchor_repair_calls": true,
+    "anchor_exclusion_rate_within_threshold": true,
+    "prompts_below_half_ceiling": true,
+    "forecast_never_below_actual": true,
+    "within_explicit_budget": true
+  },
+  "passed": false
+}

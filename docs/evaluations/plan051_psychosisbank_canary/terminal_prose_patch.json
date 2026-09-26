@@ -1,0 +1,26 @@
+{
+  "schema_version": "terminal-prose-patch-v1",
+  "base_mechanism_trace_sha256": "395d3db63e9bc4cbdacb0073fffe25d2e4058fbcff3bead1c59c8efc4ca0d9d0",
+  "base_synthesis_sha256": "12b360d54b3b4feeb8b7f88e89a9f01529c2e740aaf11be560f818f358c58d48",
+  "source_repair_plan_sha256": "506c4a66c571180c59479b47f4f5015aa77342aeab1362b68747d043f1bdb3f6",
+  "operations": [
+    {
+      "target_kind": "stage",
+      "target_id": "stage_s4",
+      "source_field": "mechanism_established",
+      "replacement_text": "Funding was reported in 2023."
+    },
+    {
+      "target_kind": "transition",
+      "target_id": "edge_relationship_e2",
+      "source_field": "mechanism_unresolved",
+      "replacement_text": "Barriers and proposed consent and governance responses were documented."
+    },
+    {
+      "target_kind": "transition",
+      "target_id": "edge_relationship_e4",
+      "source_field": "mechanism_unresolved",
+      "replacement_text": "Funding supported formatting and curation."
+    }
+  ]
+}

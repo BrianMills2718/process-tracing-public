@@ -1,0 +1,123 @@
+version: 1
+project: process_tracing
+
+# The wiki is an orientation/review projection, not a second roadmap. Keep the
+# current authority path first; detailed plan chronology stays in Git and plan
+# files unless a plan is directly relevant to the current boundary.
+publish:
+  - path: docs/START_HERE.md
+    type: ProjectHome
+    title: Start Here — Process Tracing
+    tags: [current, orientation, process-tracing, agent]
+
+  - path: docs/GOAL.md
+    type: CurrentGoal
+    title: Current Goal — Reliable SOTA+ Process-Tracing Automation
+    tags: [current, goal, process-tracing, automation]
+
+  - path: docs/CURRENT_STATUS.md
+    type: CurrentStatus
+    title: Process Tracing Current Status
+    tags: [current, status, evidence, process-tracing]
+
+  - path: docs/INITIATIVE_ROADMAP.md
+    type: InitiativeRoadmap
+    title: Process Tracing Initiative Roadmap
+    tags: [current, roadmap, validation, process-tracing]
+
+  - path: docs/ARCHITECTURE.md
+    type: Architecture
+    title: Process Tracing Architecture
+    tags: [architecture, process-tracing, contracts, provenance]
+
+  - path: docs/METHODOLOGY.md
+    type: Methodology
+    title: Process Tracing Methodology
+    tags: [methodology, process-tracing, causal-inference]
+
+  - path: docs/VALIDATION.md
+    type: Validation
+    title: Process Tracing Validation
+    tags: [validation, evidence, process-tracing]
+
+  - path: docs/CONCERNS.md
+    type: ConcernRegister
+    title: Process Tracing Concern Register
+    tags: [concerns, risk, validation, process-tracing]
+
+  - path: docs/plans/046_bounded_mechanism_audit_convergence.md
+    type: ProjectPlan
+    title: Plan 046 — Bounded Mechanism Audit Convergence
+    tags: [current-evidence, mechanism, audit, convergence]
+
+  - path: docs/SOTA_PLUS_TARGET_ARCHITECTURE.md
+    type: TargetArchitecture
+    title: Process Tracing SOTA+ Target Architecture
+    tags: [architecture, methodology, sota, future]
+
+  - path: docs/research/PROCESS_TRACING_SOTA_REVIEW_2026.md
+    type: ResearchSynthesis
+    title: Process Tracing SOTA Review 2026
+    tags: [research, methodology, sota, process-tracing]
+
+  - path: docs/WHITEPAPER_optimal_automated_process_tracing.md
+    type: Whitepaper
+    title: Optimal Automated Process Tracing
+    tags: [research, methodology, automation, process-tracing]
+
+  - path: docs/OUTPUT_QUALITY_RUBRIC.md
+    type: QualityRubric
+    title: Process Tracing Output Quality Rubric
+    tags: [validation, audit, process-tracing]
+
+  - path: docs/REVIEWER_WALKTHROUGH.md
+    type: ReviewerGuide
+    title: Process Tracing Reviewer Walkthrough
+    tags: [review, evidence, process-tracing]
+
+  - path: docs/portfolio/FRENCH_DIRECTORY_COLLAPSE_CASE_BUNDLE.md
+    type: PortfolioEvidence
+    title: French Directory Case Bundle
+    tags: [portfolio, process-tracing, analyst-methods, evidence]
+
+  - path: docs/ARTIFACTS.md
+    type: ArtifactRegister
+    title: Process Tracing Artifact Register
+    tags: [artifacts, evidence, process-tracing]
+
+  - path: docs/ontology.md
+    type: Ontology
+    title: Process Tracing Ontology
+    tags: [ontology, process-tracing, analytic-objects]
+
+  - path: PROJECT.md
+    type: ProjectDossier
+    title: Process Tracing Project Dossier
+    tags: [dossier, process-tracing, automation]
+
+  - path: README.md
+    type: ProjectOverview
+    title: Automated Process Tracing Overview
+    tags: [overview, process-tracing, engineering]
+
+  - path: docs/adr/0001_process_tracing_methodology_spine.md
+    type: ADR
+    title: Process Tracing Methodology Spine ADR
+    tags: [adr, methodology, governance]
+
+exclude:
+  - docs/CLAUDE.md
+  - docs/plans/CLAUDE.md
+  - docs/plans/AGENTS.md
+  - hooks/**
+  - .pytest_cache/**
+  - docs/meta-patterns/**
+  - docs/development/**
+  - docs/evaluations/**
+  - docs/progress/**
+  - docs/archive/**
+  - docs/debug/**
+  - docs/testing/**
+  - docs/validation/**
+  - docs/phases/**
+  - docs/guides/**

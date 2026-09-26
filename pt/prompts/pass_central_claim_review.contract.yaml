@@ -1,0 +1,72 @@
+# Context budget for pass_central_claim_review.yaml.
+#
+# Enforced by llm_client at render time. Warns by default; set
+# LLM_CLIENT_PROMPT_CONTEXT_STRICT=1 to make a breach fatal.
+#
+# The rule this follows: budget only context that should not grow with the
+# input. A ceiling on the source material would fail on a long corpus and pass
+# on a short one, which is the job working rather than a defect, so the source
+# is declared and deliberately left unbounded. Computed pipeline artifacts are
+# a different matter - they should be roughly the same size whatever the case
+# under review, so a breach there genuinely means something grew that should
+# not have.
+#
+# Sizes below are measured, not guessed: 485 real stored payloads of this task
+# from the observability database, plus the worst one re-measured through the
+# current trimming code.
+
+schema_version: "1.0"
+
+# A new context variable must be budgeted here before it can be sent. That is
+# how this call site grew a 2.9MB artifact payload unnoticed in the first place.
+allow_undeclared: false
+
+variables:
+  # The deterministic final-prose target. Observed max 2,057 bytes.
+  target_json:
+    max_bytes: 16000
+
+  # The atomic-claim inventory for this batch. Observed max 6,489 bytes.
+  claim_inventory_json:
+    max_bytes: 65536
+
+  # The accepted evidence: the historical source material this review is about,
+  # and the content that *should* dominate the prompt. Its size is a property of
+  # the corpus, not of the pipeline - a bigger case study legitimately means a
+  # bigger payload - so it is declared and deliberately not bounded. Observed
+  # max 333,595 bytes, but that is a fact about the cases run so far, not a
+  # limit worth enforcing.
+  evidence_json:
+    unbounded: true
+
+  # Upstream computed artifacts the reviewer may cite. This is the one that
+  # drifted: it reached 2,917,684 bytes, 96.8% of a prompt whose actual evidence
+  # was 2.9%, at ~615K prompt tokens and $0.31 per call. Through the current
+  # trimming - PR #136 dropping the duplicated final_audit, PR #138 dropping the
+  # per-candidate list, PR #149 dropping effective_testing when the sibling
+  # `testing` artifact is identical, and dropping the never-cited
+  # hypothesis_space - the 18 Brumaire worst case measures 679,617 bytes.
+  #
+  # The budget is anchored to that worst legitimate case with headroom, not to
+  # the historical p95, because for a variable that has already drifted the p95
+  # *is* the drift. The pre-fix payload would have breached it at 2.9x.
+  #
+  # This ceiling IS being breached, and that is a real finding rather than a
+  # mis-set limit. Measured over the 74 large stored calls that postdate the
+  # final_audit trim: mean 1,319,151 bytes, max 1,727,276, and 45 of the 74
+  # (61%) over 1,000,000. An earlier version of this comment claimed the budget
+  # "never fires on anything the pipeline currently produces"; that was measured
+  # on one report and is wrong by 2.5x against the run as a whole. Do not raise
+  # the ceiling to silence it.
+  #
+  # Post-fix citation evidence says the payload, not the ceiling, is what should
+  # move: discriminator_audit_resolution averages 1,012,278 bytes and draws 2 of
+  # 439 locators, both at /status (10 bytes), while bayesian, mechanism_trace,
+  # diagnostic_matrix and absence together are ~111KB and draw 98.2%. Trimming
+  # to the cited subtrees measures an 85.2% reduction on those same payloads.
+  # That trim is not landed: it removes ~1MB on the evidence that a subtree was
+  # never *cited*, which is not evidence it was never *used*, so it is gated on
+  # a paired full-vs-trimmed ablation scored on the `sufficiency` dimension of
+  # llm_client's rubrics/prompt_context_quality.yaml.
+  analysis_artifacts_json:
+    max_bytes: 1000000

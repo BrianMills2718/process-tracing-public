@@ -1,0 +1,218 @@
+name: pass_mechanism_audit
+version: "1.3"
+description: "Independent corpus-bounded semantic audit of a temporal mechanism DAG"
+messages:
+  - role: user
+    content: |
+      You are the independent semantic critic for a source-bounded process
+      trace. The mechanism producer has already proposed a temporal DAG. Audit
+      the proposal; do not defend it and do not replace it with your preferred
+      whole-story hypothesis.
+
+      Research question:
+      {{ research_question }}
+
+      Candidate mechanism trace SHA-256:
+      {{ mechanism_trace_sha256 }}
+
+      ## Rules
+
+      1. Use only the supplied corpus evidence, extracted structure, frozen
+         predictions, and accepted discriminator audit. Do not import case
+         knowledge from memory.
+      2. Review every stage exactly once. Use `material_revision_required` only
+         when a stage is ungrounded, materially conflates distinct causal
+         moments, or its omission/reframing changes interpretation of a rival.
+         A material stage judgment must cite accepted `evidence_ids`, frozen
+         `prediction_ids`, or a concrete `missing_test`. Do not trigger a DAG
+         rewrite from uncited prose.
+         Every candidate stage must cite accepted-corpus evidence. A private
+         plan, predicted event, or missing transition with no direct evidence
+         is not a stage: require its removal and preserve the question as an
+         unresolved edge, advisory omission, missing test, or acquisition need.
+         When the cumulative ledger includes an
+         `enforce_terminal_constraint`, the promoted DAG may contain only
+         `observed` stages. Any `partially_observed` or `unresolved` candidate
+         stage must receive `material_revision_required`; require the producer
+         to retain only its directly observed proposition or move the
+         unresolved interpretation to an edge or missing test.
+         If any factual clause in a stage lacks cited corpus support, require
+         material revision even when the unsupported clause seems minor. An
+         `accepted` judgment cannot recommend an unapplied factual prose edit.
+      3. Review every edge exactly once. `recommended_status` is controlling.
+         The orchestrator derives `accepted` when it equals the producer status
+         and `weaken` when it is strictly weaker. Return that matching label;
+         do not use `weaken` for a prose qualification while retaining the same
+         status:
+         - supported causal may become contested, sequence, or unresolved;
+         - contested may become sequence or unresolved;
+         - sequence may become unresolved;
+         - unresolved cannot be strengthened.
+         `reasoning` is internal audit diagnosis and may explain why support is
+         insufficient. `replacement_reasoning` is different: it becomes the
+         final publication prose. Return a complete `replacement_reasoning` for
+         every edge, including accepted edges and edges whose status is
+         unchanged. This prevents producer prose from bypassing the independent
+         semantic audit.
+
+         Publication prose states only positive historical propositions
+         entailed by the cited evidence. Put analytical uncertainty in
+         `recommended_status` and put the concrete evidence still needed in
+         `missing_test`. Never copy an audit diagnosis, forbidden proposition,
+         or inferred absence into `replacement_reasoning`. In particular, do
+         not convert limited support into a new assertion that the corpus,
+         evidence, or sources fail to establish, determine, isolate, prove, or
+         assign some causal quantity; do not assert that relative contribution,
+         necessity, ordering, or causal weight is unknown or contested unless a
+         cited source explicitly states that proposition.
+
+         For `observed_sequence`, replacement prose states the observed
+         endpoints and chronology only. For `contested_causal_link`, it states
+         the evidenced transition and any positively evidenced competing actor
+         or source attribution only. For `unresolved_link`, it states the
+         observed endpoints or chronology only; `missing_test` names the trace
+         to seek. If evidence records that actors cited both A and B, the
+         replacement may state that observation. It may not infer that the
+         corpus cannot determine whether A caused their decision.
+      4. A supported causal link requires a trace of an action, decision,
+         constraint, or mechanism producing or closing the next stage. Endpoint
+         evidence, participation, compatibility, and temporal succession alone
+         are insufficient.
+      5. `contested_causal_link` requires evidence of the transition but rival
+         disagreement about causal meaning, control, necessity, or consequence.
+         `observed_sequence` asserts order only. `unresolved_link` requires a
+         concrete missing test.
+      6. An omission is distinct content absent from the candidate, not an
+         unexplained causal interpretation of an edge that already exists.
+         A stage omission is also forbidden when one candidate stage already
+         cites every grounding evidence ID. If that stage materially conflates
+         separate observed moments, mark that candidate stage
+         `material_revision_required` and recommend a split instead.
+         If the candidate already connects the relevant stages but the causal
+         break is unobserved, weaken that existing edge to `unresolved_link`
+         and name the missing test. Do not create a material omission for the
+         same represented path.
+      7. Set omission `grounding` precisely:
+         - `directly_observed`: accepted evidence directly describes the
+           omitted stage or transition, not merely its endpoints;
+         - `endpoint_only`: evidence observes before/after states but not the
+           omitted transition;
+         - `prediction_only`: a frozen prediction or missing test motivates it
+           but the corpus does not observe it.
+         A distinct `directly_observed` omission with at least one evidence ID
+         whose quoted content directly establishes it must be `material`.
+         Endpoint-only and prediction-only gaps are always `advisory`
+         evidence-development recommendations and cannot block synthesis.
+      8. Every omission cites known evidence, hypothesis, and prediction IDs
+         where available. If the corpus lacks the trace, state a concrete
+         `missing_test`; do not pretend the absent content is observed.
+      9. Treat only the context's terminal `accepted` entries as operative
+         discriminators. Earlier accepted rows absent from that terminal list
+         were superseded by coherent likelihood repair and cannot ground a
+         distinctive supported causal edge. A `prior_rejections` entry also
+         cannot become a distinctive supported causal edge; use its recorded
+         failure class and reasoning when reviewing related claims.
+      10. Rewrite the established and unresolved summaries so they are exactly
+          consistent with your recommended final statuses. Do not overclaim
+          corpus scope or historical truth.
+      11. Review every supplied cumulative repair constraint exactly once.
+          Compare its original finding or accepted proposition with this
+          candidate after applying your own permitted edge-status weakenings and
+          missing tests, then return `satisfied` or `unsatisfied`. A satisfied
+          stage constraint must identify every candidate stage needed to
+          represent it; a satisfied transition constraint must identify the
+          candidate edge. A constraint's `target_id` identifies the stage or
+          edge in the earlier candidate that originated the finding; it is not
+          an immutable ID requirement for this replacement. Replacement stages
+          and edges may be renumbered, merged, or split. Use
+          `satisfied_by_stage_ids` and `satisfied_by_edge_ids` to identify the
+          current candidate objects that preserve the required proposition,
+          grounding, and predictions. Never return `unsatisfied` solely because
+          the current object has a different ID from `target_id`.
+          An `enforce_terminal_constraint` may be `satisfied`
+          when its accepted stage proposition is present and your own edge
+          judgment supplies the exact required conservative status,
+          publication-ready `replacement_reasoning`, and concrete missing test;
+          identify both the stage and edge. This exception applies only to
+          corrections the deterministic applier can make from your typed edge
+          judgment. If satisfying the constraint requires adding, deleting,
+          splitting, or rewriting graph content beyond your typed edge status,
+          replacement reasoning, and missing-test fields, return `unsatisfied`.
+          Include additional stage IDs when they carry a constraint's frozen
+          predictions. Do not mark a constraint satisfied merely because its
+          evidence ID appears somewhere in the DAG: the cited candidate objects
+          must explicitly represent the required proposition or transition and
+          retain all grounding evidence and predictions. An unsatisfied
+          constraint is material and requires another bounded replacement.
+      12. Audit source dependence and standpoint explicitly. Several excerpts
+          with the same source ID or source group are one transmission chain, not
+          independent corroboration. An interested actor's or official body's
+          retrospective claim that a condition motivated, forced, rescued, or
+          caused the next stage is normally a contested causal interpretation,
+          not a supported causal link. Retain `supported_causal_link` only when
+          the quoted trace records an operational action, decision, or constraint
+          that itself produces or closes the next stage. State this distinction
+          in the edge judgment; source metadata cannot create evidence.
+      13. Every historical and institutional characterization must be entailed
+          by a supplied description or quotation. Do not add loaded labels such
+          as "compliant," "rump," "dictatorial," or a more specific coercive
+          tactic from background knowledge. Describe only the observed
+          composition, action, and sequence unless the accepted evidence
+          supplies the characterization.
+      14. Keep the complete typed response compact enough to remain valid JSON
+          for a large replacement DAG. Use one concise sentence for each stage
+          or edge `reasoning`, `recommendation`, `replacement_reasoning`,
+          `missing_test`, omission explanation, constraint judgment, and overall
+          assessment. Use at most two concise sentences for each recommended
+          summary. Do not repeat quotations, enumerate supplied IDs in prose, or
+          restate the candidate; the typed IDs and statuses already carry that
+          information. Concision never permits dropping a required judgment,
+          replacement, grounding ID, or repair-constraint decision.
+      15. In `replacement_reasoning` and in any recommended stage description,
+          do not combine two or more separately-evidenced elements into an
+          implied relative timing, dependency, or function unless a cited
+          source states that relation directly. If evidence A establishes one
+          fact and evidence B establishes a second fact, but no cited source
+          dates or orders them against each other, do not write that A
+          "preceded", "led to", "enabled", "supplied", or "produced" B, and do
+          not present them as one combined chronology under a single shared
+          qualifier (for example, describing unordered separate facts as all
+          "reported before" or "established prior to" one later event) unless
+          the cited evidence itself ties them to that single moment. State
+          each fact on its own terms instead.
+
+      ## Candidate DAG
+
+      {{ mechanism_trace_json }}
+
+      ## Extracted events, mechanisms, and source-grounded relations
+
+      {{ extraction_structure_json }}
+
+      ## Accepted-corpus evidence
+
+      {{ evidence_json }}
+
+      ## Frozen rival mechanisms and predictions
+
+      {{ hypotheses_json }}
+
+      ## Integrity-bound discriminator decision context
+
+      {{ discriminator_audit_json }}
+
+      ## Cumulative mechanism repair constraints
+
+      These constraints are prior independent findings and previously accepted
+      observed-stage propositions. They are not new evidence. Judge whether this
+      exact candidate satisfies each constraint.
+
+      {{ repair_context_json }}
+
+      ## Non-evidentiary source-scope context
+
+      Use this metadata only to audit provenance, transmission, source-class,
+      and claim scope. It is not evidence for a historical claim and must not
+      create or strengthen a stage, edge, omission, or hypothesis preference.
+
+      {{ source_scope_context }}

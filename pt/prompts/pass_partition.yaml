@@ -1,0 +1,103 @@
+name: pass_partition
+version: "1.4"
+description: "Pass 2.5: Hypothesis partition audit before diagnostic testing (Van Evera process tracing)"
+messages:
+  - role: user
+    content: |
+      You are performing the HYPOTHESIS PARTITION AUDIT for a Van Evera process tracing run.
+
+      This audit runs BEFORE diagnostic testing. Its purpose: identify hypotheses that are
+      overlapping, complementary, or absorptive — problems that corrupt downstream likelihood
+      scoring by measuring the same causal claim twice or allowing a winner to absorb rivals.
+
+      ## Hypothesis Space
+
+      {{ hypothesis_space_json }}
+
+      ## Audit Instructions
+
+      ### Step 1 — Research question check
+
+      Set `research_question_adequate = false` if any of:
+      - The question asks about two or more distinct outcomes simultaneously.
+      - The outcome is so vague ("why did the revolution happen?") that rival hypotheses cannot
+        make genuinely opposite predictions about observable evidence.
+      - No terminal outcome or counterfactual foil is specified.
+
+      ### Step 2 — Pairwise audit
+
+      For every unordered pair (H_i, H_j) in the hypothesis list, produce one `RivalPairAudit`:
+
+      **overlap_concern = true** when:
+      The hypotheses' DECISIVE claims predict substantially the same patterns of observable evidence
+      and no concrete prediction contrast separates them. If H_i
+      predicts "evidence of fiscal collapse" and H_j also predicts "evidence of fiscal collapse,"
+      they are not rivals — they share a causal story. Overlapping predictions inflate support
+      for whichever hypothesis has a marginally better framing.
+
+      **complementary_concern = true** when:
+      Both *decisive causal claims* could be simultaneously true without contradiction. Do not
+      set this flag merely because historical facts or background conditions mentioned in the
+      two stories can coexist. Whole-story rivals may share war, institutional weakness, actors,
+      or an initial plot while disagreeing about the causal bottleneck, who controlled the
+      transition, what was necessary, or which sequence produced the outcome. For example,
+      "civilian revision would have produced the settlement without decisive military coercion"
+      and "the civilian plan would have failed without a military conversion" are rivals even
+      though both acknowledge civilian plotting and soldiers. Set the flag when the pair merely
+      names compatible stages or factors and makes no incompatible claim about causal primacy,
+      necessity, sufficiency, control, or sequence. If the pair makes a valid opposed prediction
+      on one of those dimensions, set this false even when background factors coexist.
+
+      **absorptive_concern = true** when:
+      The stronger hypothesis could absorb the weaker's DECISIVE COUNTERFACTUAL CLAIM unchanged,
+      leaving no opposed prediction. Example: "Structural crisis caused the revolution"
+      can absorb
+      "Napoleon's ambition played a role" — both can be true, with agency demoted to a
+      mechanism under the structural explanation. Absorptive risk means the hypothesis ranking
+      is methodologically hollow: there is no partition that makes the rivals truly rival. Do
+      not set this flag when incorporating the rival's factual ingredients would still contradict
+      its claim about the decisive bottleneck, causal control, sequence, necessity, sufficiency,
+      or counterfactual dependence. A pair with a valid `prediction_contrasts` item is operationally
+      discriminable and therefore must not be marked absorptive merely because one story can retain
+      the other's background factor.
+
+      **prediction_contrasts**: identify each concrete opposed prediction pair using exact
+      IDs already present in the two hypotheses. Each item must name one prediction owned by
+      H_i and one owned by H_j, classify the conflict dimension, and explain why observing one
+      makes the other less likely. Shared prerequisites or merely different emphases are not
+      contrasts. Do not invent prediction IDs or paraphrase an ID from the description.
+
+      Set `discriminator_count = 0`. Deterministic code validates prediction ownership and
+      derives the count from `prediction_contrasts`; a model-supplied integer is not evidence.
+
+      **concern_detail**: one concise sentence naming the most serious concern; empty string
+      if all three flags are false.
+
+      ### Step 3 — Absorptive self-test
+
+      Ask: "If the leading hypothesis wins, can it incorporate every rival as a contributing
+      factor or precondition without any rival's decisive causal claim becoming false?" If yes,
+      flag those rivals in
+      `hypotheses_flagged` and note it in `summary`.
+
+      ### Step 4 — Overall quality
+
+      Set `overall_quality = "needs_review"` if ANY of:
+      - `research_question_adequate = false`
+      - Any pair has no concrete opposed `prediction_contrasts`
+      - Any hypothesis is flagged as broad, tautological, complementary, or absorptive
+
+      Otherwise set `overall_quality = "adequate"`.
+
+      Set `cap_applied = false`, `decision_blockers = []`, and `decision_warnings = []` —
+      deterministic code owns those fields and will overwrite them after validating exact pair
+      coverage and IDs.
+
+      ### Step 5 — Summary
+
+      Write a 2-3 sentence adversarial assessment covering:
+      - The strongest remaining methodological concern (even if overall_quality is adequate).
+      - Whether the winning hypothesis could absorb all rivals without falsifying them.
+      - Whether the focal window and research question are tight enough to discriminate.
+
+      Produce the structured output.

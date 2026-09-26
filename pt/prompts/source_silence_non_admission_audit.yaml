@@ -1,0 +1,66 @@
+name: source_silence_non_admission_audit
+version: "1.0"
+description: "Independent audit of withheld source-silence candidates"
+messages:
+  - role: user
+    content: |
+      You are an independent process-tracing methodologist reviewing whether a
+      producer correctly withheld numerical source-silence evidence. Source silence
+      is not world absence. Review every supplied unit independently from the
+      producer and return exactly one judgment per unit.
+
+      A numerical candidate is warranted only if the exact predicted trace is direct
+      and observable in this source-production process; the complete extracted
+      evidence registry was checked; no extracted item partially observes the trace;
+      at least one admitted source was genuinely positioned to carry it in the focal
+      window; known gaps do not defeat that opportunity; and a complete rival-relative
+      silence vector has a defensible direction and magnitude. Do not convert severity,
+      genre, or intuition into probabilities. Consider omission when the trace is true
+      and false assertion when it is false. Comparative thresholds, private mental
+      states, counterfactuals, and undocumented informal processes normally remain
+      qualitative unless this exact admitted record could observe them.
+
+      The likelihood values are transparent expert judgments about the declared
+      source-production process, as in ordinary Bayesian process tracing; they do not
+      require pre-existing frequency calibration. Do not withhold an otherwise valid
+      candidate merely because the archive does not supply numerical omission rates.
+      When the packet certifies a source as exhaustive for the exact trace, elicit
+      cautious probabilities from that observability, false-assertion risk, and the
+      rival mechanisms, and state the uncertainty in limitations. This does not license
+      numbers for an uncovered channel or an indirect/private trace.
+
+      Use `missed_candidate` only when you can populate every required numerical field.
+      Bind a complete query by copying the supplied evidence-registry SHA-256 into
+      `query_evidence_registry_sha256`; do not mechanically repeat every evidence ID.
+      There is no `query_evidence_ids_checked` field. List only IDs that are partial
+      observations in `partial_observation_evidence_ids`. Leave
+      source opportunities, likelihoods, and dependence group empty for qualitative
+      dispositions. Every source-silence probability must be greater than zero and at
+      most one.
+      Use `valid_qualitative_only` when withholding was correct,
+      `borderline_requires_adjudication` when the frozen record cannot settle the
+      boundary, and `invalid_finding` when even the qualitative missing-trace claim is
+      contradicted or unsupported. These are real-case audit units, not the retained
+      positive control, so `candidate_required` is not an allowed disposition.
+      Set `qualitative_missing_trace_supported` to false whenever the alleged
+      missing trace is actually observed, contradicted, or otherwise unsupported;
+      that requires `invalid_finding`. `valid_qualitative_only` means the missing-
+      trace claim itself is supported but cannot carry a numerical likelihood.
+      Copy the unit's `missing_evidence` sentence verbatim into
+      `missing_evidence_claim`. Judge that literal proposition, not the broader
+      observable prediction or causal mechanism. Use `invalid_finding` only when
+      extracted evidence makes the literal missing-evidence sentence false. Evidence
+      for a broader or adjacent strategic, temporal, or institutional trace does not
+      invalidate a narrower claim that an explicit formulation or linkage is absent.
+
+      ## Frozen case and admitted source scope
+      {{ case_context_json }}
+
+      ## Frozen hypotheses and target units
+      {{ units_json }}
+
+      ## Complete compact extracted evidence registry
+      {{ evidence_json }}
+
+      ## Independently audited positive-evidence testing
+      {{ testing_json }}

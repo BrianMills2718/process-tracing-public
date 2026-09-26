@@ -1,0 +1,733 @@
+{
+  "status": "accepted",
+  "attempts": [
+    {
+      "attempt": 1,
+      "action": "initial_audit",
+      "reviewer_model": "openrouter/openai/gpt-5.6-luna",
+      "candidate_mechanism_trace": {
+        "stages": [
+          {
+            "stage_id": "s1",
+            "sequence_index": 1,
+            "label": "Barriers to psychiatric speech-data sharing identified",
+            "description": "A 2022 commentary identified regulatory, public, privacy, consent, deidentification, misuse, credit, workload, and jurisdictional barriers.",
+            "approximate_date": "2022",
+            "stage_type": "precondition",
+            "status": "observed",
+            "evidence_ids": [
+              "c01_evi_six_barriers",
+              "c01_evi_open_sharing_resistance"
+            ],
+            "prediction_ids": [
+              "pred_h1_01"
+            ],
+            "hypothesis_ids": [
+              "h1"
+            ]
+          },
+          {
+            "stage_id": "s2",
+            "sequence_index": 2,
+            "label": "Graduated access and governance safeguards documented",
+            "description": "TalkBank documented four access levels, IRB and consent requirements, participant removal rights, researcher verification, and additional protections for sensitive data and media.",
+            "approximate_date": null,
+            "stage_type": "implementation",
+            "status": "observed",
+            "evidence_ids": [
+              "c01_evi_talkbank_four_levels",
+              "c01_evi_approved_access_conditions",
+              "c02_evi_irb_and_consent_required",
+              "c02_evi_participant_removal_right",
+              "c02_evi_sensitive_data_additional_restrictions",
+              "c02_evi_video_consent_or_committee_protection"
+            ],
+            "prediction_ids": [
+              "pred_h2_01",
+              "pred_h3_01"
+            ],
+            "hypothesis_ids": [
+              "h2",
+              "h3"
+            ]
+          },
+          {
+            "stage_id": "s3",
+            "sequence_index": 3,
+            "label": "Pre-access agreement method not used",
+            "description": "TalkBank stated that it did not use the pre-access data-use-agreement method because of extra administrative burden and lack of NIH approval.",
+            "approximate_date": null,
+            "stage_type": "decision",
+            "status": "observed",
+            "evidence_ids": [
+              "c02_evi_alternative_not_used_burden_nih"
+            ],
+            "prediction_ids": [
+              "pred_h1_01",
+              "pred_h2_01"
+            ],
+            "hypothesis_ids": [
+              "h1",
+              "h2"
+            ]
+          },
+          {
+            "stage_id": "s4",
+            "sequence_index": 4,
+            "label": "PsychosisBank assigned controlled access",
+            "description": "PsychosisBank required controlled access, a special interview, and proof of CITI training.",
+            "approximate_date": null,
+            "stage_type": "outcome",
+            "status": "observed",
+            "evidence_ids": [
+              "c01_evi_psychosisbank_controlled_rule"
+            ],
+            "prediction_ids": [
+              "pred_h1_01",
+              "pred_h2_01",
+              "pred_h3_01"
+            ],
+            "hypothesis_ids": [
+              "h1",
+              "h2",
+              "h3"
+            ]
+          }
+        ],
+        "edges": [
+          {
+            "edge_id": "e1",
+            "source_stage_id": "s1",
+            "target_stage_id": "s2",
+            "relationship": "Barriers were identified, followed in the trace by TalkBank documentation of graduated access and governance safeguards.",
+            "status": "unresolved_link",
+            "evidence_ids": [
+              "c01_evi_six_barriers",
+              "c01_evi_talkbank_four_levels",
+              "c02_evi_irb_and_consent_required"
+            ],
+            "hypothesis_ids": [
+              "h1",
+              "h2",
+              "h3"
+            ],
+            "reasoning": "The 2022 commentary identified barriers; TalkBank documentation records four access levels and related safeguards.",
+            "missing_test": "Seek dated TalkBank or project records linking the identified barriers to the establishment of the access framework."
+          },
+          {
+            "edge_id": "e2",
+            "source_stage_id": "s2",
+            "target_stage_id": "s3",
+            "relationship": "TalkBank documented access and governance options and separately stated that it did not use the pre-access agreement method.",
+            "status": "unresolved_link",
+            "evidence_ids": [
+              "c01_evi_talkbank_four_levels",
+              "c02_evi_access_options_and_research_utility",
+              "c02_evi_alternative_not_used_burden_nih"
+            ],
+            "hypothesis_ids": [
+              "h1",
+              "h2",
+              "h3"
+            ],
+            "reasoning": "TalkBank documentation records access options and states that the pre-access agreement method was not used because of burden and lack of NIH approval.",
+            "missing_test": "Seek dated policy history or correspondence establishing whether the agreement decision preceded, followed, or shaped the relevant access arrangements."
+          },
+          {
+            "edge_id": "e3",
+            "source_stage_id": "s2",
+            "target_stage_id": "s4",
+            "relationship": "TalkBank applied its controlled access tier to PsychosisBank.",
+            "status": "supported_causal_link",
+            "evidence_ids": [
+              "c01_evi_talkbank_four_levels",
+              "c01_evi_psychosisbank_controlled_rule"
+            ],
+            "hypothesis_ids": [
+              "h2",
+              "h3"
+            ],
+            "reasoning": "TalkBank offers four access levels, and the access documentation specifies controlled access, a special interview, and CITI training for PsychosisBank.",
+            "missing_test": null
+          },
+          {
+            "edge_id": "e4",
+            "source_stage_id": "s3",
+            "target_stage_id": "s4",
+            "relationship": "The nonuse of the pre-access agreement method is followed in the trace by PsychosisBank's controlled-access requirement.",
+            "status": "unresolved_link",
+            "evidence_ids": [
+              "c02_evi_alternative_not_used_burden_nih",
+              "c01_evi_psychosisbank_controlled_rule"
+            ],
+            "hypothesis_ids": [
+              "h1",
+              "h2",
+              "h3"
+            ],
+            "reasoning": "TalkBank states that it did not use the pre-access agreement method; PsychosisBank requires controlled access with an interview and CITI training.",
+            "missing_test": "Seek project-specific decision records showing whether administrative burden or NIH approval considerations produced, constrained, or merely coexisted with PsychosisBank's controlled-access assignment."
+          }
+        ],
+        "established_summary": "A 2022 commentary identified numerous barriers to sharing psychiatric speech data. TalkBank documented graduated access, consent and governance safeguards, and directly applied controlled access with interview and training requirements to PsychosisBank. TalkBank also stated that it did not use a pre-access agreement method because of administrative burden and lack of NIH approval.",
+        "unresolved_summary": "The sources do not connect the 2022 barrier discussion to the creation of TalkBank's access framework through a dated decision record. They also do not show whether administrative burden, external requirements, or an established workflow caused the specific PsychosisBank assignment."
+      },
+      "candidate_mechanism_trace_sha256": "41b778d91227470c2d36772f511ed2b856f500290522439d045bfe337acfdbc0",
+      "critique": {
+        "mechanism_trace_sha256": "41b778d91227470c2d36772f511ed2b856f500290522439d045bfe337acfdbc0",
+        "stage_judgments": [
+          {
+            "stage_id": "s1",
+            "disposition": "material_revision_required",
+            "reasoning": "The evidence supports a 2022 commentary identifying sharing barriers, but the cited evidence does not enumerate every listed barrier category.",
+            "recommendation": "Retain the observed barrier-identification proposition and remove the unsupported category enumeration unless additional accepted evidence is added.",
+            "evidence_ids": [
+              "c01_evi_open_sharing_resistance",
+              "c01_evi_six_barriers"
+            ],
+            "prediction_ids": [
+              "pred_h1_01"
+            ],
+            "missing_test": null
+          },
+          {
+            "stage_id": "s2",
+            "disposition": "accepted",
+            "reasoning": "TalkBank sources directly document four access levels, consent and IRB conditions, removal rights, verification, and heightened protections for sensitive data and media.",
+            "recommendation": "Retain as an observed implementation stage.",
+            "evidence_ids": [],
+            "prediction_ids": [],
+            "missing_test": null
+          },
+          {
+            "stage_id": "s3",
+            "disposition": "accepted",
+            "reasoning": "TalkBank directly states that it did not use the pre-access agreement method because of administrative burden and lack of NIH approval.",
+            "recommendation": "Retain as an observed decision stage without inferring its relation to PsychosisBank's access assignment.",
+            "evidence_ids": [],
+            "prediction_ids": [],
+            "missing_test": null
+          },
+          {
+            "stage_id": "s4",
+            "disposition": "accepted",
+            "reasoning": "TalkBank documentation directly specifies controlled access, a special interview, and CITI training for PsychosisBank.",
+            "recommendation": "Retain as an observed outcome stage.",
+            "evidence_ids": [],
+            "prediction_ids": [],
+            "missing_test": null
+          }
+        ],
+        "edge_judgments": [
+          {
+            "edge_id": "e1",
+            "disposition": "accepted",
+            "recommended_status": "unresolved_link",
+            "evidence_assessment": "endpoint_only",
+            "reasoning": "The commentary documents barriers and TalkBank documents safeguards, but no cited source records a decision connecting them; the commentary and TalkBank materials are separate transmission chains.",
+            "replacement_reasoning": "The 2022 commentary identifies barriers to psychiatric speech-data sharing, while TalkBank documents graduated access and governance safeguards.",
+            "missing_test": "Obtain dated TalkBank or project records linking the identified barriers to establishment of the access framework."
+          },
+          {
+            "edge_id": "e2",
+            "disposition": "accepted",
+            "recommended_status": "unresolved_link",
+            "evidence_assessment": "endpoint_only",
+            "reasoning": "TalkBank documents access options and separately explains nonuse of the agreement method; the cited material does not establish their order or causal relation.",
+            "replacement_reasoning": "TalkBank documents access options and states that it did not use the pre-access data-use-agreement method because of administrative burden and lack of NIH approval.",
+            "missing_test": "Obtain policy history or correspondence establishing whether the agreement decision preceded, followed, or shaped the relevant access arrangements."
+          },
+          {
+            "edge_id": "e3",
+            "disposition": "accepted",
+            "recommended_status": "supported_causal_link",
+            "evidence_assessment": "direct_transition",
+            "reasoning": "The operational access-level documentation specifies that PsychosisBank requires the controlled tier and associated interview and training conditions; this is stronger than mere temporal succession.",
+            "replacement_reasoning": "TalkBank's four-level access system specifies controlled access for PsychosisBank, together with a special interview and proof of CITI training.",
+            "missing_test": null
+          },
+          {
+            "edge_id": "e4",
+            "disposition": "accepted",
+            "recommended_status": "unresolved_link",
+            "evidence_assessment": "endpoint_only",
+            "reasoning": "The sources document nonuse of the agreement method and PsychosisBank's controlled-access rule, but do not record whether burden or NIH approval considerations produced that assignment.",
+            "replacement_reasoning": "TalkBank states that it did not use the pre-access data-use-agreement method because of administrative burden and lack of NIH approval; PsychosisBank requires controlled access with an interview and CITI training.",
+            "missing_test": "Obtain project-specific decision records showing whether burden or NIH approval considerations produced, constrained, or merely accompanied PsychosisBank's controlled-access assignment."
+          }
+        ],
+        "omission_findings": [
+          {
+            "finding_id": "omit_01",
+            "severity": "material",
+            "target_type": "stage",
+            "grounding": "directly_observed",
+            "description": "TalkBank's AdminView access-control infrastructure and its 2023 NIH FAIR funding are not represented as a distinct infrastructure stage relevant to the stable-workflow rival.",
+            "evidence_ids": [
+              "c01_evi_adminview_access_control"
+            ],
+            "hypothesis_ids": [
+              "h3"
+            ],
+            "prediction_ids": [
+              "pred_h3_01"
+            ],
+            "recommendation": "Add the dated infrastructure stage if it is used to assess h3, without assuming that it predates or caused the PsychosisBank assignment.",
+            "missing_test": "Obtain chronology showing when the access categories and AdminView infrastructure existed relative to the PsychosisBank decision."
+          }
+        ],
+        "repair_constraint_judgments": [],
+        "recommended_established_summary": "A 2022 commentary identified barriers to psychiatric speech-data sharing. TalkBank documents graduated access and governance safeguards, states that it did not use a pre-access agreement method because of administrative burden and lack of NIH approval, and specifies controlled access with interview and CITI-training requirements for PsychosisBank.",
+        "recommended_unresolved_summary": "The corpus does not document a causal connection from the barrier discussion or agreement-method decision to the access framework or PsychosisBank assignment. Project records are needed to test burden deliberation, external-rule direction, and prior-workflow explanations.",
+        "overall_assessment": "The candidate establishes TalkBank's operational controlled-access rule for PsychosisBank and records the agreement-method rationale, but the central choice mechanism remains unresolved; s1 also requires factual narrowing and the infrastructure evidence relevant to h3 is omitted."
+      }
+    }
+  ],
+  "repair_constraints": [
+    {
+      "constraint_id": "mrc_590a027456ea995dbe6fa03d",
+      "originating_attempt": 1,
+      "constraint_type": "resolve_material_finding",
+      "target_kind": "stage",
+      "target_id": "s1",
+      "finding_basis": "The evidence supports a 2022 commentary identifying sharing barriers, but the cited evidence does not enumerate every listed barrier category.",
+      "required_action": "Retain the observed barrier-identification proposition and remove the unsupported category enumeration unless additional accepted evidence is added.",
+      "evidence_ids": [
+        "c01_evi_open_sharing_resistance",
+        "c01_evi_six_barriers"
+      ],
+      "prediction_ids": [
+        "pred_h1_01"
+      ],
+      "missing_test": null,
+      "basis_sha256": "590a027456ea995dbe6fa03d5fb6beca111c62b8a8aaf7c2d0a4582db9ee6bbd"
+    },
+    {
+      "constraint_id": "mrc_b5ca6da9c987d7424c71bc6f",
+      "originating_attempt": 1,
+      "constraint_type": "resolve_material_finding",
+      "target_kind": "stage",
+      "target_id": "omit_01",
+      "finding_basis": "TalkBank's AdminView access-control infrastructure and its 2023 NIH FAIR funding are not represented as a distinct infrastructure stage relevant to the stable-workflow rival.",
+      "required_action": "Add the dated infrastructure stage if it is used to assess h3, without assuming that it predates or caused the PsychosisBank assignment.",
+      "evidence_ids": [
+        "c01_evi_adminview_access_control"
+      ],
+      "prediction_ids": [
+        "pred_h3_01"
+      ],
+      "missing_test": "Obtain chronology showing when the access categories and AdminView infrastructure existed relative to the PsychosisBank decision.",
+      "basis_sha256": "b5ca6da9c987d7424c71bc6f5e0088bdb9d7348e0614d05dabfd4fd2a8e7fc26"
+    },
+    {
+      "constraint_id": "mrc_3fa2dcb68d132594e3a7ec2b",
+      "originating_attempt": 1,
+      "constraint_type": "preserve_accepted_stage",
+      "target_kind": "stage",
+      "target_id": "s2",
+      "finding_basis": "Accepted observed stage content: Graduated access and governance safeguards documented. TalkBank documented four access levels, IRB and consent requirements, participant removal rights, researcher verification, and additional protections for sensitive data and media.",
+      "required_action": "Preserve this accepted observed content in the replacement. It may be renumbered, merged, or split only if every cited proposition remains explicit and evidence-grounded.",
+      "evidence_ids": [
+        "c01_evi_approved_access_conditions",
+        "c01_evi_talkbank_four_levels",
+        "c02_evi_irb_and_consent_required",
+        "c02_evi_participant_removal_right",
+        "c02_evi_sensitive_data_additional_restrictions",
+        "c02_evi_video_consent_or_committee_protection"
+      ],
+      "prediction_ids": [
+        "pred_h2_01",
+        "pred_h3_01"
+      ],
+      "missing_test": null,
+      "basis_sha256": "3fa2dcb68d132594e3a7ec2b6a449b9e40907f0d42db013792395b674aec82a6"
+    },
+    {
+      "constraint_id": "mrc_f88c44646a5268c85430897c",
+      "originating_attempt": 1,
+      "constraint_type": "preserve_accepted_stage",
+      "target_kind": "stage",
+      "target_id": "s3",
+      "finding_basis": "Accepted observed stage content: Pre-access agreement method not used. TalkBank stated that it did not use the pre-access data-use-agreement method because of extra administrative burden and lack of NIH approval.",
+      "required_action": "Preserve this accepted observed content in the replacement. It may be renumbered, merged, or split only if every cited proposition remains explicit and evidence-grounded.",
+      "evidence_ids": [
+        "c02_evi_alternative_not_used_burden_nih"
+      ],
+      "prediction_ids": [
+        "pred_h1_01",
+        "pred_h2_01"
+      ],
+      "missing_test": null,
+      "basis_sha256": "f88c44646a5268c85430897c4bad72fdab9941892cf8f371efbb1db01435886f"
+    },
+    {
+      "constraint_id": "mrc_40855971aa4a9cc473b95c95",
+      "originating_attempt": 1,
+      "constraint_type": "preserve_accepted_stage",
+      "target_kind": "stage",
+      "target_id": "s4",
+      "finding_basis": "Accepted observed stage content: PsychosisBank assigned controlled access. PsychosisBank required controlled access, a special interview, and proof of CITI training.",
+      "required_action": "Preserve this accepted observed content in the replacement. It may be renumbered, merged, or split only if every cited proposition remains explicit and evidence-grounded.",
+      "evidence_ids": [
+        "c01_evi_psychosisbank_controlled_rule"
+      ],
+      "prediction_ids": [
+        "pred_h1_01",
+        "pred_h2_01",
+        "pred_h3_01"
+      ],
+      "missing_test": null,
+      "basis_sha256": "40855971aa4a9cc473b95c95def4842698ae98a77d54f030568a7f1f7d58d71b"
+    }
+  ],
+  "corrections": [],
+  "final_mechanism_trace_sha256": "35441890dd99585f065bc66bf8c12d0042bb4ec79d4de9a888a8b687edac4642",
+  "final_critique": {
+    "mechanism_trace_sha256": "41b778d91227470c2d36772f511ed2b856f500290522439d045bfe337acfdbc0",
+    "stage_judgments": [
+      {
+        "stage_id": "s1",
+        "disposition": "material_revision_required",
+        "reasoning": "The evidence supports a 2022 commentary identifying sharing barriers, but the cited evidence does not enumerate every listed barrier category.",
+        "recommendation": "Retain the observed barrier-identification proposition and remove the unsupported category enumeration unless additional accepted evidence is added.",
+        "evidence_ids": [
+          "c01_evi_open_sharing_resistance",
+          "c01_evi_six_barriers"
+        ],
+        "prediction_ids": [
+          "pred_h1_01"
+        ],
+        "missing_test": null
+      },
+      {
+        "stage_id": "s2",
+        "disposition": "accepted",
+        "reasoning": "TalkBank sources directly document four access levels, consent and IRB conditions, removal rights, verification, and heightened protections for sensitive data and media.",
+        "recommendation": "Retain as an observed implementation stage.",
+        "evidence_ids": [],
+        "prediction_ids": [],
+        "missing_test": null
+      },
+      {
+        "stage_id": "s3",
+        "disposition": "accepted",
+        "reasoning": "TalkBank directly states that it did not use the pre-access agreement method because of administrative burden and lack of NIH approval.",
+        "recommendation": "Retain as an observed decision stage without inferring its relation to PsychosisBank's access assignment.",
+        "evidence_ids": [],
+        "prediction_ids": [],
+        "missing_test": null
+      },
+      {
+        "stage_id": "s4",
+        "disposition": "accepted",
+        "reasoning": "TalkBank documentation directly specifies controlled access, a special interview, and CITI training for PsychosisBank.",
+        "recommendation": "Retain as an observed outcome stage.",
+        "evidence_ids": [],
+        "prediction_ids": [],
+        "missing_test": null
+      }
+    ],
+    "edge_judgments": [
+      {
+        "edge_id": "e1",
+        "disposition": "accepted",
+        "recommended_status": "unresolved_link",
+        "evidence_assessment": "endpoint_only",
+        "reasoning": "The commentary documents barriers and TalkBank documents safeguards, but no cited source records a decision connecting them; the commentary and TalkBank materials are separate transmission chains.",
+        "replacement_reasoning": "The 2022 commentary identifies barriers to psychiatric speech-data sharing, while TalkBank documents graduated access and governance safeguards.",
+        "missing_test": "Obtain dated TalkBank or project records linking the identified barriers to establishment of the access framework."
+      },
+      {
+        "edge_id": "e2",
+        "disposition": "accepted",
+        "recommended_status": "unresolved_link",
+        "evidence_assessment": "endpoint_only",
+        "reasoning": "TalkBank documents access options and separately explains nonuse of the agreement method; the cited material does not establish their order or causal relation.",
+        "replacement_reasoning": "TalkBank documents access options and states that it did not use the pre-access data-use-agreement method because of administrative burden and lack of NIH approval.",
+        "missing_test": "Obtain policy history or correspondence establishing whether the agreement decision preceded, followed, or shaped the relevant access arrangements."
+      },
+      {
+        "edge_id": "e3",
+        "disposition": "accepted",
+        "recommended_status": "supported_causal_link",
+        "evidence_assessment": "direct_transition",
+        "reasoning": "The operational access-level documentation specifies that PsychosisBank requires the controlled tier and associated interview and training conditions; this is stronger than mere temporal succession.",
+        "replacement_reasoning": "TalkBank's four-level access system specifies controlled access for PsychosisBank, together with a special interview and proof of CITI training.",
+        "missing_test": null
+      },
+      {
+        "edge_id": "e4",
+        "disposition": "accepted",
+        "recommended_status": "unresolved_link",
+        "evidence_assessment": "endpoint_only",
+        "reasoning": "The sources document nonuse of the agreement method and PsychosisBank's controlled-access rule, but do not record whether burden or NIH approval considerations produced that assignment.",
+        "replacement_reasoning": "TalkBank states that it did not use the pre-access data-use-agreement method because of administrative burden and lack of NIH approval; PsychosisBank requires controlled access with an interview and CITI training.",
+        "missing_test": "Obtain project-specific decision records showing whether burden or NIH approval considerations produced, constrained, or merely accompanied PsychosisBank's controlled-access assignment."
+      }
+    ],
+    "omission_findings": [
+      {
+        "finding_id": "omit_01",
+        "severity": "material",
+        "target_type": "stage",
+        "grounding": "directly_observed",
+        "description": "TalkBank's AdminView access-control infrastructure and its 2023 NIH FAIR funding are not represented as a distinct infrastructure stage relevant to the stable-workflow rival.",
+        "evidence_ids": [
+          "c01_evi_adminview_access_control"
+        ],
+        "hypothesis_ids": [
+          "h3"
+        ],
+        "prediction_ids": [
+          "pred_h3_01"
+        ],
+        "recommendation": "Add the dated infrastructure stage if it is used to assess h3, without assuming that it predates or caused the PsychosisBank assignment.",
+        "missing_test": "Obtain chronology showing when the access categories and AdminView infrastructure existed relative to the PsychosisBank decision."
+      }
+    ],
+    "repair_constraint_judgments": [],
+    "recommended_established_summary": "A 2022 commentary identified barriers to psychiatric speech-data sharing. TalkBank documents graduated access and governance safeguards, states that it did not use a pre-access agreement method because of administrative burden and lack of NIH approval, and specifies controlled access with interview and CITI-training requirements for PsychosisBank.",
+    "recommended_unresolved_summary": "The corpus does not document a causal connection from the barrier discussion or agreement-method decision to the access framework or PsychosisBank assignment. Project records are needed to test burden deliberation, external-rule direction, and prior-workflow explanations.",
+    "overall_assessment": "The candidate establishes TalkBank's operational controlled-access rule for PsychosisBank and records the agreement-method rationale, but the central choice mechanism remains unresolved; s1 also requires factual narrowing and the infrastructure evidence relevant to h3 is omitted."
+  },
+  "bounded_repair": {
+    "defect_inventory": {
+      "schema_version": "mechanism-defect-inventory-v1",
+      "base_mechanism_trace_sha256": "41b778d91227470c2d36772f511ed2b856f500290522439d045bfe337acfdbc0",
+      "source_critique_sha256": "e216078fb6d1955786dcf0f1f8416d3843ef664053143d41a5f72fa0b9d8137a",
+      "defects": [
+        {
+          "defect_id": "md_9fd75dfcc22e63e15597615a",
+          "kind": "stage_revision",
+          "source_ref": "stage:s1",
+          "target_type": "stage",
+          "target_id": "s1",
+          "requirement": "Retain the observed barrier-identification proposition and remove the unsupported category enumeration unless additional accepted evidence is added.",
+          "reasoning": "The evidence supports a 2022 commentary identifying sharing barriers, but the cited evidence does not enumerate every listed barrier category.",
+          "evidence_ids": [
+            "c01_evi_open_sharing_resistance",
+            "c01_evi_six_barriers"
+          ],
+          "prediction_ids": [
+            "pred_h1_01"
+          ],
+          "missing_test": null,
+          "target_snapshot": {
+            "stage_id": "s1",
+            "sequence_index": 1,
+            "label": "Barriers to psychiatric speech-data sharing identified",
+            "description": "A 2022 commentary identified regulatory, public, privacy, consent, deidentification, misuse, credit, workload, and jurisdictional barriers.",
+            "approximate_date": "2022",
+            "stage_type": "precondition",
+            "status": "observed",
+            "evidence_ids": [
+              "c01_evi_six_barriers",
+              "c01_evi_open_sharing_resistance"
+            ],
+            "prediction_ids": [
+              "pred_h1_01"
+            ],
+            "hypothesis_ids": [
+              "h1"
+            ]
+          }
+        },
+        {
+          "defect_id": "md_72674b6afa6a8f66c371a314",
+          "kind": "omission",
+          "source_ref": "omission:omit_01",
+          "target_type": "stage",
+          "target_id": "omit_01",
+          "requirement": "Add the dated infrastructure stage if it is used to assess h3, without assuming that it predates or caused the PsychosisBank assignment.",
+          "reasoning": "TalkBank's AdminView access-control infrastructure and its 2023 NIH FAIR funding are not represented as a distinct infrastructure stage relevant to the stable-workflow rival.",
+          "evidence_ids": [
+            "c01_evi_adminview_access_control"
+          ],
+          "prediction_ids": [
+            "pred_h3_01"
+          ],
+          "missing_test": "Obtain chronology showing when the access categories and AdminView infrastructure existed relative to the PsychosisBank decision.",
+          "target_snapshot": {}
+        }
+      ],
+      "protected_stages": [
+        {
+          "source_stage_id": "s2",
+          "stage_sha256": "f2f7249356ef95ee603ae6f2855f02dad0e6b3c2685b24d7cf5a7fb0bf8a7938",
+          "label": "Graduated access and governance safeguards documented",
+          "description": "TalkBank documented four access levels, IRB and consent requirements, participant removal rights, researcher verification, and additional protections for sensitive data and media.",
+          "evidence_ids": [
+            "c01_evi_talkbank_four_levels",
+            "c01_evi_approved_access_conditions",
+            "c02_evi_irb_and_consent_required",
+            "c02_evi_participant_removal_right",
+            "c02_evi_sensitive_data_additional_restrictions",
+            "c02_evi_video_consent_or_committee_protection"
+          ],
+          "prediction_ids": [
+            "pred_h2_01",
+            "pred_h3_01"
+          ]
+        },
+        {
+          "source_stage_id": "s3",
+          "stage_sha256": "ced27c4ce221d2f9e3571764fa5c114a1d9fe80d2af7181ddd06fa26256969db",
+          "label": "Pre-access agreement method not used",
+          "description": "TalkBank stated that it did not use the pre-access data-use-agreement method because of extra administrative burden and lack of NIH approval.",
+          "evidence_ids": [
+            "c02_evi_alternative_not_used_burden_nih"
+          ],
+          "prediction_ids": [
+            "pred_h1_01",
+            "pred_h2_01"
+          ]
+        },
+        {
+          "source_stage_id": "s4",
+          "stage_sha256": "dc6d8511a8d9dccc4fa23ef5fb8a7cb6759dc5045f3d874a063066c49e1bf8d8",
+          "label": "PsychosisBank assigned controlled access",
+          "description": "PsychosisBank required controlled access, a special interview, and proof of CITI training.",
+          "evidence_ids": [
+            "c01_evi_psychosisbank_controlled_rule"
+          ],
+          "prediction_ids": [
+            "pred_h1_01",
+            "pred_h2_01",
+            "pred_h3_01"
+          ]
+        }
+      ]
+    },
+    "targeted_repair": {
+      "schema_version": "mechanism-targeted-repair-v1",
+      "base_mechanism_trace_sha256": "41b778d91227470c2d36772f511ed2b856f500290522439d045bfe337acfdbc0",
+      "inventory_sha256": "b913a40b1ec4f9f3f9fcf9fa7212f16e3d5256b066663f63c22a6d2b27f08494",
+      "stage_revisions": [
+        {
+          "defect_ids": [
+            "md_9fd75dfcc22e63e15597615a"
+          ],
+          "stage": {
+            "stage_id": "s1",
+            "label": "Barriers to psychiatric speech-data sharing identified",
+            "description": "A 2022 commentary identified at least six barriers to sharing psychiatric speech data and reported significant resistance to open sharing of spoken-language data from clinical populations, including barriers arising from regulatory interpretations and public perceptions.",
+            "approximate_date": "2022",
+            "stage_type": "precondition",
+            "status": "observed",
+            "evidence_ids": [
+              "c01_evi_six_barriers",
+              "c01_evi_open_sharing_resistance"
+            ],
+            "prediction_ids": [
+              "pred_h1_01"
+            ],
+            "hypothesis_ids": [
+              "h1"
+            ]
+          }
+        }
+      ],
+      "edge_revisions": [],
+      "stage_insertions": [
+        {
+          "defect_ids": [
+            "md_72674b6afa6a8f66c371a314"
+          ],
+          "insert_after_stage_id": "s4",
+          "stage": {
+            "stage_id": "s5",
+            "label": "AdminView access-control infrastructure funded",
+            "description": "TalkBank uses AdminView to control access, and its creation was funded by a 2023 NIH Office of Data Science Strategy FAIR grant.",
+            "approximate_date": "2023",
+            "stage_type": "implementation",
+            "status": "observed",
+            "evidence_ids": [
+              "c01_evi_adminview_access_control"
+            ],
+            "prediction_ids": [
+              "pred_h3_01"
+            ],
+            "hypothesis_ids": [
+              "h3"
+            ]
+          },
+          "edges": [
+            {
+              "edge_id": "e5",
+              "source_stage_id": "s4",
+              "target_stage_id": "s5",
+              "relationship": "The PsychosisBank assignment and the 2023-funded AdminView infrastructure are represented as successive trace stages, but their historical ordering is unresolved.",
+              "status": "unresolved_link",
+              "evidence_ids": [
+                "c01_evi_adminview_access_control"
+              ],
+              "hypothesis_ids": [
+                "h3"
+              ],
+              "reasoning": "TalkBank's AdminView creation was funded in 2023. The evidence does not establish whether the infrastructure preceded or followed the PsychosisBank assignment or caused it.",
+              "missing_test": "Obtain chronology showing when the access categories and AdminView infrastructure existed relative to the PsychosisBank decision."
+            }
+          ]
+        }
+      ],
+      "transition_insertions": [],
+      "established_summary": "A 2022 commentary identified at least six barriers and reported resistance to open sharing of clinical spoken-language data. TalkBank documented graduated access and applied controlled access, interview, and training requirements to PsychosisBank. TalkBank also uses AdminView, whose creation was funded by a 2023 NIH FAIR grant.",
+      "unresolved_summary": "The evidence does not connect the identified barriers to TalkBank's access framework through a dated decision record. It also does not establish whether AdminView preceded the PsychosisBank assignment or whether burden, external rules, or prior workflow caused that assignment."
+    },
+    "verification": {
+      "schema_version": "mechanism-repair-verification-v1",
+      "inventory_sha256": "b913a40b1ec4f9f3f9fcf9fa7212f16e3d5256b066663f63c22a6d2b27f08494",
+      "repaired_mechanism_trace_sha256": "35441890dd99585f065bc66bf8c12d0042bb4ec79d4de9a888a8b687edac4642",
+      "defect_judgments": [
+        {
+          "defect_id": "md_9fd75dfcc22e63e15597615a",
+          "disposition": "resolved",
+          "satisfied_by_stage_ids": [
+            "s1"
+          ],
+          "satisfied_by_edge_ids": [],
+          "reasoning": "s1 retains barrier identification and resistance while limiting the claim to at least six barriers; both cited evidence items remain."
+        },
+        {
+          "defect_id": "md_72674b6afa6a8f66c371a314",
+          "disposition": "resolved",
+          "satisfied_by_stage_ids": [
+            "s5"
+          ],
+          "satisfied_by_edge_ids": [
+            "e5"
+          ],
+          "reasoning": "s5 adds the dated 2023 AdminView infrastructure with the required evidence; e5 explicitly preserves unresolved chronology rather than assuming precedence or causation."
+        }
+      ],
+      "protected_stage_judgments": [
+        {
+          "source_stage_id": "s2",
+          "disposition": "preserved",
+          "preserved_by_stage_ids": [
+            "s2"
+          ],
+          "reasoning": "The stage proposition, safeguards, evidence, and predictions are retained explicitly."
+        },
+        {
+          "source_stage_id": "s3",
+          "disposition": "preserved",
+          "preserved_by_stage_ids": [
+            "s3"
+          ],
+          "reasoning": "The nonuse of the pre-access agreement method and its burden and NIH rationale remain explicitly represented and grounded."
+        },
+        {
+          "source_stage_id": "s4",
+          "disposition": "preserved",
+          "preserved_by_stage_ids": [
+            "s4"
+          ],
+          "reasoning": "PsychosisBank controlled access, special interview, and CITI training remain explicitly represented with the cited evidence."
+        }
+      ],
+      "status": "accepted",
+      "overall_assessment": "accepted: all frozen defects are resolved and all protected stages are preserved"
+    }
+  }
+}

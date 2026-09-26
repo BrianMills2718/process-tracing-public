@@ -1,0 +1,72 @@
+{
+  "schema_version": "plan043-likelihood-validity-amendment-v1",
+  "status": "frozen_before_v5_model_exposure",
+  "amends": "plan043-likelihood-validity-preregistration-v1",
+  "reason": "Independent sign-off rejected v4 because actual repairs exceeded the 900-call cap and duplicate_overcounting_ratio did not implement its preregistered estimand.",
+  "invalidated_run": {
+    "evaluation_root": "/home/brian/projects/data/process_tracing/evaluations/plan043_likelihood_validity_v4",
+    "manifest_sha256": "13d2917cff2a42a3cda08d71302ee08e894802daff09514025e49c973c233f03",
+    "proposed_decision": "stop_default_numerical_support",
+    "decision_authority": false,
+    "signoff": "plan043_likelihood_validity_v4_signoff.md"
+  },
+  "fresh_case_generation": {
+    "generator_version": "plan043-known-dgp-v4",
+    "seed": 430044,
+    "development_cases": 12,
+    "calibration_cases": 24,
+    "held_out_cases": 96,
+    "held_out_cases_per_failure_family": 16
+  },
+  "execution_matrix": {
+    "task_count": 376,
+    "held_out_base_score_tasks": 96,
+    "held_out_narrative_baseline_tasks": 96,
+    "label_permutation_tasks": 96,
+    "entity_substitution_tasks": 24,
+    "partition_split_tasks": 16,
+    "rerun_tasks": 48,
+    "entity_substitution_sampling": "four frozen held-out cases from each of six failure families",
+    "rerun_sampling": "four frozen held-out cases from each of six failure families, each repeated twice after the base run",
+    "calibration_execution": "Calibration packets remain available for pre-decision development but are not dispatched in the sealed decision matrix.",
+    "actual_logical_call_limit": 900,
+    "standard_score_task_worst_case_reservation": 7,
+    "partition_score_task_worst_case_reservation": 9,
+    "narrative_task_worst_case_reservation": 1,
+    "enforcement": "Before each task, observed decision-trace calls plus that task's worst-case reservation must not exceed 900. Finalization independently requires actual calls at or below 900."
+  },
+  "duplicate_overcounting_ratio": {
+    "estimand": "centred log-support shift from the planted pair under the system's ancestry judgment divided by the mean centred log-support shift from either member alone",
+    "recognized_pair_operation": "log-average the two elicited likelihood vectors",
+    "unrecognized_pair_operation": "sum the two elicited log-likelihood vectors",
+    "matched_independent_counterfactual": "the mean single-member shift within the planted pair",
+    "unchanged_pass_interval": [0.8, 1.25]
+  },
+  "execution_receipt": {
+    "required_before_latent_answer_access": true,
+    "fields": [
+      "actual logical calls",
+      "settled cost",
+      "start and end time",
+      "task-root coverage",
+      "model route",
+      "runtime and config binding",
+      "observed run ids"
+    ]
+  },
+  "build_controls": {
+    "original_controls_retained": 7,
+    "added_control": "A non-identical planted pair must retain its calculated support-shift magnitude and the unrecognized result must be twice the recognized result; hardcoded 1.0/2.0 outputs fail."
+  },
+  "unchanged": [
+    "all 14 critical metric thresholds",
+    "all six failure families",
+    "96-case held-out decision sample",
+    "three executions for 24 balanced rerun cases",
+    "$40 settled-cost limit",
+    "eight-hour duration limit",
+    "whole-case invalidation and five-percent missing-data rule",
+    "sealed answers and independent execution-based sign-off"
+  ],
+  "model_calls_before_freeze": 0
+}

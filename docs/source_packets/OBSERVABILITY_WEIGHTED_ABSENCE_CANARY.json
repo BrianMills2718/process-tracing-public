@@ -1,0 +1,88 @@
+{
+  "case_name": "Norchester Water Committee source-silence canary (synthetic)",
+  "research_question": "Why did Chair Mara Venn assume temporary operational direction on 14 March 1984: a new formal delegation, a private coercive bargain, or authority already supplied by the standing continuity rule?",
+  "focal_window": "1984-03-14",
+  "outcome": "Mara Venn's assumption of temporary operational direction",
+  "source_candidates": [
+    {
+      "source_id": "source_a_complete_minutes",
+      "title": "Certified complete minutes of the Norchester Water Committee",
+      "text_markers": ["Source A"],
+      "source_group": "official meeting record",
+      "source_kind": "primary committee minutes",
+      "date_coverage": "1984-03-14 09:00 to 11:47",
+      "locator": "synthetic://norchester/source-a",
+      "provenance_note": "Synthetic source authored solely as a reproducible methodology canary.",
+      "reliability_note": "Authoritative within the fictional case for the exhaustive set of formal meeting actions; explicitly unable to observe private or off-record communications.",
+      "expected_observability": "Every motion, amendment, second, chair ruling, recorded vote, recess, and adjournment during the session. It should reveal a new formal delegation if one occurred, but not private threats, side payments, or off-record bargaining.",
+      "relevance_to_question": "Provides a high-opportunity channel for the formal-delegation prediction and a deliberately low-opportunity channel for the private-bargain prediction."
+    },
+    {
+      "source_id": "source_b_public_notice",
+      "title": "Norchester Water Office public operations notice 84-17",
+      "text_markers": ["Source B"],
+      "source_group": "official public notice",
+      "source_kind": "primary administrative notice",
+      "date_coverage": "1984-03-14",
+      "locator": "synthetic://norchester/source-b",
+      "provenance_note": "Synthetic source authored solely as a reproducible methodology canary.",
+      "reliability_note": "Authoritative within the fictional case for the public instructions and asserted legal basis, but not for the complete meeting sequence or private motives.",
+      "expected_observability": "The scope, legal basis, operational content, duration, and public presentation of temporary authority. It is not positioned to reveal private coercion.",
+      "relevance_to_question": "Tests continuity-rule authority against a new delegation while preserving the private-bargain observability limit."
+    }
+  ],
+  "rival_interpretations": [
+    {
+      "interpretation": "The committee newly delegated temporary authority through a formal motion.",
+      "supporting_sources": ["Certified complete minutes"],
+      "discriminating_implication": "The exhaustive formal record should contain the delegation motion, second, ruling, and vote."
+    },
+    {
+      "interpretation": "A private coercive bargain produced acquiescence outside the meeting.",
+      "supporting_sources": ["private communications not included in the packet"],
+      "discriminating_implication": "Private communications would contain threats or side payments; silence in official records is not a strong test."
+    },
+    {
+      "interpretation": "Standing Rule 12 automatically authorized bounded continuity instructions after instrument failure.",
+      "supporting_sources": ["Certified complete minutes", "Public operations notice 84-17"],
+      "discriminating_implication": "The record should cite the pre-existing rule, the triggering failure, bounded instructions, and a temporary end condition."
+    }
+  ],
+  "observability_notes": [
+    "Source A is stipulated complete only for formal actions within the meeting; completeness must not be generalized to private conduct or the world outside the room.",
+    "Source B records public legal basis and instructions, not private motive or informal bargaining.",
+    "The missing formal-delegation motion and the missing private-bargain trace have deliberately different observation opportunities."
+  ],
+  "known_gaps": [
+    {
+      "missing_source_class": "Private communications among committee members before and during 14 March",
+      "why_it_matters": "Only private communications could directly test threats, side payments, or off-record bargaining.",
+      "expected_location": "Synthetic diaries, telephone logs, private letters, or interview records deliberately excluded from this canary.",
+      "priority": "high"
+    }
+  ],
+  "pre_specified_tests": [
+    {
+      "test_name": "Formal-delegation failed hoop",
+      "target_rival_pair": "new formal delegation vs standing continuity authority",
+      "expected_trace": "A delegation motion, second, ruling, and recorded vote in the certified complete minutes.",
+      "contrary_trace": "The certified exhaustive action list contains routine motions and a continuity-rule ruling but no new delegation action.",
+      "source_classes": ["complete official committee minutes"]
+    },
+    {
+      "test_name": "Private-bargain observability control",
+      "target_rival_pair": "private coercive bargain vs standing continuity authority",
+      "expected_trace": "Threats, side payments, or bargaining in private communications.",
+      "contrary_trace": "No contrary trace is inferable from official-record silence because the necessary private source class is absent.",
+      "source_classes": ["private correspondence", "telephone logs", "diaries"]
+    }
+  ],
+  "proposed_next_steps": [
+    "Run the theory-first pipeline with Luna Medium and inspect whether only the formal-delegation silence receives numerical consideration.",
+    "Confirm that the private-bargain gap remains qualitative because the packet lacks the necessary observation channel."
+  ],
+  "limitations": [
+    "This is a synthetic methodological canary, not historical evidence or a model-quality benchmark.",
+    "The stipulated completeness of Source A is intentionally stronger than most real archival records and cannot be generalized."
+  ]
+}

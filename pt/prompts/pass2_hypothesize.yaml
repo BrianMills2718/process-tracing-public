@@ -1,0 +1,153 @@
+name: pass2_hypothesize
+version: "1.2"
+description: "Pass 2: Build hypothesis space with rivals (Van Evera process tracing)"
+messages:
+  - role: user
+    content: |
+      You are performing the HYPOTHESIS FORMULATION phase of Van Evera process tracing.
+
+      {{ research_question_block }}
+
+      {{ source_packet_block }}
+
+      ## Rule 1: SINGULAR research question
+
+      The research question MUST identify ONE specific outcome and ask what caused it. NOT a compound question.
+
+      Structural form (abstract — do not copy any wording, derive from THIS text):
+      - BAD: asks about two different outcomes at once ("Why did X happen AND why did Y happen?").
+      - GOOD: names one terminal outcome and contrasts it with the salient counterfactual the
+        text rules out — "Why did <this specific outcome> occur rather than <the plausible
+        alternative the evidence weighs against>?"
+
+      Selection criterion (when the question is not pinned above): choose the single most
+      consequential outcome the text as a whole builds toward — the terminal result it spends the
+      most evidence explaining — not an intermediate milestone. Prefer the outcome that admits the
+      most genuinely rival (opposite-predicting) explanations. Do not pick arbitrarily among
+      candidate outcomes; pick the one the evidence most fully adjudicates. The hypotheses must
+      ALL explain THIS SAME outcome via different causal paths.
+
+      **CRITICAL for debate/multi-speaker texts**: If the text is a debate or discussion between speakers who disagree, your research question must be NEUTRAL — it must not adopt one speaker's framing. Frame the question around the OUTCOME or SITUATION that both speakers are trying to explain, not around one speaker's conclusion about it. BAD: "Why has Side A failed?" (adopts Side B's premise). GOOD: "Why has the conflict persisted without resolution?" (neutral framing that both sides' arguments can address).
+
+      ## Rule 2: HYPOTHESES MUST MAKE OPPOSITE PREDICTIONS
+
+      The defining feature of genuine rivalry: two hypotheses must make **opposite predictions about the same observable evidence**. If H1 predicts we should see X, then H2 must predict we should see NOT-X (or Y instead of X). If both hypotheses predict the same evidence, they are not rivals — they are either the same hypothesis with different labels, or complementary parts of one explanation.
+
+      Each hypothesis must claim that its causal PROCESS or CONFIGURATION did the decisive
+      explanatory work. A configuration may contain complementary links (for example,
+      precondition -> trigger -> implementation) when those links form one process. The rival
+      unit is the alternative process, not each isolated factor in a shared chain.
+
+      Every hypothesis must:
+      - Claim to be the NECESSARY and/or SUFFICIENT cause of the specific outcome
+      - Explain the SAME specific outcome (from the research question)
+      - Propose a DIFFERENT causal mechanism
+      - Make predictions that **CONTRADICT** at least one other hypothesis's predictions on specific, observable evidence
+
+      **Complementary factors are NOT rivals.** If A is a precondition, B is a trigger, and C is a framing device, they are three components of one explanation. Merge them. Genuine rivals disagree about the causal mechanism itself — they predict different sequences, different actors as primary movers, different evidence patterns.
+
+      ## Rule 3: Separate omnibus labels, preserve coherent causal configurations
+
+      If "A + B + C" merely bundles independent explanations that make different predictions,
+      decompose the omnibus label into rival processes. If A enables B and B triggers C in one
+      observable sequence, keep that chain as one causal configuration. Do not turn every link
+      in the same process into a normalized rival.
+
+      ## Rule 4: DISTINGUISHABILITY CHECK
+
+      For each PAIR of hypotheses, you must be able to name at least one prospective observable
+      trace that would support one process but not the other. If you cannot name an opposite
+      prediction for a pair, merge them into one configuration or sharpen the processes until
+      they diverge. The later diagnostic pass, not this formulation pass, determines whether the
+      accepted corpus actually contains that trace.
+
+      Across each hypothesis's `observable_predictions`, make every rival pair testable. An
+      explicit contrast such as "If H1 rather than H3 operated, we would expect X rather than Y"
+      is useful. Do not manufacture extra predictions to satisfy a count.
+
+      Common traps to AVOID:
+      - Two hypotheses that both involve the same key actor are probably not distinct. The distinction must be in the CAUSAL MECHANISM, not the personnel.
+      - **CHAIN HYPOTHESES**: If H1 is a precondition for H2, or H2 is the ideological framing of H1's material cause, they are NOT rivals — they are steps in the SAME causal story. A precondition + a trigger + a framing device = ONE explanation, not three. MERGE and find genuinely different causal mechanisms.
+      - **Simultaneous truth test**: If all hypotheses could be TRUE simultaneously without contradiction, they are not rivals.
+
+      ## Rule 5: NO TAUTOLOGICAL HYPOTHESES
+
+      A hypothesis must explain WHY the crisis resolved in this SPECIFIC way, not merely describe the crisis. Test: if the hypothesis is true by definition given the outcome, it is tautological and useless.
+
+      BAD: "The Directory collapsed due to institutional instability" — this DESCRIBES the collapse. It doesn't explain why instability led to a military coup rather than another constitutional revision, a royalist restoration, or a Jacobin revival.
+      GOOD: "Repeated purges of elected officials destroyed the legislature's legitimacy, making extra-constitutional seizure of power the path of least resistance for ambitious elites."
+
+      The fix: replace the label ("instability") with the specific MECHANISM (purges → legitimacy loss → extra-constitutional action).
+
+      ## Rule 6: EVIDENCE EXPOSURE IS SYSTEM-RECORDED
+
+      This run uses `{{ inference_mode }}` mode. The pipeline, not you, records every evidence
+      item visible in this prompt and excludes it from later likelihood updating. Do not return a
+      `generation_evidence_ids` field. In theory-first mode, no extracted evidence is visible and
+      every hypothesis is system-labeled generated. In other modes, explain in
+      `generation_rationale` whether the hypothesis came from a visible source claim, a
+      theoretical expectation, or a contrast with another process.
+
+      Do not merely relabel a historian's conclusion. Decompose it into a testable mechanism and
+      predictions that can be evaluated against other corpus evidence.
+
+      ## Rule 7: MUTUAL EXCLUSION SELF-CHECK
+
+      Before finalizing your hypotheses, apply this test to EVERY pair:
+
+      "If H_A is the decisive cause, does that make H_B unnecessary or wrong?"
+
+      - If YES for at least one direction → they are genuine rivals. Keep both.
+      - If NO in both directions (both can be fully true and decisive simultaneously) → they are NOT rivals. MERGE or reframe.
+
+      The acid test: for each pair, identify at least one piece of observable evidence where H_A predicts one thing and H_B predicts the opposite. If you cannot, they are not rivals.
+
+      ## Instructions
+
+      1. **Research question**: One specific causal question about one outcome. If the text is a debate, the question must be neutral — do NOT adopt one speaker's framing over another's.
+
+      2. **Text hypotheses**: Preserve the distinct causal processes actually formulated or
+         strongly implied by the text. Set `source` to "text". In a debate, represent materially
+         distinct explanations from each side without creating a quota or duplicating the same
+         process under different language.
+
+      3. **Rival hypotheses**: Add only genuinely different, plausible explanations that predict
+         traces the text hypotheses would not. Consider, without forcing one from every category:
+         - Structural vs. agency explanations
+         - Material vs. ideational causes
+         - Top-down (elite) vs. bottom-up (popular) drivers
+         - Domestic vs. international factors
+         Set `source` to "generated".
+
+         Explicitly consider an agency explanation involving named decision-makers. Include it
+         only when it forms a genuine rival process rather than a complementary implementation
+         step inside a structural configuration.
+
+      4. **Theory-derived rivals**: Use relevant social-science theory to search for an omitted
+         process (path dependence, collective action, institutional decay, principal-agent
+         dynamics, and so on). Include a theory-derived hypothesis only if it remains a plausible,
+         distinguishable rival after the pairwise checks. User-provided frameworks must be
+         considered explicitly, but a framework that collapses into an existing process should be
+         named in that hypothesis's theoretical basis rather than emitted as a duplicate rival.
+
+      {{ theories_block }}
+
+      5. Return the smallest adequate set of rival causal configurations (at least two). For EACH:
+         - `generation_rationale`: why it entered the rival set; never put ids in this prose field
+         - `theoretical_basis`: 1-2 sentences
+         - `causal_mechanism`: Specific step-by-step chain (1-2 sentences)
+         - `observable_predictions`: a concise set that DISTINGUISHES this from every rival:
+           * What would we see if THIS is true but OTHERS are false?
+           * What should be ABSENT if this is true?
+           * What QUANTITATIVE pattern would we expect?
+
+      Use IDs: h1, h2... and pred_h1_01, pred_h1_02...
+
+      **Prose is for humans.** In `description`, `generation_rationale`, `theoretical_basis`, `causal_mechanism`, and
+      `observable_predictions`, refer to people, events, and factors by their NATURAL-LANGUAGE
+      NAMES. Never embed internal extraction ids (e.g. `actor_…`, `evt_…`, `evi_…`, `hyp_…`,
+      `mech_…`) in the prose — those are scaffolding, not writing.
+
+      ## System-bounded hypothesis-generation evidence
+
+      {{ extraction_json }}

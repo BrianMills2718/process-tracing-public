@@ -1,0 +1,21 @@
+Use these frameworks to formulate mutually exclusive whole-story rivals. Treat
+them as theory lenses, not as source facts.
+
+Framework 1: Fiscal crisis and elite defection.
+Regimes collapse when sustained fiscal incapacity prevents patronage, supply,
+and credible commitments to office-holding elites. This account predicts that
+treasury failure precedes and independently motivates elite or military
+defection; popular protest may add pressure but is not the decisive mechanism.
+
+Framework 2: Popular mobilization and coercive defection.
+Regimes collapse when mass mobilization changes the expected cost of repression
+and induces military commanders to defect. This account predicts that protest
+escalation precedes and independently explains coercive defection; fiscal stress
+may create grievances but does not itself produce the transfer of power.
+
+Framework 3: Common-cause grain shock and compound crisis.
+A common material shock can jointly generate fiscal incapacity and popular
+mobilization, with neither observed channel independently identifiable as the
+decisive cause. This account predicts tightly coupled fiscal and protest timing,
+actors treating them as a compound crisis, and a corpus unable to discriminate
+their separate effects without additional independent variation or records.

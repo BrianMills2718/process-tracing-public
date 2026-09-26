@@ -1,0 +1,166 @@
+{
+  "case_name": "Cuban Missile Crisis quarantine decision",
+  "research_question": "Why did President Kennedy initially choose a naval quarantine rather than an immediate air strike or invasion during the Cuban Missile Crisis?",
+  "focal_window": "1962-10-18 to 1962-10-22",
+  "outcome": "The initial decision to announce and implement a naval quarantine",
+  "source_candidates": [
+    {
+      "source_id": "cmc_frus_d23",
+      "title": "FRUS 1961-1963, Volume XI, Document 23",
+      "author_or_originator": "U.S. Department of State historical editors; underlying executive meeting record",
+      "work_id": "frus1961-63v11",
+      "text_markers": ["[SOURCE cmc_frus_d23]"],
+      "source_group": "executive decision records",
+      "source_kind": "official documentary edition of meeting record",
+      "date_coverage": "1962-10-17",
+      "locator": "https://history.state.gov/historicaldocuments/frus1961-63v11/d23",
+      "provenance_note": "Official Foreign Relations of the United States documentary edition.",
+      "reliability_note": "An official edited record rather than a guaranteed verbatim transcript; selection, note-taking, and later editorial transmission constrain completeness.",
+      "expected_observability": "Early option framing, participant recommendations, and recorded reasons offered in the meeting; not private thoughts, unspoken motives, or every side conversation.",
+      "relevance_to_question": "Establishes the option set and initial recorded arguments before the final choice."
+    },
+    {
+      "source_id": "cmc_frus_d31",
+      "title": "FRUS 1961-1963, Volume XI, Document 31",
+      "author_or_originator": "U.S. Department of State historical editors; underlying executive meeting record",
+      "work_id": "frus1961-63v11",
+      "text_markers": ["[SOURCE cmc_frus_d31]"],
+      "source_group": "executive decision records",
+      "source_kind": "official documentary edition of meeting record",
+      "date_coverage": "1962-10-19",
+      "locator": "https://history.state.gov/historicaldocuments/frus1961-63v11/d31",
+      "provenance_note": "Official FRUS edition of an executive deliberation record.",
+      "reliability_note": "Records attributed positions and discussion but is not assumed exhaustive of all deliberation or exact speech.",
+      "expected_observability": "Recorded comparison of blockade and military options and reasons participants offered for their recommendations.",
+      "relevance_to_question": "Tests which considerations distinguished quarantine from immediate attack during the decision process."
+    },
+    {
+      "source_id": "cmc_frus_d34",
+      "title": "FRUS 1961-1963, Volume XI, Document 34",
+      "author_or_originator": "U.S. Department of State historical editors; underlying National Security Council record",
+      "work_id": "frus1961-63v11",
+      "text_markers": ["[SOURCE cmc_frus_d34]"],
+      "source_group": "formal national-security records",
+      "source_kind": "official documentary edition of NSC meeting record",
+      "date_coverage": "1962-10-20",
+      "locator": "https://history.state.gov/historicaldocuments/frus1961-63v11/d34",
+      "provenance_note": "Official FRUS edition of the National Security Council meeting record.",
+      "reliability_note": "Authoritative for the recorded formal meeting but not a complete record of private presidential reasoning or informal exchanges.",
+      "expected_observability": "Formal recommendations, objections, and the decision sequence at the central meeting.",
+      "relevance_to_question": "Provides a high-opportunity record for reasons explicitly advanced at the decision point."
+    },
+    {
+      "source_id": "cmc_frus_d36",
+      "title": "FRUS 1961-1963, Volume XI, Document 36",
+      "author_or_originator": "U.S. Department of State historical editors; underlying meeting memorandum",
+      "work_id": "frus1961-63v11",
+      "text_markers": ["[SOURCE cmc_frus_d36]"],
+      "source_group": "executive decision records",
+      "source_kind": "official documentary edition of meeting memorandum",
+      "date_coverage": "1962-10-21",
+      "locator": "https://history.state.gov/historicaldocuments/frus1961-63v11/d36",
+      "provenance_note": "Official FRUS edition of a presidential meeting memorandum.",
+      "reliability_note": "A contemporaneous summary with selective compression; it supports recorded statements, not silence about unrecorded considerations.",
+      "expected_observability": "Operational feasibility, follow-on military requirements, escalation concerns, and participant advice stated in the meeting.",
+      "relevance_to_question": "Tests feasibility and escalation mechanisms close to the final announcement."
+    },
+    {
+      "source_id": "cmc_frus_d43",
+      "title": "FRUS 1961-1963, Volume XI, Document 43",
+      "author_or_originator": "U.S. Department of State historical editors; underlying executive meeting memorandum",
+      "work_id": "frus1961-63v11",
+      "text_markers": ["[SOURCE cmc_frus_d43]"],
+      "source_group": "executive decision records",
+      "source_kind": "official documentary edition of meeting memorandum",
+      "date_coverage": "1962-10-22 to 1962-10-24",
+      "locator": "https://history.state.gov/historicaldocuments/frus1961-63v11/d43",
+      "provenance_note": "Official FRUS edition of executive deliberation during quarantine implementation.",
+      "reliability_note": "Post-choice discussion can clarify stated rationale but may rationalize or update the earlier decision.",
+      "expected_observability": "Presidential and adviser explanations of escalation pathways and why quarantine preserved later options.",
+      "relevance_to_question": "Provides a near-contemporaneous check on the mechanism attributed to the initial choice."
+    },
+    {
+      "source_id": "cmc_frus_d45",
+      "title": "FRUS 1961-1963, Volume XI, Document 45",
+      "author_or_originator": "President John F. Kennedy and Prime Minister Harold Macmillan; official documentary edition",
+      "work_id": "frus1961-63v11",
+      "text_markers": ["[SOURCE cmc_frus_d45]"],
+      "source_group": "allied leader communication",
+      "source_kind": "official documentary edition of telephone conversation",
+      "date_coverage": "1962-10-22",
+      "locator": "https://history.state.gov/historicaldocuments/frus1961-63v11/d45",
+      "provenance_note": "Official FRUS edition of a leader-to-leader telephone conversation.",
+      "reliability_note": "Records an allied communication and public-facing rationale, not the complete internal decision process.",
+      "expected_observability": "How the President explained the choice to a key ally, including action, pause, and escalation considerations.",
+      "relevance_to_question": "Separates alliance-facing justification from reasons independently recorded in internal meetings."
+    }
+  ],
+  "rival_interpretations": [
+    {
+      "interpretation": "Escalation control and coercive diplomacy primarily drove the quarantine choice.",
+      "supporting_sources": ["executive decision records", "allied leader communication"],
+      "discriminating_implication": "Decision records should repeatedly connect quarantine to time, reversibility, bargaining, and reduced risk of Soviet casualties or retaliation."
+    },
+    {
+      "interpretation": "Military uncertainty and the operational consequences of an incomplete strike primarily drove the choice.",
+      "supporting_sources": ["executive decision records", "formal national-security records"],
+      "discriminating_implication": "The pivotal record should emphasize inability to destroy all missiles and an air strike's likely progression to invasion."
+    },
+    {
+      "interpretation": "Alliance, legal, and political legitimacy primarily made quarantine preferable.",
+      "supporting_sources": ["formal national-security records", "allied leader communication"],
+      "discriminating_implication": "The decisive rationale should turn on consultation, authorization, lawful presentation, or avoidance of surprise-attack stigma."
+    }
+  ],
+  "observability_notes": [
+    "The packet is strong for reasons spoken and recorded in central meetings, but no meeting memorandum is treated as a complete transcript.",
+    "Documents share an official editorial work and may share underlying authors or derivative notes; repetition is not independent corroboration by default.",
+    "Post-decision explanations may reflect both original reasoning and subsequent rationalization."
+  ],
+  "known_gaps": [
+    {
+      "missing_source_class": "Complete verbatim ExComm recordings and transcripts for the entire focal window",
+      "why_it_matters": "Would improve speaker-level completeness and distinguish omitted discussion from true silence.",
+      "expected_location": "John F. Kennedy Presidential Library recordings and authenticated transcript editions.",
+      "priority": "high"
+    },
+    {
+      "missing_source_class": "Private presidential reflections not expressed in recorded meetings",
+      "why_it_matters": "Could reveal motives or weighting absent from official deliberation records.",
+      "expected_location": "Private diaries, correspondence, or later oral histories, with retrospective reliability limits.",
+      "priority": "medium"
+    }
+  ],
+  "pre_specified_tests": [
+    {
+      "test_name": "Escalation-space decision trace",
+      "target_rival_pair": "escalation control vs military feasibility",
+      "expected_trace": "Recorded preference for quarantine because it creates time, limits immediate casualties, preserves negotiation, or avoids an escalatory chain.",
+      "contrary_trace": "Quarantine is selected chiefly because a strike cannot destroy the targets or because invasion is operationally required, without the escalation-space reasoning carrying the choice.",
+      "source_classes": ["executive meeting records", "NSC records"]
+    },
+    {
+      "test_name": "Strike-feasibility failed hoop",
+      "target_rival_pair": "military feasibility vs legitimacy",
+      "expected_trace": "Military or intelligence advice states that an air strike cannot reliably eliminate all missiles and therefore entails invasion or unacceptable operational uncertainty.",
+      "contrary_trace": "The strike is recorded as operationally adequate but rejected mainly for legal, alliance, or reputational reasons.",
+      "source_classes": ["executive meeting records", "military advice"]
+    },
+    {
+      "test_name": "Legitimacy constraint trace",
+      "target_rival_pair": "alliance/legal legitimacy vs escalation control",
+      "expected_trace": "Recorded decision reasoning makes OAS, UN, allied, legal, or surprise-attack legitimacy necessary to the chosen course.",
+      "contrary_trace": "The same records treat legitimacy as presentation after a choice made for escalation control or feasibility reasons.",
+      "source_classes": ["NSC records", "allied communication", "executive meeting records"]
+    }
+  ],
+  "proposed_next_steps": [
+    "Acquire the six predeclared FRUS documents and assemble them with exact source markers.",
+    "In the successor evaluation, inspect source opportunity separately for each proposed silence before any numerical update.",
+    "Acquire authenticated ExComm audio/transcripts only as a separately versioned expansion."
+  ],
+  "limitations": [
+    "This bounded official documentary packet is not the complete ExComm record.",
+    "The rival mechanisms may be conjunctural; comparative support must not be reported as mutually exclusive truth probability."
+  ]
+}

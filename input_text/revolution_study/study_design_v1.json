@@ -1,0 +1,122 @@
+{
+  "schema_version": "revolution-study-design/v1",
+  "question": {
+    "study_id": "revolution_discovery_v1",
+    "title": "Comparative discovery study of revolutionary transformation",
+    "research_question": "Across bounded revolutionary and comparison episodes, what combinations and sequences of conditions distinguish episodes that establish a materially different governing order from episodes that do not?",
+    "unit_of_analysis": "One bounded revolutionary episode or theoretically relevant comparison episode, not one Wikipedia article and not one polity across all time.",
+    "population_scope": "Episodes discoverable through the declared English Wikipedia surfaces that involve sustained challenges to incumbent political authority or comparison events capable of clarifying the boundary of revolutionary transformation.",
+    "geographic_scope": "Global discovery scope; later comparative selection must justify regional, institutional, and source-regime comparability rather than assume it.",
+    "temporal_scope": "No ex ante historical start year. Discovery includes completed episodes returned by the declared surfaces. Ongoing episodes may remain candidates but cannot receive a completed transformation outcome; later selection must justify chronological comparability.",
+    "outcome_ontology": {
+      "revolutionary_transformation": "Within the bounded episode, challengers displaced the incumbent sovereign political order and established a materially different governing authority or order. The judgment concerns realized institutional transformation, not whether an article or participant uses the word revolution.",
+      "non_transformation": "Within the bounded episode, the challenge did not displace the incumbent sovereign political order and establish a materially different governing authority or order, including suppressed attempts and mobilizations that ended without the defined transformation.",
+      "indeterminate": "The discovery corpus does not support a defensible directional judgment about the defined outcome, the episode boundary is unresolved, or competing descriptions cannot be adjudicated at this source stage.",
+      "ongoing_episode": "An episode without an observable endpoint may be retained for discovery but cannot be coded as a completed revolutionary transformation or non-transformation.",
+      "assessment_criteria": [
+        "Identify the incumbent sovereign political order at the episode start.",
+        "Identify whether and how that order was displaced within the bounded episode.",
+        "Identify the governing authority or order established by the episode endpoint.",
+        "Assess material institutional difference and realized authority using exact source anchors.",
+        "Record uncertainty and use indeterminate when the discovery sources cannot sustain the judgment."
+      ],
+      "exclusions": [
+        "A label such as revolution, rebellion, coup, protest, victory, or defeat is not itself an outcome code.",
+        "Policy change, leadership turnover, territorial control, or mass mobilization alone does not establish revolutionary transformation.",
+        "Later historical success or failure outside the bounded episode cannot silently change the episode outcome.",
+        "Normative approval, scale of violence, and historical importance are not outcome criteria."
+      ],
+      "fixed_duration_threshold": null
+    },
+    "intended_comparison": "Build a discovery corpus with defensible transformation and non-transformation variation, then select theoretically comparable cases for structured, focused cross-case comparison and within-case process tracing.",
+    "later_estimand": "Configuration- and mechanism-conditional contrasts among deliberately selected cases; no population average treatment effect or prevalence estimate is licensed by this discovery design.",
+    "non_claims": [
+      "The English Wikipedia discovery corpus is not a representative sample of all revolutionary episodes.",
+      "Discovery articles are not sufficient source packets for confirmatory process tracing.",
+      "Provisional outcome labels do not establish why an outcome occurred.",
+      "Selection roles do not follow mechanically from outcome status.",
+      "The design does not estimate a population probability, average causal effect, or universal law of revolution.",
+      "The design does not claim language-general, region-general, or era-general coverage."
+    ]
+  },
+  "selection_design": {
+    "design_id": "revolution_selection_v1",
+    "study_id": "revolution_discovery_v1",
+    "revision": 1,
+    "status": "frozen",
+    "frozen_at": "2026-08-11T17:30:00-07:00",
+    "frozen_before_acquisition": true,
+    "discovery_language_scope": "English Wikipedia",
+    "discovery_surfaces": [
+      {
+        "surface_id": "revolutions_rebellions",
+        "label": "List of revolutions and rebellions",
+        "kind": "candidate_enumeration",
+        "url": "https://en.wikipedia.org/wiki/List_of_revolutions_and_rebellions",
+        "language": "en",
+        "purpose": "Enumerate the broad labeled universe without treating the list's terminology or result cells as validated case outcomes.",
+        "candidate_contribution": "Potential revolutionary transformations, failed attempts, rebellions, uprisings, and ambiguous boundary cases.",
+        "outcome_coding_prohibited": true
+      },
+      {
+        "surface_id": "coups_attempts",
+        "label": "List of coups and coup attempts",
+        "kind": "comparison_frame",
+        "url": "https://en.wikipedia.org/wiki/List_of_coups_and_coup_attempts",
+        "language": "en",
+        "purpose": "Find elite seizure and failed-attempt comparison episodes that test the boundary between leadership replacement and revolutionary transformation.",
+        "candidate_contribution": "Potential negative, boundary, failed-attempt, and near-miss comparisons.",
+        "outcome_coding_prohibited": true
+      },
+      {
+        "surface_id": "protests_21c",
+        "label": "List of protests in the 21st century",
+        "kind": "comparison_frame",
+        "url": "https://en.wikipedia.org/wiki/List_of_protests_in_the_21st_century",
+        "language": "en",
+        "purpose": "Find mass-mobilization comparison episodes without assuming that mobilization constitutes or fails to constitute revolutionary transformation.",
+        "candidate_contribution": "Potential non-transformation, near-miss, and scope-boundary comparisons in a bounded modern period.",
+        "outcome_coding_prohibited": true
+      }
+    ],
+    "inclusion_rules": [
+      "Retain every resolvable episode candidate exposed by the declared surfaces until a reasoned inclusion, exclusion, duplicate, overlap, or unavailable disposition is recorded.",
+      "Admit an episode definition only when its political authority challenge and provisional temporal boundary can be described with exact anchors from acquired revisions.",
+      "Retain candidates capable of supplying outcome variation or clarifying the conceptual boundary even when they were not labeled revolutions.",
+      "Retain indeterminate cases in the corpus inventory when uncertainty is genuine; do not force them into a comparison set."
+    ],
+    "exclusion_rules": [
+      "Exclude a navigation, umbrella, or disambiguation entry as a case when it cannot be resolved to a bounded episode; retain its source and disposition.",
+      "Exclude events outside the political-authority outcome construct, with an explicit rationale rather than a title or keyword rule.",
+      "Exclude ongoing episodes from completed-outcome comparison while retaining them as visibly pending candidates.",
+      "Do not promote an episode to the selected comparison merely to satisfy a count or role quota."
+    ],
+    "episode_boundary_rule": "Bound each case around one connected challenge to an identified incumbent political order and the point at which authority was transformed, the challenge was defeated or ended, or the result became indeterminate; preserve the rationale and competing boundary where material.",
+    "duplicate_episode_rule": "When several entries or pages describe the same bounded episode, create one case with multiple sources and record redirect or duplicate lineage rather than counting it repeatedly.",
+    "split_merge_rule": "Split an umbrella episode only when constituent challenges have independently defensible authority targets, temporal endpoints, and outcomes; merge nominally separate entries when they are inseparable phases of one authority contest. Record and review either judgment.",
+    "redirect_rule": "Resolve redirects to the canonical page and preserve the complete redirect lineage, requested title, page ID, and immutable revision identity.",
+    "cross_article_overlap_rule": "Record all material case-to-case and article-to-case overlap. Overlapping cases cannot enter the same comparison as independent observations without an explicit dependence treatment.",
+    "indeterminate_case_rule": "Keep indeterminate cases and their evidence gaps in the manifest, but do not use them to supply required outcome variation or silently recode them for estimator compatibility.",
+    "ongoing_episode_rule": "Retain ongoing candidates for completeness and future update, mark the unresolved endpoint, and block completed outcome classification until a defensible endpoint exists.",
+    "outcome_variation_requirement": "Any first selected comparative set must include at least one reviewed revolutionary_transformation episode and at least one reviewed non_transformation episode. This is a variation gate, not a numeric sample quota.",
+    "eligible_selection_roles": [
+      "positive_case",
+      "negative_case",
+      "failed_attempt",
+      "near_miss",
+      "deviant",
+      "most_likely",
+      "least_likely",
+      "typical",
+      "exploratory"
+    ],
+    "selection_role_rule": "Assign roles only relative to an explicit theoretical expectation and intended comparison after outcome review. Outcome status and selection role are separate fields: a non-transformation can be a near miss or least-likely case, and a transformation can be deviant or exploratory.",
+    "selection_limitations": [
+      "English Wikipedia coverage, editorial attention, list membership, and page granularity create unknown selection and survival biases.",
+      "The comparison frames are asymmetric in historical coverage and cannot define a common population without further design work.",
+      "Wikipedia is a discovery and orientation layer, not the final evidentiary base for within-case causal claims.",
+      "Global discovery does not imply that cases across eras, institutions, colonial settings, or source regimes are directly comparable.",
+      "Selection roles remain provisional until a theory and comparative contrast make them meaningful."
+    ]
+  }
+}

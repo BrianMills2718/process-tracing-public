@@ -1,0 +1,161 @@
+{
+  "stages": [
+    {
+      "stage_id": "s1",
+      "sequence_index": 1,
+      "label": "Barriers identified",
+      "description": "A 2022 commentary identified privacy, consent, misuse, credit, workload, and jurisdictional barriers to open psychiatric speech-data sharing.",
+      "approximate_date": "2022",
+      "stage_type": "precondition",
+      "status": "observed",
+      "evidence_ids": [
+        "c01_evi_consent_differentiated_responses",
+        "c01_evi_workload_funding_support",
+        "c01_evi_misuse_not_occurred_but_controls_possible",
+        "c01_evi_gdpr_jurisdiction_constraint"
+      ],
+      "prediction_ids": [
+        "pred_h1_01",
+        "pred_h2_01",
+        "pred_h3_01"
+      ],
+      "hypothesis_ids": [
+        "h1",
+        "h2",
+        "h3"
+      ]
+    },
+    {
+      "stage_id": "s2",
+      "sequence_index": 2,
+      "label": "Access-control infrastructure funded",
+      "description": "TalkBank states that AdminView was created with funding from a 2023 NIH FAIR grant.",
+      "approximate_date": "2023",
+      "stage_type": "implementation",
+      "status": "observed",
+      "evidence_ids": [
+        "c01_evi_adminview_nih_funding"
+      ],
+      "prediction_ids": [],
+      "hypothesis_ids": [
+        "h1",
+        "h2",
+        "h3"
+      ]
+    },
+    {
+      "stage_id": "s3",
+      "sequence_index": 3,
+      "label": "Graduated governance documented",
+      "description": "TalkBank guidance records IRB approval, participant consent, selectable access levels, password protection, and risk-specific restrictions for clinical, disability, and video data.",
+      "approximate_date": null,
+      "stage_type": "implementation",
+      "status": "observed",
+      "evidence_ids": [
+        "c02_evi_irb_consent_required",
+        "c02_evi_graduated_authorized_access",
+        "c02_evi_risk_specific_restrictions",
+        "c02_evi_video_consent_or_protection"
+      ],
+      "prediction_ids": [
+        "pred_h1_01",
+        "pred_h1_03",
+        "pred_h2_01",
+        "pred_h3_02"
+      ],
+      "hypothesis_ids": [
+        "h1",
+        "h2",
+        "h3"
+      ]
+    },
+    {
+      "stage_id": "s4",
+      "sequence_index": 4,
+      "label": "PsychosisBank controlled access",
+      "description": "TalkBank identifies PsychosisBank as requiring controlled access, a special interview, and proof of CITI training.",
+      "approximate_date": null,
+      "stage_type": "outcome",
+      "status": "observed",
+      "evidence_ids": [
+        "c01_evi_psychosisbank_controlled_requirements"
+      ],
+      "prediction_ids": [
+        "pred_h1_01",
+        "pred_h2_01",
+        "pred_h3_01"
+      ],
+      "hypothesis_ids": [
+        "h1",
+        "h2",
+        "h3"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e1",
+      "source_stage_id": "s1",
+      "target_stage_id": "s2",
+      "relationship": "The 2022 commentary and the 2023-funded AdminView system are documented in sequence.",
+      "status": "unresolved_link",
+      "evidence_ids": [
+        "c01_evi_consent_differentiated_responses",
+        "c01_evi_workload_funding_support",
+        "c01_evi_gdpr_jurisdiction_constraint",
+        "c01_evi_adminview_nih_funding"
+      ],
+      "hypothesis_ids": [
+        "h1",
+        "h2",
+        "h3"
+      ],
+      "reasoning": "The 2022 commentary identifies barriers to psychiatric speech-data sharing, and TalkBank states that AdminView was funded by an NIH FAIR grant in 2023.",
+      "missing_test": "Seek grant records, project correspondence, or contemporaneous minutes linking the identified barriers to the decision to create AdminView."
+    },
+    {
+      "edge_id": "e2",
+      "source_stage_id": "s2",
+      "target_stage_id": "s3",
+      "relationship": "TalkBank documents an NIH-funded access-control system and separate guidance governing consent, access levels, and risk-specific protections.",
+      "status": "unresolved_link",
+      "evidence_ids": [
+        "c01_evi_adminview_nih_funding",
+        "c02_evi_irb_consent_required",
+        "c02_evi_graduated_authorized_access",
+        "c02_evi_risk_specific_restrictions",
+        "c02_evi_video_consent_or_protection"
+      ],
+      "hypothesis_ids": [
+        "h1",
+        "h2",
+        "h3"
+      ],
+      "reasoning": "TalkBank states that AdminView was created with 2023 NIH FAIR funding, and TalkBank guidance records IRB, consent, selectable access, and risk-specific provisions.",
+      "missing_test": "Seek policy-change history or implementation records establishing whether the 2023 system produced these specific access rules, and identifying the operative rationale."
+    },
+    {
+      "edge_id": "e3",
+      "source_stage_id": "s3",
+      "target_stage_id": "s4",
+      "relationship": "TalkBank guidance records graduated and risk-sensitive access provisions, while TalkBank separately records controlled access requirements for PsychosisBank.",
+      "status": "unresolved_link",
+      "evidence_ids": [
+        "c02_evi_irb_consent_required",
+        "c02_evi_graduated_authorized_access",
+        "c02_evi_risk_specific_restrictions",
+        "c02_evi_video_consent_or_protection",
+        "c01_evi_psychosisbank_controlled_requirements"
+      ],
+      "hypothesis_ids": [
+        "h1",
+        "h2",
+        "h3"
+      ],
+      "reasoning": "TalkBank guidance records graduated and risk-sensitive access provisions, while TalkBank identifies PsychosisBank as requiring controlled access, a special interview, and CITI training proof.",
+      "missing_test": "Seek contemporaneous PsychosisBank decision records, consent materials, policy history, or interviews showing whether project-specific deliberation, an external requirement, or prior routine produced the controlled-access design."
+    }
+  ],
+  "established_summary": "The corpus observes a 2022 commentary identifying barriers, a 2023 NIH-funded AdminView system, TalkBank governance provisions, and PsychosisBank controlled-access requirements. These observations establish the documented stages but not the causal transitions among them.",
+  "unresolved_summary": "The corpus does not connect the identified barriers to AdminView, AdminView to the specific governance provisions, or those provisions to PsychosisBank's requirements. Project records are needed to distinguish burden and risk deliberation, external rules, and prior routine."
+}

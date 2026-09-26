@@ -1,0 +1,430 @@
+{
+  "schema_version": "qc-neutral-theory-input/1",
+  "producer": {
+    "repository": "BrianMills2718/qc",
+    "revision": "d921baaf6f2b661e68d24aa243ee05da7fbe1823",
+    "source_route": "/public/theory/brumaire-roundtrip/data",
+    "source_read_schema_version": "brumaire-theory-roundtrip-read/1"
+  },
+  "neutral_theory_sha256": "e55bce040f22992d271ff945163940081ce03319d3df6428a7606d3672481f4e",
+  "research_question": "Why did the French Revolution culminate in Napoleon Bonaparte's 18 Brumaire coup and the Consulate rather than a stable parliamentary republic, a revived Jacobin-dominated republic, or a royalist restoration?",
+  "allowed_use": "process_tracing_theory_first_hypothesis_generation",
+  "excluded_inferences": [
+    "The propositions are not evidence about the 18 Brumaire case.",
+    "The neutral theory representation is not a Process Tracing verdict.",
+    "Reuse of the historical case is an integration observation, not independent confirmation."
+  ],
+  "neutral_theory": {
+    "id": "brumaire-rivals-pretest-v1",
+    "theory_id": "brumaire-rival-explanations",
+    "version": "1",
+    "status": "draft",
+    "vocabularies": [
+      {
+        "namespace": "core",
+        "terms": [
+          "case_scope",
+          "pre_test_hypothesis",
+          "explanatory",
+          "condition",
+          "mechanism",
+          "outcome",
+          "process_sequence",
+          "hypothesized"
+        ]
+      },
+      {
+        "namespace": "brumaire",
+        "terms": [
+          "condition",
+          "mechanism",
+          "outcome",
+          "explains_through"
+        ]
+      }
+    ],
+    "authoritative_sources": [
+      "sha256:17718b96cc12dcc0556277aeb0160a7bc22aa32905635ebac8bfa5176a330c03"
+    ],
+    "concepts": [
+      {
+        "id": "case-18-brumaire",
+        "label": "18 Brumaire case",
+        "definition": "The coup and constitutional transition in the frozen 1799 case window.",
+        "kind": {
+          "namespace": "core",
+          "term": "case_scope"
+        },
+        "aliases": []
+      },
+      {
+        "id": "h1-condition",
+        "label": "Fragmented civilian elites faced a weak constitutional order.",
+        "definition": "Fragmented civilian elites faced a weak constitutional order.",
+        "kind": {
+          "namespace": "brumaire",
+          "term": "condition"
+        },
+        "aliases": []
+      },
+      {
+        "id": "h1-mechanism",
+        "label": "They coordinated a constitutional revision and recruited Napoleon as military leverage.",
+        "definition": "They coordinated a constitutional revision and recruited Napoleon as military leverage.",
+        "kind": {
+          "namespace": "brumaire",
+          "term": "mechanism"
+        },
+        "aliases": []
+      },
+      {
+        "id": "h1-outcome",
+        "label": "Representative power was reduced and executive dominance institutionalized.",
+        "definition": "Representative power was reduced and executive dominance institutionalized.",
+        "kind": {
+          "namespace": "brumaire",
+          "term": "outcome"
+        },
+        "aliases": []
+      },
+      {
+        "id": "h2-condition",
+        "label": "Napoleon controlled military force during a legislative crisis.",
+        "definition": "Napoleon controlled military force during a legislative crisis.",
+        "kind": {
+          "namespace": "brumaire",
+          "term": "condition"
+        },
+        "aliases": []
+      },
+      {
+        "id": "h2-mechanism",
+        "label": "Coercion and elite brokerage translated military control into legality.",
+        "definition": "Coercion and elite brokerage translated military control into legality.",
+        "kind": {
+          "namespace": "brumaire",
+          "term": "mechanism"
+        },
+        "aliases": []
+      },
+      {
+        "id": "h2-outcome",
+        "label": "The settlement concentrated appointment and decision power in Napoleon.",
+        "definition": "The settlement concentrated appointment and decision power in Napoleon.",
+        "kind": {
+          "namespace": "brumaire",
+          "term": "outcome"
+        },
+        "aliases": []
+      },
+      {
+        "id": "h3-condition",
+        "label": "Weak republican institutions retained plausible alternative paths before Brumaire.",
+        "definition": "Weak republican institutions retained plausible alternative paths before Brumaire.",
+        "kind": {
+          "namespace": "brumaire",
+          "term": "condition"
+        },
+        "aliases": []
+      },
+      {
+        "id": "h3-mechanism",
+        "label": "The crisis disrupted coordination and closed those paths through procedural rupture.",
+        "definition": "The crisis disrupted coordination and closed those paths through procedural rupture.",
+        "kind": {
+          "namespace": "brumaire",
+          "term": "mechanism"
+        },
+        "aliases": []
+      },
+      {
+        "id": "h3-outcome",
+        "label": "The Consulate became viable after alternative trajectories were eliminated.",
+        "definition": "The Consulate became viable after alternative trajectories were eliminated.",
+        "kind": {
+          "namespace": "brumaire",
+          "term": "outcome"
+        },
+        "aliases": []
+      }
+    ],
+    "propositions": [
+      {
+        "id": "h1",
+        "authoritative_statement": "Fragmented civilian elites coordinated to revise the constitution, using Napoleon as an instrument to secure property and order before converting the revision into a stronger executive regime.",
+        "root_component_ref": "h1-explanation",
+        "epistemic_status": {
+          "namespace": "core",
+          "term": "pre_test_hypothesis"
+        },
+        "components": [
+          {
+            "id": "h1-explanation",
+            "component_type": "relation",
+            "predicate": {
+              "namespace": "brumaire",
+              "term": "explains_through"
+            },
+            "relation_family": {
+              "namespace": "core",
+              "term": "explanatory"
+            },
+            "participants": [
+              {
+                "role": {
+                  "namespace": "core",
+                  "term": "condition"
+                },
+                "component_ref": "h1-condition-ref",
+                "order": null
+              },
+              {
+                "role": {
+                  "namespace": "core",
+                  "term": "mechanism"
+                },
+                "component_ref": "h1-mechanism-ref",
+                "order": null
+              },
+              {
+                "role": {
+                  "namespace": "core",
+                  "term": "outcome"
+                },
+                "component_ref": "h1-outcome-ref",
+                "order": null
+              }
+            ],
+            "temporal_form": {
+              "namespace": "core",
+              "term": "process_sequence"
+            },
+            "polarity": null,
+            "modality": {
+              "namespace": "core",
+              "term": "hypothesized"
+            }
+          },
+          {
+            "id": "h1-condition-ref",
+            "component_type": "reference",
+            "referent_ref": "h1-condition",
+            "referent_kind": "concept",
+            "proposition_denotation": null,
+            "theory_version_ref": null,
+            "label": "Fragmented civilian elites faced a weak constitutional order."
+          },
+          {
+            "id": "h1-mechanism-ref",
+            "component_type": "reference",
+            "referent_ref": "h1-mechanism",
+            "referent_kind": "concept",
+            "proposition_denotation": null,
+            "theory_version_ref": null,
+            "label": "They coordinated a constitutional revision and recruited Napoleon as military leverage."
+          },
+          {
+            "id": "h1-outcome-ref",
+            "component_type": "reference",
+            "referent_ref": "h1-outcome",
+            "referent_kind": "concept",
+            "proposition_denotation": null,
+            "theory_version_ref": null,
+            "label": "Representative power was reduced and executive dominance institutionalized."
+          }
+        ],
+        "scope_refs": [
+          "case-18-brumaire"
+        ],
+        "provenance_refs": [
+          "sha256:17718b96cc12dcc0556277aeb0160a7bc22aa32905635ebac8bfa5176a330c03",
+          "pt-hypothesis:h1"
+        ]
+      },
+      {
+        "id": "h2",
+        "authoritative_statement": "Napoleon Bonaparte converted military prestige and troop control into personal rule, using intimidation and elite brokers to transform a constitutional crisis into the Consulate.",
+        "root_component_ref": "h2-explanation",
+        "epistemic_status": {
+          "namespace": "core",
+          "term": "pre_test_hypothesis"
+        },
+        "components": [
+          {
+            "id": "h2-explanation",
+            "component_type": "relation",
+            "predicate": {
+              "namespace": "brumaire",
+              "term": "explains_through"
+            },
+            "relation_family": {
+              "namespace": "core",
+              "term": "explanatory"
+            },
+            "participants": [
+              {
+                "role": {
+                  "namespace": "core",
+                  "term": "condition"
+                },
+                "component_ref": "h2-condition-ref",
+                "order": null
+              },
+              {
+                "role": {
+                  "namespace": "core",
+                  "term": "mechanism"
+                },
+                "component_ref": "h2-mechanism-ref",
+                "order": null
+              },
+              {
+                "role": {
+                  "namespace": "core",
+                  "term": "outcome"
+                },
+                "component_ref": "h2-outcome-ref",
+                "order": null
+              }
+            ],
+            "temporal_form": {
+              "namespace": "core",
+              "term": "process_sequence"
+            },
+            "polarity": null,
+            "modality": {
+              "namespace": "core",
+              "term": "hypothesized"
+            }
+          },
+          {
+            "id": "h2-condition-ref",
+            "component_type": "reference",
+            "referent_ref": "h2-condition",
+            "referent_kind": "concept",
+            "proposition_denotation": null,
+            "theory_version_ref": null,
+            "label": "Napoleon controlled military force during a legislative crisis."
+          },
+          {
+            "id": "h2-mechanism-ref",
+            "component_type": "reference",
+            "referent_ref": "h2-mechanism",
+            "referent_kind": "concept",
+            "proposition_denotation": null,
+            "theory_version_ref": null,
+            "label": "Coercion and elite brokerage translated military control into legality."
+          },
+          {
+            "id": "h2-outcome-ref",
+            "component_type": "reference",
+            "referent_ref": "h2-outcome",
+            "referent_kind": "concept",
+            "proposition_denotation": null,
+            "theory_version_ref": null,
+            "label": "The settlement concentrated appointment and decision power in Napoleon."
+          }
+        ],
+        "scope_refs": [
+          "case-18-brumaire"
+        ],
+        "provenance_refs": [
+          "sha256:17718b96cc12dcc0556277aeb0160a7bc22aa32905635ebac8bfa5176a330c03",
+          "pt-hypothesis:h2"
+        ]
+      },
+      {
+        "id": "h3",
+        "authoritative_statement": "Specific episodes during the 19 Brumaire crisis closed previously viable republican paths, making the Consulate the contingent result of institutional breakdown rather than the predetermined product of elite design or personal ambition.",
+        "root_component_ref": "h3-explanation",
+        "epistemic_status": {
+          "namespace": "core",
+          "term": "pre_test_hypothesis"
+        },
+        "components": [
+          {
+            "id": "h3-explanation",
+            "component_type": "relation",
+            "predicate": {
+              "namespace": "brumaire",
+              "term": "explains_through"
+            },
+            "relation_family": {
+              "namespace": "core",
+              "term": "explanatory"
+            },
+            "participants": [
+              {
+                "role": {
+                  "namespace": "core",
+                  "term": "condition"
+                },
+                "component_ref": "h3-condition-ref",
+                "order": null
+              },
+              {
+                "role": {
+                  "namespace": "core",
+                  "term": "mechanism"
+                },
+                "component_ref": "h3-mechanism-ref",
+                "order": null
+              },
+              {
+                "role": {
+                  "namespace": "core",
+                  "term": "outcome"
+                },
+                "component_ref": "h3-outcome-ref",
+                "order": null
+              }
+            ],
+            "temporal_form": {
+              "namespace": "core",
+              "term": "process_sequence"
+            },
+            "polarity": null,
+            "modality": {
+              "namespace": "core",
+              "term": "hypothesized"
+            }
+          },
+          {
+            "id": "h3-condition-ref",
+            "component_type": "reference",
+            "referent_ref": "h3-condition",
+            "referent_kind": "concept",
+            "proposition_denotation": null,
+            "theory_version_ref": null,
+            "label": "Weak republican institutions retained plausible alternative paths before Brumaire."
+          },
+          {
+            "id": "h3-mechanism-ref",
+            "component_type": "reference",
+            "referent_ref": "h3-mechanism",
+            "referent_kind": "concept",
+            "proposition_denotation": null,
+            "theory_version_ref": null,
+            "label": "The crisis disrupted coordination and closed those paths through procedural rupture."
+          },
+          {
+            "id": "h3-outcome-ref",
+            "component_type": "reference",
+            "referent_ref": "h3-outcome",
+            "referent_kind": "concept",
+            "proposition_denotation": null,
+            "theory_version_ref": null,
+            "label": "The Consulate became viable after alternative trajectories were eliminated."
+          }
+        ],
+        "scope_refs": [
+          "case-18-brumaire"
+        ],
+        "provenance_refs": [
+          "sha256:17718b96cc12dcc0556277aeb0160a7bc22aa32905635ebac8bfa5176a330c03",
+          "pt-hypothesis:h3"
+        ]
+      }
+    ]
+  }
+}

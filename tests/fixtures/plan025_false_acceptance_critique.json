@@ -1,0 +1,160 @@
+{
+  "mechanism_trace_sha256": "4e91e1e7e99d131f91bc81bc3f106b5bb7c9f1d53bdf3cd9e9a7d0f340f4be09",
+  "stage_judgments": [
+    {
+      "stage_id": "s1",
+      "disposition": "accepted",
+      "reasoning": "All cited evidence directly describes constitutional and institutional failures of the Directory. The stage is well-grounded as a precondition.",
+      "recommendation": "Retain as observed precondition.",
+      "evidence_ids": [
+        "c04_evi_constitutional_organization_essentially_vicious",
+        "c05_evi_year_iii_encourages_attacks_and_violations",
+        "c06_evi_year3_constitution_ruins_liberty",
+        "c04_evi_directory_overthrown_30_prairial",
+        "c03_evi_after_fructidor_concentration",
+        "c04_evi_personal_security_and_commerce_insecure"
+      ],
+      "prediction_ids": [],
+      "missing_test": null
+    },
+    {
+      "stage_id": "s2",
+      "disposition": "accepted",
+      "reasoning": "The stage represents a reported claim of advance concertation, which is observed in the corpus. Its unresolved status is appropriate given the lack of direct evidence for the concertation itself.",
+      "recommendation": "Retain as unresolved stage representing the reported claim.",
+      "evidence_ids": [
+        "c03_evi_movement_concerted",
+        "c03_evi_ancients_constitutional_force"
+      ],
+      "prediction_ids": [
+        "pred_h1_01"
+      ],
+      "missing_test": null
+    },
+    {
+      "stage_id": "s3",
+      "disposition": "accepted",
+      "reasoning": "All cited evidence directly records the Ancients' transfer decree and Bonaparte's command. The stage is fully observed.",
+      "recommendation": "Retain as observed initiation.",
+      "evidence_ids": [
+        "c01_evi_articles_102_104_invoked",
+        "c01_evi_legislature_transferred",
+        "c01_evi_deliberation_forbidden_elsewhere",
+        "c01_evi_bonaparte_executes_decree",
+        "c01_evi_troops_under_bonaparte"
+      ],
+      "prediction_ids": [],
+      "missing_test": null
+    },
+    {
+      "stage_id": "s4",
+      "disposition": "accepted",
+      "reasoning": "All cited evidence directly describes the Saint-Cloud crisis, including procedural opening, obstruction, assault, and evacuation. The stage is well-grounded.",
+      "recommendation": "Retain as observed consolidation. Consider adding evidence of Barras's resignation (c01_evi_barras_resigns) to fully capture the crisis.",
+      "evidence_ids": [
+        "c01_evi_oath_roll_call_adopted",
+        "c01_evi_majority_confirmed",
+        "c01_evi_president_threatened",
+        "c01_evi_bonaparte_enters_unarmed",
+        "c02_evi_attack_bonaparte",
+        "c02_evi_grenadiers_shield_bonaparte",
+        "c02_evi_majority_silenced",
+        "c02_evi_council_ceases_and_evacuation"
+      ],
+      "prediction_ids": [],
+      "missing_test": null
+    },
+    {
+      "stage_id": "s5",
+      "disposition": "accepted",
+      "reasoning": "All cited evidence directly records the reconvening and adoption of the Consular settlement, including the abolition of the Directory, creation of the consular commission, adjournment, and interim commissions. The stage is fully observed.",
+      "recommendation": "Retain as observed outcome.",
+      "evidence_ids": [
+        "c02_evi_orangery_reconvening",
+        "c02_evi_special_commission_referral",
+        "c06_evi_resolution_adopted_article_by_article",
+        "c06_evi_directory_abolished_and_deputies_excluded",
+        "c06_evi_consular_commission_created",
+        "c06_evi_legislature_adjourned_to_ventose",
+        "c06_evi_joint_commissions_handle_urgent_business",
+        "c06_evi_constitutional_revision_ordered",
+        "c06_evi_revision_bounded_by_republican_principles",
+        "c07_evi_25_member_commissions_created",
+        "c07_evi_consuls_introduced_to_council",
+        "c07_evi_extraordinary_magistracy_created",
+        "c07_evi_three_month_reporting_horizon",
+        "c07_evi_adjournment_formally_declared",
+        "c07_evi_consuls_repeat_oath"
+      ],
+      "prediction_ids": [],
+      "missing_test": null
+    }
+  ],
+  "edge_judgments": [
+    {
+      "edge_id": "e1",
+      "disposition": "accepted",
+      "recommended_status": "observed_sequence",
+      "evidence_assessment": "temporal_order_only",
+      "reasoning": "The corpus shows that constitutional failure was diagnosed before the concertation was reported, but does not show that failure caused the concertation. Only temporal order is established.",
+      "missing_test": null
+    },
+    {
+      "edge_id": "e2",
+      "disposition": "accepted",
+      "recommended_status": "contested_causal_link",
+      "evidence_assessment": "contested_transition",
+      "reasoning": "The report states the movement was concerted and executed in the Ancients by constitutional force, but rivals disagree on whether this prior concertation was decisive for the outcome. The transition is observed but its causal interpretation is contested.",
+      "missing_test": null
+    },
+    {
+      "edge_id": "e3",
+      "disposition": "accepted",
+      "recommended_status": "supported_causal_link",
+      "evidence_assessment": "direct_transition",
+      "reasoning": "The transfer decree directly produced the Saint-Cloud sitting and placed troops under Bonaparte, establishing a clear causal sequence. The evidence shows an operational action that produces the next stage.",
+      "missing_test": null
+    },
+    {
+      "edge_id": "e4",
+      "disposition": "accepted",
+      "recommended_status": "contested_causal_link",
+      "evidence_assessment": "contested_transition",
+      "reasoning": "The crisis led to the reconvening and settlement, but the mechanism is contested: h4 emphasizes Napoleon's coercion, h5 emphasizes collapse of resistance, h1 emphasizes civilian design. The transition is observed but its causal interpretation is contested.",
+      "missing_test": null
+    },
+    {
+      "edge_id": "e5",
+      "disposition": "accepted",
+      "recommended_status": "unresolved_link",
+      "evidence_assessment": "endpoint_only",
+      "reasoning": "The corpus observes the endpoints (prior concertation report and Consular settlement) but does not test the direct causal link from prior concertation to the settlement bypassing the crisis.",
+      "missing_test": "The corpus does not test whether the prior civilian agreement was sufficient to produce the Consular settlement without the Saint-Cloud crisis."
+    }
+  ],
+  "omission_findings": [
+    {
+      "finding_id": "om_001",
+      "severity": "advisory",
+      "target_type": "stage",
+      "grounding": "directly_observed",
+      "description": "The resignation of Barras from the Executive Directory on 19 Brumaire is an observed event not represented as a stage or included in any existing stage's evidence. It is a distinct moment of executive collapse that is part of the crisis.",
+      "evidence_ids": [
+        "c01_evi_barras_resigns"
+      ],
+      "hypothesis_ids": [
+        "h4",
+        "h5"
+      ],
+      "prediction_ids": [
+        "pred_h5_01"
+      ],
+      "recommendation": "Include the resignation as part of s4 or as a separate stage to fully capture the executive collapse.",
+      "missing_test": null
+    }
+  ],
+  "repair_constraint_judgments": [],
+  "recommended_established_summary": "The corpus establishes that constitutional and institutional failure of the Directory preceded reports of an advance-concerted constitutional movement. The Ancients then decreed the transfer of the legislature to Saint-Cloud and placed troops under Bonaparte's command, a supported causal link. At Saint-Cloud, the Five Hundred opened procedurally but faced obstruction and violence, leading to the evacuation of the chamber. The majority reconvened and adopted a settlement creating the provisional Consulate with a collective executive, adjourned legislature, and interim commissions for urgent business and constitutional revision bounded by republican principles.",
+  "recommended_unresolved_summary": "The causal interpretation of the prior concertation remains unresolved: the corpus does not test whether the prior civilian agreement was sufficient to produce the Consular settlement without the Saint-Cloud crisis. The transition from the crisis to the settlement is contested: rivals disagree on whether Napoleon's coercive intervention, the collapse of republican resistance, or the civilian coalition's prior design was the decisive mechanism. Additionally, the resignation of Barras is an observed event not yet integrated into the DAG.",
+  "overall_assessment": "The candidate DAG adequately represents the observed sequence of events from Directory failure to the Consular settlement. Edges are appropriately classified given the evidence, with one supported causal link (transfer decree to Saint-Cloud crisis) and two contested transitions reflecting rival interpretations. The unresolved link from prior concertation to the settlement identifies a key evidence gap. One advisory omission is noted for the Barras resignation."
+}

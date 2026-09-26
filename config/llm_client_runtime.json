@@ -1,0 +1,6 @@
+{
+  "schema_version": "1.0",
+  "package": "llm_client",
+  "revision": "d54f9294663c7d85b50afd86d4446e48bb262c57",
+  "require_clean_worktree": true
+}

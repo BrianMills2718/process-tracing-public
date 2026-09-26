@@ -1,0 +1,33 @@
+schema_version: 1.0.0
+project_id: project-process-tracing
+display_name: Van Evera Process Tracing
+context_epoch: 1
+revision_policy:
+  development: moving_checkout
+  evidence: exact_revision
+repositories:
+  - repository_id: process_tracing
+    role: primary
+    workspace: default
+    authority_entrypoints:
+      - CLAUDE.md
+      - docs/INITIATIVE_ROADMAP.md
+      - docs/CURRENT_STATUS.md
+      - docs/plans/CLAUDE.md
+    contract_seams: []
+  - repository_id: llm_client
+    role: supporting
+    workspace: on_claim
+    authority_entrypoints:
+      - CLAUDE.md
+      - README.md
+    contract_seams:
+      - python-package:llm_client
+  - repository_id: mixed_methods_workbench
+    role: supporting
+    workspace: on_claim
+    authority_entrypoints:
+      - CLAUDE.md
+      - README.md
+    contract_seams:
+      - pt_export_v2

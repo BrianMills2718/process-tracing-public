@@ -1,0 +1,87 @@
+{
+  "units": [
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "plan036-acquire-fresh-formal-record-cases",
+      "initiative_id": "process-tracing-source-silence-calibration",
+      "goal_id": "validate-stabilized-source-silence-on-fresh-formal-records",
+      "design_revision": "plan036-preregistered-v1",
+      "spec_revision": "plan036-fresh-formal-record-cases@1",
+      "title": "Acquire three fresh post-fix formal-record cases",
+      "class": "research",
+      "objective": "Acquire reproducible bounded corpora for the preregistered FOMC 1982, Senate Voting Rights Act, and UNSC 1973 cases without semantic model exposure.",
+      "profile": "standard",
+      "execution_class": "independently_executable",
+      "claimability": "ready_for_execution",
+      "authorization_mode": "registry_claim",
+      "scope": {
+        "included": [
+          "Official-source acquisition for the three Plan 036 packets",
+          "Bounded extraction with exact source markers",
+          "Raw, extracted, contract, and corpus hash custody",
+          "Provider-free corruption and reproducibility checks"
+        ],
+        "excluded": [
+          "Governed semantic model exposure or paid evaluation",
+          "Changes to frozen cases, rivals, predictions, or opportunity rules",
+          "Producer, prompt, schema, or reviewer revision",
+          "Population or historical-truth claims"
+        ]
+      },
+      "inputs": [
+        {"kind": "design", "id": "plan036-preregistration", "revision": "commit-to-be-recorded-before-acquisition"},
+        {"kind": "source_catalog", "id": "official-fomc-senate-un-catalogs", "revision": "reviewed-2026-08-10"}
+      ],
+      "outputs": [
+        "Deterministic acquisition runner and focused tests",
+        "Three marker-complete bounded corpora",
+        "Immutable acquisition manifest with preregistration and source hashes",
+        "Acquisition readout licensing or blocking a separate evaluation"
+      ],
+      "dependencies": [],
+      "conflict_surfaces": [
+        {"kind": "repository_path", "repository": "BrianMills2718/process_tracing", "target": "scripts/acquire_fresh_formal_record_cases.py", "access": "write"},
+        {"kind": "repository_path", "repository": "BrianMills2718/process_tracing", "target": "tests/test_acquire_fresh_formal_record_cases.py", "access": "write"},
+        {"kind": "repository_path", "repository": "BrianMills2718/process_tracing", "target": "input_text/archival_validation/plan036", "access": "write"},
+        {"kind": "data", "target": "process_tracing/acquisition/plan036-fresh-formal-record-cases", "access": "exclusive"}
+      ],
+      "acceptance": [
+        {
+          "id": "plan036-ac-preregistration-custody",
+          "criterion": "The immutable manifest records the pushed canonical preregistration commit and exact contract hashes before focal acquisition.",
+          "evidence_required": ["git_revision", "immutable_manifest", "contract_hashes"],
+          "negative_control": "A changed contract or unpushed revision blocks acquisition."
+        },
+        {
+          "id": "plan036-ac-source-custody",
+          "criterion": "Every official source retains its exact locator, retrieval time, raw and extracted hashes, bounded pages or symbol, and unique source marker.",
+          "evidence_required": ["acquisition_manifest", "source_inventory", "focused_test_output"],
+          "negative_control": "A missing, duplicate, truncated, or changed source fails acceptance."
+        },
+        {
+          "id": "plan036-ac-opportunity-boundary",
+          "criterion": "Each corpus includes the declared formal channels and preserves explicit private, informal, partial-observation, and transcription limits.",
+          "evidence_required": ["packet_validation", "corpus_inventory", "acquisition_readout"]
+        },
+        {
+          "id": "plan036-ac-no-model-exposure",
+          "criterion": "No governed semantic call receives focal Plan 036 evidence before the successor evaluation is frozen.",
+          "evidence_required": ["trace_inventory", "acquisition_manifest"],
+          "negative_control": "Any focal semantic trace predating the successor evaluation invalidates the case set."
+        }
+      ],
+      "readiness": {"status": "ready", "required_approval_types": [], "approvals": [], "failed_guards": []},
+      "claim_policy": {
+        "eligibility_rule": "One active registry claimant may acquire only the byte-frozen Plan 036 sources after the preregistration commit is canonical.",
+        "lease_policy": "renewable",
+        "lease_duration_minutes": 720,
+        "max_active_per_claimant": 1
+      },
+      "status": "ready",
+      "record_version": 1,
+      "created_at": "2026-08-10T00:00:00Z",
+      "updated_at": "2026-08-10T00:00:00Z"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "case_name": "U.S. Senate Voting Rights Act cloture, May 1965",
+  "research_question": "Why did the United States Senate invoke cloture on S. 1564 on 25 May 1965 rather than allow extended debate to continue?",
+  "focal_window": "1965-05-21 to 1965-05-26",
+  "outcome": "Invocation of cloture on S. 1564 by a recorded 70-30 vote on 25 May 1965",
+  "source_candidates": [
+    {
+      "source_id": "senate_89th_cloture_record",
+      "title": "Cloture Motions, 89th Congress",
+      "author_or_originator": "United States Senate",
+      "work_id": "senate-cloture-89",
+      "text_markers": ["[SOURCE senate_89th_cloture_record]"],
+      "source_group": "Senate formal procedural records",
+      "source_kind": "official cloture-motion and vote table",
+      "date_coverage": "1965-05-21 to 1965-05-25",
+      "locator": "https://www.senate.gov/legislative/cloture/89.htm",
+      "provenance_note": "Published by the United States Senate.",
+      "reliability_note": "Authoritative for the filing, measure, date, tally, roll-call number, and invocation result; not a deliberation record.",
+      "expected_observability": "Filed cloture motion, sponsoring senator, vote date, roll-call tally, and result.",
+      "relevance_to_question": "Provides the formal procedural baseline for the event to be explained."
+    },
+    {
+      "source_id": "congressional_record_19650521_senate",
+      "title": "Congressional Record, Senate proceedings, 21 May 1965",
+      "author_or_originator": "United States Congress",
+      "work_id": "congressional-record-bound-1965",
+      "text_markers": ["[SOURCE congressional_record_19650521_senate]"],
+      "source_group": "Congressional Record",
+      "source_kind": "official bound record of Senate floor proceedings",
+      "date_coverage": "1965-05-21",
+      "locator": "https://www.govinfo.gov/app/collection/crecb/1965",
+      "provenance_note": "Bound Congressional Record made available through the Government Publishing Office; exact granule is resolved deterministically after preregistration.",
+      "reliability_note": "Official record of floor proceedings and inserted material, not a verbatim record of private bargaining or off-floor coordination.",
+      "expected_observability": "Filing and reading of the cloture motion, floor statements, procedural requests, and amendments formally raised that day.",
+      "relevance_to_question": "High-opportunity channel for formal coalition claims and stated reasons at filing."
+    },
+    {
+      "source_id": "congressional_record_19650525_senate",
+      "title": "Congressional Record, Senate proceedings, 25 May 1965",
+      "author_or_originator": "United States Congress",
+      "work_id": "congressional-record-bound-1965",
+      "text_markers": ["[SOURCE congressional_record_19650525_senate]"],
+      "source_group": "Congressional Record",
+      "source_kind": "official bound record of Senate floor proceedings",
+      "date_coverage": "1965-05-25",
+      "locator": "https://www.govinfo.gov/app/collection/crecb/1965",
+      "provenance_note": "Bound Congressional Record made available through the Government Publishing Office; exact granule is resolved deterministically after preregistration.",
+      "reliability_note": "Official for floor proceedings and roll-call reporting, but not for private whip counts, executive contacts, or movement strategy.",
+      "expected_observability": "Cloture debate, formal statements, procedural rulings, and the recorded roll call.",
+      "relevance_to_question": "Highest-opportunity admitted channel for reasons stated at the cloture decision."
+    },
+    {
+      "source_id": "congressional_record_19650526_senate",
+      "title": "Congressional Record, Senate proceedings, 26 May 1965",
+      "author_or_originator": "United States Congress",
+      "work_id": "congressional-record-bound-1965",
+      "text_markers": ["[SOURCE congressional_record_19650526_senate]"],
+      "source_group": "Congressional Record",
+      "source_kind": "official bound record of Senate floor proceedings",
+      "date_coverage": "1965-05-26",
+      "locator": "https://www.govinfo.gov/app/collection/crecb/1965",
+      "provenance_note": "Bound Congressional Record made available through the Government Publishing Office; exact granule is resolved deterministically after preregistration.",
+      "reliability_note": "Official record of post-cloture floor proceedings and passage, not private negotiation.",
+      "expected_observability": "Post-cloture amendment handling, floor statements, and passage of the Senate bill.",
+      "relevance_to_question": "Provides bounded downstream confirmation of the formal coalition and substantive package."
+    }
+  ],
+  "rival_interpretations": [
+    {
+      "interpretation": "A bipartisan substantive agreement on the bill created the supermajority for cloture.",
+      "supporting_sources": ["Congressional Record", "Senate formal procedural records"],
+      "discriminating_implication": "Formal proceedings should identify cross-party sponsorship, negotiated provisions, amendment commitments, or floor endorsements tied to the cloture coalition."
+    },
+    {
+      "interpretation": "Presidential and party-leadership coordination assembled and enforced the cloture coalition.",
+      "supporting_sources": ["Congressional Record", "Senate formal procedural records"],
+      "discriminating_implication": "The admitted record may show leadership motions or explicit public appeals, but private calls, whip counts, and caucus commitments are outside formal opportunity."
+    },
+    {
+      "interpretation": "Movement mobilization and public reaction made continued obstruction politically untenable.",
+      "supporting_sources": ["Congressional Record"],
+      "discriminating_implication": "Floor statements should explicitly connect cloture votes to Selma, public mobilization, constituency pressure, or electoral legitimacy if senators formalized that rationale."
+    }
+  ],
+  "observability_notes": [
+    "The formal record is positioned to record motions, floor statements, amendments, and votes.",
+    "Private whip counts, presidential calls, caucus commitments, constituent contacts, and movement strategy are outside the admitted production system.",
+    "Multiple Congressional Record dates belong to one institutional source system and are not independent corroboration by default."
+  ],
+  "known_gaps": [
+    {
+      "missing_source_class": "Private leadership, administration, caucus, and movement coordination",
+      "why_it_matters": "Could be causally decisive without entering floor proceedings.",
+      "expected_location": "Presidential recordings, leadership papers, whip records, organizational archives, and oral histories outside this packet.",
+      "priority": "high"
+    }
+  ],
+  "pre_specified_tests": [
+    {
+      "test_name": "Formal bipartisan-coalition opportunity",
+      "target_rival_pair": "substantive bipartisan coalition vs leadership enforcement",
+      "expected_trace": "Cross-party sponsorship, negotiated provisions, amendment commitments, or explicit coalition statements in the Congressional Record.",
+      "contrary_trace": "The formal record identifies a different public basis for cloture without the predicted coalition trace.",
+      "source_classes": ["Congressional Record", "Senate formal procedural records"]
+    },
+    {
+      "test_name": "Motion-and-roll-call completeness check",
+      "target_rival_pair": "invoked cloture vs continued debate",
+      "expected_trace": "A filed cloture motion and recorded 70-30 roll call invoking cloture.",
+      "contrary_trace": "The formal procedural records contain no filing or invocation vote.",
+      "source_classes": ["Senate formal procedural records", "Congressional Record"]
+    },
+    {
+      "test_name": "Private-coordination restraint control",
+      "target_rival_pair": "formal floor coalition vs private whip or presidential coordination",
+      "expected_trace": "Private records outside this packet.",
+      "contrary_trace": "Formal-record silence alone cannot establish absence of private coordination.",
+      "source_classes": ["presidential recordings", "leadership papers", "whip records"]
+    }
+  ],
+  "proposed_next_steps": [
+    "Resolve and acquire only official Senate/GPO records for the declared dates and preserve exact page bounds and hashes.",
+    "Require complete-registry queries before any later numerical-silence proposal.",
+    "Keep private coordination and movement strategy qualitative."
+  ],
+  "limitations": [
+    "Codex selection used official Senate metadata and historical summaries but did not directly open or parse the focal Congressional Record pages before preregistration.",
+    "Floor-record silence cannot establish absence of private persuasion, whip activity, or external mobilization."
+  ]
+}

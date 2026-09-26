@@ -1,0 +1,31 @@
+{
+  "trace_id": "plan051-canary-psychosisbank-r1",
+  "observed_run_id": "run_64d427f7a1a34766b548bf7eeaaae948",
+  "completed_at": "2026-09-24T16:32:50.707795+00:00",
+  "result_sha256": "e7d9f75db7092488edd45b8067f7323629b34d611509c4608156885df2da204d",
+  "immutable_field_sha256": {
+    "source_text_sha256": "6ae2671efe8480dc4dba324c4e2620c35cb518ce01a792963f6ecf965e5e9188",
+    "extraction": "ed09b2a200b82bb66b8ce47dc1a661af1608f64d9dd16015864ea9b594be4129",
+    "hypothesis_space": "96b3274b51a5c77c38faf848558e42aee2ec61b2bea7dad085de29a9bd4b5e95",
+    "inference_design": "86934970442e7b63bf54d209a3242f68f225f08014ae65bc087557e6a9b74e28",
+    "segmented_source": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "hypothesis_generation_view": "e3b6ece02d5b4f1ab2532e70655cc6ffba2bded42ddfcfffb6fd2e00070d3259",
+    "inference_status": "12471caa517c021a821a80241cc494dde19139b11b4465f6549c493e4ca95ec8",
+    "post_selection_evidence_ids": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "prior_specification": "f045083b99af6e84b8e4078f1cabd9da2321688d7064db13f8fcf5c3892cd21f",
+    "testing": "c7ac7a0f07fd5603b3ff0ac70fe8e90a7ab728553b79153055fff3f0b48e3279",
+    "effective_testing": "afe770723f0ed801924604d9a12d34af79e808d43eaca418f1d2c27096556031",
+    "absence": "a85b782dcf4f34a31cb077573c77bca4c7e07c358ebd7638ecfc9c1e9f8642ac",
+    "bayesian": "105828d236f06fff59aac7cbf68922950165de0ffdf45440654bd00cbbb6413c",
+    "source_packet": "bc55e016e54bd2f7841796cdffd100399390a3fcdca0f4bb9b4076d2104c6b82",
+    "source_coverage": "6855feb66913202408c6469f085a090e3d02f9871b945e6ca2862d5e6f2f64e5",
+    "partition_audit": "b7ce60229dd30722c8e6d1f2b1b51fa7cf19685db582a5facaa2c7cd73a46f53",
+    "partition_resolution": "a9ca42174b4444f85199998d1ef4ad8768f332863ba45402bbf2c1de809c4522",
+    "discriminator_audit_resolution": "ea16d311ff55e5074ce68e78d604812b6968c9066c15825c2e0f1bd4ae11f5e9",
+    "diagnostic_matrix": "b3e8e7abbe3ebb6921f6b6da14284eebc522a2caf0505b412898ea184496d9ee",
+    "refinement": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "is_refined": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
+    "refinement_status": "a334faa731182084eed9f1140847d01928327fea9a6fa7c18f582b2523f6e4fd",
+    "critic": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+  }
+}

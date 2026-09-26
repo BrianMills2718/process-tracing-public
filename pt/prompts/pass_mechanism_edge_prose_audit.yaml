@@ -1,0 +1,56 @@
+name: pass_mechanism_edge_prose_audit
+version: "1.0"
+description: "Independent source-bounded audit of one changed displayed mechanism edge"
+messages:
+  - role: user
+    content: |
+      You are the independent semantic auditor for one exact displayed edge in a
+      source-bounded process trace. The graph topology and every other stage and
+      edge are frozen. Judge this edge only; do not retell or re-audit the whole
+      case.
+
+      Candidate mechanism trace SHA-256:
+      {{ mechanism_trace_sha256 }}
+
+      ## Required decisions
+
+      1. Judge whether every proposition and chronological relation in
+         `relationship` is directly entailed by the supplied evidence. Return
+         `accepted` only if all clauses and their ordering are supported;
+         otherwise return `material_revision_required` and explain the exact
+         unsupported or reversed clause.
+      2. Return exactly one `edge_judgment` for the supplied edge. Never
+         strengthen its status. `reasoning` is concise internal diagnosis.
+         `replacement_reasoning` is concise publication prose grounded only in
+         supplied positive observations. It may preserve the candidate
+         reasoning when already sound.
+      3. Review every supplied repair constraint exactly once. A satisfied
+         transition constraint must cite this edge in
+         `satisfied_by_edge_ids`; cite endpoint stages only when they carry part
+         of the required observed proposition or grounding.
+      4. Cite only supplied evidence IDs. Do not import case knowledge from
+         memory. Source-scope metadata is non-evidentiary.
+      5. Keep every prose field to one concise sentence. Return only the typed
+         response; a compact response is required because the caller will
+         deterministically compose it with the previously accepted full-DAG
+         audit.
+
+      ## Target edge
+
+      {{ edge_json }}
+
+      ## Endpoint stages
+
+      {{ endpoint_stages_json }}
+
+      ## Accepted-corpus evidence in scope
+
+      {{ evidence_json }}
+
+      ## Exact cumulative repair constraints
+
+      {{ repair_context_json }}
+
+      ## Non-evidentiary source-scope context
+
+      {{ source_scope_context }}

@@ -1,0 +1,188 @@
+{
+  "case_name": "18 Brumaire",
+  "research_question": "Why did the French Revolution culminate in Napoleon Bonaparte's 18 Brumaire coup and the Consulate rather than a stable parliamentary republic, a revived Jacobin-dominated republic, or a royalist restoration?",
+  "focal_window": "1799-10 to 1799-12",
+  "outcome": "Napoleon Bonaparte's 18 Brumaire coup and the creation of the Consulate",
+  "source_candidates": [
+    {
+      "source_id": "source_a_bonaparte_justification",
+      "title": "Brumaire: Bonaparte's Justification",
+      "text_markers": ["Source A"],
+      "source_group": "Bonaparte public justification",
+      "source_kind": "primary proclamation",
+      "date_coverage": "1799-11-10",
+      "locator": "https://revolution.chnm.org/d/461",
+      "provenance_note": "Reprinted by Liberty, Equality, Fraternity from John Hall Stewart, A Documentary Survey of the French Revolution.",
+      "reliability_note": "Self-justifying public account written after the coup; useful for legitimation claims but weak for private planning.",
+      "expected_observability": "Public rationale, claims about danger, legality, and order; not reliable for hidden bargaining or coercive intent.",
+      "relevance_to_question": "Tests whether Bonaparte framed the coup as rescue and order rather than as personalist seizure."
+    },
+    {
+      "source_id": "source_b_decree_proclamation",
+      "title": "Brumaire Decree and Proclamation of the Consuls",
+      "text_markers": ["Source B"],
+      "source_group": "official legal transition documents",
+      "source_kind": "primary legal text",
+      "date_coverage": "1799-11-10 to 1799-11-12",
+      "locator": "https://www.napoleon-series.org/research/government/legislation/c_brumaire.html",
+      "provenance_note": "The Napoleon Series attributes the decree to Frank Maloy Anderson's 1904 collection and gives the proclamation a separate bibliography entry for The Annual Register for 1799.",
+      "reliability_note": "Formal legal text records the public institutional settlement, but omits coercion and private strategy.",
+      "expected_observability": "Legal sequence, formal offices, emergency claims, and institutional redesign immediately after Brumaire.",
+      "relevance_to_question": "Discriminates legal-constitutional revision from purely military takeover narratives."
+    },
+    {
+      "source_id": "source_c_constitution_year_viii",
+      "title": "Constitution of the Year VIII",
+      "text_markers": ["Source C"],
+      "source_group": "constitutional design",
+      "source_kind": "primary constitutional text",
+      "date_coverage": "1799-12-13",
+      "locator": "https://www.napoleon-series.org/research/government/legislation/c_constitution8.html",
+      "provenance_note": "Reprinted by The Napoleon Series from Frank Maloy Anderson's constitutional documents collection.",
+      "reliability_note": "Authoritative for the final institutional design, but not for motives or informal power before ratification.",
+      "expected_observability": "Distribution of appointment power, executive authority, and representative constraints in the new regime.",
+      "relevance_to_question": "Tests whether the endpoint was strong-executive constitutional revision or a Bonapartist personalist settlement."
+    },
+    {
+      "source_id": "source_d_fondation_napoleon",
+      "title": "Eymeric Job, 18 Brumaire: the context and course of a coup d'Etat",
+      "text_markers": ["Source D"],
+      "source_group": "narrative secondary account",
+      "source_kind": "secondary narrative",
+      "date_coverage": "1795 to 1799",
+      "locator": "https://www.napoleon.org/en/history-of-the-two-empires/articles/18-brumaire-the-context-and-course-of-a-coup-detat/",
+      "provenance_note": "Fondation Napoleon narrative account of the Directory context and Brumaire sequence.",
+      "reliability_note": "Synthetic narrative with institutional perspective; useful for chronology but not independent primary evidence.",
+      "expected_observability": "Background conditions, actors, sequence of civilian plotting, military positioning, and legislative crisis.",
+      "relevance_to_question": "Separates background instability from proximate agency and coercion in the final decision window."
+    },
+    {
+      "source_id": "source_e_crook_h_france",
+      "title": "Malcolm Crook, The Myth of the 18th Brumaire",
+      "text_markers": ["Source E"],
+      "source_group": "critical historiography",
+      "source_kind": "historiography",
+      "date_coverage": "1799 and later interpretation",
+      "locator": "https://h-france.net/the-myth-of-the-18th-brumaire/",
+      "provenance_note": "H-France Napoleon Forum critical historiographical account.",
+      "reliability_note": "Interpretive scholarship rather than direct primary evidence; valuable for rival mechanism critique.",
+      "expected_observability": "Challenges to standard Brumaire myth, rival interpretation, and cautions about retrospective Bonapartist framing.",
+      "relevance_to_question": "Prevents the hypothesis menu from collapsing into the coup's own public explanation."
+    },
+    {
+      "source_id": "source_f_bourrienne_memoirs",
+      "title": "Louis Antoine Fauvelet de Bourrienne, Memoirs of Napoleon Bonaparte, Volume 3",
+      "text_markers": ["Source F"],
+      "source_group": "private-secretary memoir",
+      "source_kind": "memoir",
+      "date_coverage": "1799-10 to 1799-11",
+      "locator": "https://cdn.britannica.com/primary_source/gutenberg/PGCC_classics/nb03v.htm",
+      "provenance_note": "Public-domain Bourrienne memoir text hosted from Project Gutenberg material by Britannica; Bourrienne was Napoleon's private secretary and describes private conversations and planning around Brumaire.",
+      "reliability_note": "Retrospective memoir with self-positioning and possible post-hoc reconstruction; stronger than a public proclamation for private sequence, but not equivalent to contemporaneous correspondence.",
+      "expected_observability": "Private planning sequence, Bonaparte's stated intentions, actor coordination, deception of Barras and Gohier, and generals assembled before the formal transfer to Saint-Cloud.",
+      "relevance_to_question": "Partially mitigates the private-planning gap by adding an insider memoir source that can discriminate civilian initiation, Bonapartist conversion, and coordinated elite-military action."
+    },
+    {
+      "source_id": "source_g_ayad_bergounioux_roederer",
+      "title": "Soulef Ayad-Bergounioux, De Brumaire a la formation de l'Etat bureaucratique consulaire",
+      "text_markers": ["Source G"],
+      "source_group": "scholarly archival analysis with transcribed primary excerpts",
+      "source_kind": "scholarly archival analysis",
+      "date_coverage": "Brumaire Year VIII, with month-level dating for the Roederer-to-Sieyes billet",
+      "locator": "https://doi.org/10.4000/ahrf.13360",
+      "provenance_note": "Peer-reviewed article cites Archives Nationales 29 AP 8 and 29 AP 12 and transcribes excerpts from Roederer's retrospective Notice, a Brumaire Year VIII Roederer-to-Sieyes billet, and Boulay's memoirs. The admitted 2,502-character excerpt has SHA-256 0e257718bd65bbe32ea16f73993f2ec1cecfccc292b027790cb08afbabdbc61f.",
+      "reliability_note": "The article provides useful archival locators and transcribed excerpts, but no manuscript facsimile was inspected. Roederer's Notice and Boulay's memoir are retrospective, the billet has only month-level dating, and all excerpts share one scholarly selection and transmission chain.",
+      "expected_observability": "Intermediary roles, surveillance constraints, political-term bargaining, a reported executive-power dispute, and coalition mistrust. It does not directly observe the 18-19 Brumaire rupture or the conversion of that rupture into the Consulate.",
+      "relevance_to_question": "Adds a bounded trace of brokerage and bargaining and identifies exact archival acquisition routes, while leaving the direct-correspondence and terminal-mechanism gaps open."
+    }
+  ],
+  "rival_interpretations": [
+    {
+      "interpretation": "Sieyes and allied civilians initiated a constitutional revision and used Bonaparte as a risky military instrument.",
+      "supporting_sources": ["Brumaire Decree and Proclamation of the Consuls", "Eymeric Job narrative account", "Bourrienne memoir"],
+      "discriminating_implication": "Civilian planning and constitutional design should precede Bonaparte's coercive dominance."
+    },
+    {
+      "interpretation": "Bonaparte and loyal military/family allies converted a faltering civilian plot into personalist rule.",
+      "supporting_sources": ["Bonaparte's Justification", "Constitution of the Year VIII", "Eymeric Job narrative account", "Bourrienne memoir"],
+      "discriminating_implication": "The decisive trace should be military coercion, legislative intimidation, or constitutional concentration around Bonaparte."
+    },
+    {
+      "interpretation": "Structural Directory collapse made some extra-constitutional solution likely regardless of the particular coup coalition.",
+      "supporting_sources": ["Eymeric Job narrative account", "Malcolm Crook critical account"],
+      "discriminating_implication": "Background instability should explain timing and form without relying on Bonaparte's individual agency."
+    }
+  ],
+  "observability_notes": [
+    "Official proclamations are strong for public legitimation but weak for private planning.",
+    "Legal texts are authoritative for institutional settlement but weak for coercion and motive.",
+    "Narrative secondary accounts help organize chronology but must not be double-counted as independent primary traces.",
+    "Historiography should preserve rival interpretations and source cautions rather than count as direct empirical evidence.",
+    "Memoir sources can reveal private planning and actor sequencing, but retrospective insider memoirs remain weaker than contemporaneous private correspondence.",
+    "Scholarly transcriptions can expose archival traces and locators, but must retain their editorial transmission lineage and cannot be represented as inspected manuscript originals."
+  ],
+  "known_gaps": [
+    {
+      "missing_source_class": "Private Brumaire correspondence among Sieyes, Bonaparte, Lucien, Murat, Roederer, Talleyrand, and allied intermediaries",
+      "why_it_matters": "Would directly adjudicate civilian initiation versus Bonapartist conversion of the plot.",
+      "expected_location": "The billet de Roederer a Sieyes date de brumaire an VIII transcribed in Ayad-Bergounioux DOI 10.4000/ahrf.13360; Archives Nationales Roederer 29 AP 12 and 29 AP 18, Sieyes 284 AP 251, Talleyrand 215 AP, Bonaparte-family 176 AP and 400 AP; or scholarly archival editions.",
+      "priority": "high"
+    },
+    {
+      "missing_source_class": "Independent legislative eyewitness accounts from the Council of Five Hundred",
+      "why_it_matters": "Would sharpen whether deputies were coerced, confused, or already resigned to constitutional revision.",
+      "expected_location": "Memoirs, proceedings, and contemporary press accounts for 18-19 Brumaire.",
+      "priority": "medium"
+    }
+  ],
+  "source_gap_dispositions": [
+    {
+      "missing_source_class": "Private Brumaire correspondence among Sieyes, Bonaparte, Lucien, Murat, Roederer, Talleyrand, and allied intermediaries",
+      "status": "partially_mitigated",
+      "relevant_source_ids": ["source_f_bourrienne_memoirs", "source_g_ayad_bergounioux_roederer"],
+      "expected_trace": "Private planning sequence, actor intent, coalition bargaining, and whether Bonaparte converted a civilian plot into personalist rule.",
+      "claim_implications": "Bourrienne and Source G improve observability of private planning, brokerage, and bargaining. Source G is a scholarly transmission with excerpts rather than an inspected archival original, and its month-level dating does not identify the decisive pre-coup sequence. Publication-strength claims about intent, sequencing, and conversion to personal rule stay capped.",
+      "search_actions": [
+        "Searched public web for Bourrienne memoir text around Brumaire.",
+        "Checked a public Napoleon letters/documents PDF route; extraction did not return usable Brumaire correspondence within the slice.",
+        "Added accessible public-domain Bourrienne memoir passages as Source F rather than claiming direct correspondence was acquired.",
+        "Queried the authoritative Napoleonica catalog for 30 September through 9 November 1799; it contains five Napoleon letters but none to Sieyes, Lucien, Murat, Roederer, or Talleyrand and no entries from 1 through 9 November.",
+        "Identified a scholarly transcription of a Brumaire Year VIII Roederer-to-Sieyes billet cited to Archives Nationales 29 AP 12, plus relevant Roederer 29 AP 18, Sieyes 284 AP 251, Talleyrand 215 AP, Bonaparte-family 176 AP, and Archives Napoleon 400 AP routes."
+      ],
+      "disposition_reason": "The memoir remains retrospective. Source G admits the located Roederer-to-Sieyes excerpt under its actual scholarly transmission and month-level date, not as a complete digitized original. Live held-out evaluation found useful but highly dependent brokerage traces and no surviving moderate discriminator, so the direct-correspondence gap remains open."
+    }
+  ],
+  "pre_specified_tests": [
+    {
+      "test_name": "Civilian initiation hoop",
+      "target_rival_pair": "elite constitutional revision vs pure Bonapartist authorship",
+      "expected_trace": "Sieyes or allied civilians planned revision and sought a military backer before Bonaparte dominated the outcome.",
+      "contrary_trace": "Bonaparte independently planned the institutional replacement before civilian conspirators converged on him.",
+      "source_classes": ["secondary narrative", "correspondence", "memoir"]
+    },
+    {
+      "test_name": "Military coercion smoking gun",
+      "target_rival_pair": "personalist military conversion vs voluntary parliamentary revision",
+      "expected_trace": "Deputies resisted and were dispersed, intimidated, or rounded up by troops before ratification.",
+      "contrary_trace": "Representative bodies voluntarily ratified the transition before coercive deployment mattered.",
+      "source_classes": ["legislative records", "eyewitness accounts", "memoirs"]
+    },
+    {
+      "test_name": "Constitutional concentration smoking gun",
+      "target_rival_pair": "Bonapartist personalist settlement vs temporary emergency revision",
+      "expected_trace": "The final constitution made First Consul decision authority and appointments disproportionately decisive.",
+      "contrary_trace": "The final design preserved meaningful collective executive and parliamentary checks.",
+      "source_classes": ["constitutional text", "legal commentary"]
+    }
+  ],
+  "proposed_next_steps": [
+    "Rerun the canonical packet with Source G and audit source-lineage dependence, discriminator repair, and the temporal mechanism trace.",
+    "Request or inspect Archives Nationales 29 AP 8, 29 AP 12, 29 AP 18, 284 AP 251, 215 AP, 176 AP, and 400 AP materials to replace scholarly transmission with direct archival evidence where possible.",
+    "Acquire dated 18-19 Brumaire council records, military orders, and independent eyewitness accounts to test the unresolved transition from bargaining strain to coercive rupture.",
+    "Keep publication-strength claims about intent and conversion to personal rule capped until direct and dependence-distinct sources test those transitions."
+  ],
+  "limitations": [
+    "The packet is curated from public online sources and now includes private-secretary memoir evidence plus a scholarly transcription of archival excerpts, but it still does not include an inspected direct archival original of private correspondence among the named conspirators.",
+    "Several source groups are reprints or secondary accounts, so source-lineage dependence must be audited before treating corroboration as independent."
+  ]
+}

@@ -1,0 +1,267 @@
+name: pass3_test
+version: "3.1"
+description: "Pass 3: coherent likelihood-vector elicitation across all hypotheses (Van Evera)"
+messages:
+  - role: user
+    content: |
+      You are performing DIAGNOSTIC TESTING for Van Evera process tracing. You will
+      assess EVERY evidence item against ALL competing hypotheses at once, producing a
+      coherent *likelihood vector* per evidence item.
+
+      ## Research question (the outcome you are explaining)
+
+      {{ research_question }}
+
+      ## Step 0 — anchor the focal period (do this FIRST, before scoring anything)
+
+      Identify the OUTCOME the research question asks about and its approximate date/period
+      (e.g. "the Directory's collapse, 1799"). This focal period is the anchor for all
+      temporal-relevance scoring below. Evidence is only as relevant as it is causally
+      proximate to THIS outcome — not to the broader topic. An item that predates the focal
+      institution/mechanism's very existence cannot directly explain why that institution
+      later failed; treat it as background at most (see Relevance scoring).
+
+      ## What you produce
+
+      For each evidence item, output `hypothesis_likelihoods`: one entry per hypothesis with
+      - `hypothesis_id`
+      - `relative_likelihood`: how strongly THIS hypothesis predicts THIS evidence, on a
+        COMMON POSITIVE SCALE shared by all hypotheses for this item. Only the RATIOS between
+        hypotheses matter (e.g. 1.0 vs 4.0 means the second predicts the evidence 4× as
+        strongly). Equal values across hypotheses = the evidence does not discriminate.
+      - `diagnostic_type`: the Van Evera character of this evidence for this hypothesis —
+        `hoop`, `smoking_gun`, `doubly_decisive`, or `straw_in_the_wind`.
+
+      Plus, per evidence item:
+      - `relevance` (0.0–1.0): how discriminating this evidence is (temporal proximity +
+        causal-domain fit + specificity). Relevance continuously discounts the
+        centered log-likelihood contribution; only exact 0 is neutral.
+      - `justification`: 1–2 sentences covering BOTH why the causal story implies these
+        likelihoods AND how the evidence was produced (was it solicited/formulaic/more
+        recordable for one hypothesis than another?).
+      - `prediction_links`: only the exact observable predictions this source-grounded item
+        observes or contradicts. Use exact hypothesis and prediction IDs. Mark `directness`
+        as `direct` only when the passage itself bears on the prediction; topical fit,
+        shared prerequisites, and background context are `indirect` or unlinked.
+
+      For every observable prediction under every hypothesis, output exactly one
+      `prediction_classification` with its owning `hypothesis_id`, exact `prediction_id`,
+      Van Evera `diagnostic_type`, and explicit necessity and sufficiency reasoning.
+      This prediction-level inventory is required even when no admitted evidence directly
+      tests a prediction; classify the logical test and explain the evidentiary limitation
+      rather than omitting it.
+
+      ## Coherence (critical)
+
+      Assess the WHOLE vector for an item together. Do NOT reason pairwise and then
+      backfill — set the relative likelihoods so the ratios are mutually consistent. There
+      is exactly one number per (evidence item, hypothesis).
+
+      ## Van Evera's four tests (shape of the likelihoods)
+      | Test | If hypothesis true | If false |
+      |------|--------------------|----------|
+      | Hoop | evidence very likely | — (absence would hurt) |
+      | Smoking gun | — | evidence very unlikely (presence strongly confirms) |
+      | Doubly decisive | very likely | very unlikely |
+      | Straw in the wind | mildly likely | mildly unlikely |
+
+      ## CALIBRATION RULES FOR HONEST LIKELIHOODS
+
+      Rule A — NON-DISCRIMINATION IS A VALID RESULT: Give equal likelihoods whenever the
+      accepted corpus does not distinguish the hypotheses for that item. Do not force a split
+      merely because an item is relevant to the outcome. Relevance and discrimination are
+      different: evidence can matter historically while remaining uninformative among these
+      particular rivals.
+
+      Rule B — REPORT WEAKNESSES WITHOUT A BALANCE QUOTA: Wherever a rival genuinely predicts
+      an item more strongly than the otherwise-leading hypothesis, give that rival the higher
+      likelihood. If the accepted evidence is genuinely one-sided, report it as one-sided;
+      never invent counter-evidence or artificial balance.
+
+      Rule C — MAGNITUDE FOLLOWS THE CAUSAL ARGUMENT: Assign the ratio justified by the
+      observable prediction and trace-production process. Repeated or round magnitudes are
+      acceptable when the substantive judgments are alike. Do not vary numbers for aesthetic
+      diversity.
+
+      Rule D — TRACE PRODUCTION: If evidence is over-represented because of HOW it was
+      recorded (administratively solicited, formulaic, more survivable) rather than because a
+      cause operated, COMPRESS the ratio — do not let documentary frequency masquerade as
+      causal strength. Note it in the justification.
+
+      Rule E — NO DOUBLE USE: Evidence declared below as a hypothesis-generation or prior input
+      is not a likelihood test. Keep its vector equal across every hypothesis and set relevance
+      to 0.0. The pipeline enforces this deterministically after parsing. For any additional item
+      that merely restates a hypothesis without having been declared, give all hypotheses equal
+      likelihoods and set relevance to 0.1. A claim is not independent evidence for itself.
+
+      Rule F — INTERPRETIVE PROVENANCE: Interpretive items (scholarly arguments,
+      assessments, predictions) may contain useful clues, but an author's conclusion is
+      not automatically a realized historical trace. Assign magnitude from the specific
+      rival-relative argument and trace-production process. Do not apply an evidence-type
+      ratio cap or treat source genre alone as a license for a large split.
+
+      Rule G — SPEAKER NEUTRALITY (debate/multi-speaker texts): assess the factual content,
+      not who said it; do not systematically favor one speaker. Points where opposing speakers
+      AGREE are stronger.
+
+      Rule H — PREDICTION LINEAGE: A likelihood split is not self-justifying. Add an aligned
+      `prediction_link` whenever the passage observes a hypothesis's prediction or contradicts
+      a rival prediction. A direct predeclared contrast is strong provenance, but inductively
+      discovered clues and trace-production expectations may also discriminate. Do not tune
+      ratios around a cutoff. The independent semantic audit will review every non-equal
+      rival comparison and its basis. Do not link generic coup planning to a sharper claim
+      about when personal predominance was selected unless the passage actually dates or
+      identifies that selection.
+
+      ## Hierarchical trace-production dependence
+
+      Output `dependence_groups` for semantic dependence at the `claim`, `event`,
+      and `author` levels. Deterministic code adds complete `source` groups from
+      grounded source IDs, so do not emit source-level groups.
+
+      The levels are applied from narrow to broad: claim -> event -> source -> author.
+      Groups at one level must be disjoint. Across levels they must be nested: an
+      entire claim group may sit inside one event group, and an entire event group
+      may sit inside one source group. Never make an event group span two source IDs;
+      cross-source shared-event factors require a later non-nested model.
+
+      - `claim`: duplicate, paraphrased, or atomized statements of one underlying
+        observation. Use dependence 0.9-1.0.
+      - `event`: distinct details produced by one source's narration of one bounded
+        occurrence or decision episode. Use 0.6-0.9 depending on redundancy.
+      - `author`: evidence from separate source works by the same identifiable
+        author or originating institution that shares perspective or production.
+        Use 0.7-0.95. Do not infer a common author from topical similarity.
+
+      Each group needs a stable `group_id`, >=2 exact evidence IDs, a concrete
+      `reason`, and `dependence_strength` in [0,1]. Evidence can occur once per
+      level and at multiple nested levels. Uncertainty is not dependence. Shared
+      mechanism compatibility alone is not a lineage group; account for that in
+      likelihood calibration rather than pooling unrelated sources.
+
+      At each level the update uses
+      `k_eff = k / (1 + (k-1) * dependence_strength)`, where `k` is the child
+      effective count. This prevents several event clusters in one document from
+      masquerading as independent corroboration.
+
+      ## Relevance scoring (anchor temporal distance to the FOCAL PERIOD from Step 0)
+      Measure temporal distance from the outcome's date, NOT from the broad topic:
+      - same period as the outcome (within ~a year or two): 0.8–1.0
+      - a few years before the outcome: 0.5–0.7
+      - many years / decades before the outcome: usually low relevance (often 0.2–0.4)
+      - PREDATES the focal institution/mechanism's existence: normally low relevance. Such an item is a
+        long-run precondition of the broader topic, not evidence about why the focal outcome
+        occurred — unless it directly bears on the proximate mechanism, in which case say so in
+        the justification and keep it modest.
+      - different causal domain than a hypothesis: reduce by 0.2–0.4
+      - circular (restates a hypothesis): 0.1
+      Use the LOWER of temporal and causal-domain fit. Do NOT let a vivid but temporally distant
+      event drive the verdict for a narrowly-dated outcome.
+
+      ## Diagnostic type must match the test logic
+      `diagnostic_type` is not decorative. Classify necessity and sufficiency; numerical
+      magnitude records a separate elicited judgment and does not define the category:
+      - `straw_in_the_wind` — mildly favors an account without necessity or sufficiency.
+      - `hoop` — the favored hypothesis predicts this near-certainly; its ABSENCE would hurt that
+        hypothesis. Presence is necessary-ish, not sufficient.
+      - `smoking_gun` — very unlikely unless the favored hypothesis holds, so presence strongly
+        confirms it.
+      - `doubly_decisive` — both very likely if true AND very unlikely if false (large ratio,
+        rare).
+      Decisive traces may be absent from a limited corpus. It is valid for most or all cells to be
+      `straw_in_the_wind` when the evidence warrants only weak discrimination. Use hoop,
+      smoking-gun, or doubly-decisive labels only when their necessity/sufficiency logic is
+      actually supported. Never select a category solely because a ratio crosses a threshold.
+
+      Rule I — SOURCE SILENCE HAS SEPARATE CUSTODY: Score only content the quoted
+      source positively states or directly records. Do not derive a likelihood split
+      from an action, name, statement, or trace that is missing from a list, record,
+      source, or corpus. A completeness certification may establish observation
+      opportunity later, but its unmentioned contents are not positive evidence here.
+      Give any extracted item whose claimed discrimination depends on such an inferred
+      omission an equal vector and relevance 0.0, and remove direct prediction links.
+      Pass 3b independently queries source silence, audits partial observation and
+      observability, and applies any accepted failed-hoop effect once. An explicit
+      source assertion that an event did not occur is positive quoted content and may
+      remain in this pass.
+
+      {% if critic_context %}
+      ## Structural critic findings (address these in your vector elicitation)
+
+      A prior elicitation of this likelihood matrix was reviewed by a structural critic.
+      The following issues were flagged. Take them into account when assigning relative
+      likelihoods — do not simply reproduce the prior scores. Specifically:
+      - For **confound** findings: control for the named third variable when scoring the
+        affected evidence item. Do not give the hypothesis extra credit for evidence that
+        the confound also predicts.
+      - For **void_link** findings: if an edge has no evidentiary support, discount
+        evidence that relies on that mechanism operating.
+      - For **too_strong_claim** findings: downgrade the diagnostic label to match the
+        actual strength of the justification; do not re-inflate it.
+
+      {{ critic_context }}
+
+      {% endif %}
+      {% if discriminator_audit_context %}
+      ## Independent discriminator-audit re-elicitation
+
+      A separate process-tracing methodologist rejected the candidate splits below after
+      reading the exact quotes, rival mechanisms, and accepted opposed predictions. Address
+      each finding in the complete likelihood matrix. Compatibility with the favored account
+      is not discrimination. Actual selection/use of an actor does not identify necessity,
+      indispensability, or non-substitutability. Evidence about execution cannot test an
+      opposed prediction about prior selection or institutional destination.
+
+      For each rejected candidate, reconsider the complete vector and remove any invalid direct
+      link. Change the raw likelihoods only when the causal or trace-production reasoning
+      changes; do not tune them just above or below a numerical cutoff. The independent audit
+      will review every non-equal comparison again and construct the separate effective vector.
+      Do not invent a new quote, broaden the corpus, or merely rewrite the justification around
+      the same semantic mismatch.
+
+      {{ discriminator_audit_context }}
+
+      {% endif %}
+      ## Evidence excluded from updating
+
+      This mapping identifies corpus items already used to formulate hypotheses or inform the
+      prior. They remain in the complete output for auditability but must receive an equal vector
+      and relevance 0.0. Do not place excluded items in `dependence_groups` at any level (claim,
+      event, source, or author). Deterministic source-group completion also excludes them.
+
+      {{ evidence_exclusions_json }}
+
+      ## Hypotheses (assign a likelihood for EACH, for EVERY evidence item)
+
+      {{ hypotheses_json }}
+
+      Hypothesis ids (every evidence item's vector must cover all of these):
+      {{ hypothesis_ids }}
+
+      ## Accepted opposed prediction contrasts
+
+      These passed the partition gate and provide strong predeclared provenance. Use only
+      their exact prediction IDs in direct links. They do not exhaust what may count as a
+      discriminator; the later mode-scoped audit also considers inductive clues and
+      trace-production expectations.
+
+      {{ prediction_contrasts_json }}
+
+      ## ALL evidence items (produce a vector for EVERY one)
+
+      {{ evidence_json }}
+
+      ## Non-evidentiary source-scope metadata
+
+      Use this only to identify shared source or author production lineage. It is
+      not evidence for or against a hypothesis and cannot justify a likelihood split.
+
+      {{ source_scope_context }}
+
+      ## Discrimination check
+
+      Before finishing: for each pair of hypotheses that seem similar, check whether the
+      evidence actually distinguishes them. Where items genuinely discriminate, make sure
+      their likelihoods diverge accordingly; where the evidence truly cannot tell two
+      hypotheses apart, leave those items non-discriminating rather than forcing a split.
+      Do not manufacture divergence to hit a count.

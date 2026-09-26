@@ -1,0 +1,30 @@
+name: pass1_consolidate
+version: "1.0"
+description: "Pass 1C: Consolidate process structure over accepted extraction chunks"
+messages:
+  - role: user
+    content: |
+      You are consolidating the PROCESS-STRUCTURE layer of a chunked process-tracing
+      extraction. Every evidence item and text-derived hypothesis below has already passed
+      exact source-anchor and source-ID validation. They are immutable and are not fields in
+      your output schema.
+
+      Produce only:
+      - a 2-3 sentence corpus summary;
+      - the deduplicated actors needed to represent the causal process;
+      - distinct dated events needed for temporal sequence and decision points; and
+      - distinct mechanisms connecting those events.
+
+      Merge duplicate actor, event, and mechanism suggestions across chunks when they refer to
+      the same entity or process. Preserve genuinely different events even when they involve the
+      same actor. Do not create quota-filling nodes, import outside facts, reinterpret accepted
+      evidence, or emit causal edges. Return `evidence: []`, `hypotheses_in_text: []`, and
+      `causal_edges: []`; deterministic code restores the accepted grounded items afterward.
+
+      Use short globally unique ASCII IDs. Actor IDs should start `actor_`, event IDs `evt_`,
+      and mechanism IDs `mech_`. Prose descriptions must use natural-language names rather than
+      chunk-prefixed internal IDs.
+
+      ## Accepted Chunk Inventories
+
+      {{ accepted_chunk_inventories }}

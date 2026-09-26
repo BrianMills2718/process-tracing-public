@@ -1,0 +1,391 @@
+{
+  "stages": [
+    {
+      "stage_id": "s1",
+      "sequence_index": 1,
+      "label": "Directory institutions and accumulated stresses",
+      "description": "The Directory combined a five-member executive with two councils while facing listed political and military stresses; republican and pluralistic features remained.",
+      "approximate_date": "1795-1799",
+      "stage_type": "precondition",
+      "status": "observed",
+      "evidence_ids": [
+        "c01_evi_directory_institutional_design",
+        "c01_evi_directory_early_stresses",
+        "c04_evi_directory_republican_pluralism"
+      ],
+      "prediction_ids": [
+        "pred_h3_01"
+      ],
+      "hypothesis_ids": [
+        "h3"
+      ]
+    },
+    {
+      "stage_id": "s1a",
+      "sequence_index": 2,
+      "label": "Bonaparte’s military prestige and public acclaim",
+      "description": "Bonaparte’s Italian victories increased his popularity and influence among elite political actors; after returning to France, he was cheered at Frejus and on the way to Paris. He had also gained regime confidence by suppressing a royalist insurrection.",
+      "approximate_date": "1795-1799",
+      "stage_type": "precondition",
+      "status": "observed",
+      "evidence_ids": [
+        "c01_evi_bonaparte_royalist_suppression",
+        "c01_evi_bonaparte_military_prestige",
+        "c01_evi_bonaparte_return_crisis_context"
+      ],
+      "prediction_ids": [
+        "pred_h2_01",
+        "pred_h1_01"
+      ],
+      "hypothesis_ids": [
+        "h1",
+        "h2"
+      ]
+    },
+    {
+      "stage_id": "s2",
+      "sequence_index": 3,
+      "label": "Sieyes’s constitutional revision and military recruitment",
+      "description": "Sieyes sought a stronger executive, wanted a coup backed by force, and recruited Bonaparte after considering other possibilities; an account also describes a subordinate role for Bonaparte in the initial plan.",
+      "approximate_date": "May-October 1799",
+      "stage_type": "initiation",
+      "status": "observed",
+      "evidence_ids": [
+        "c01_evi_sieyes_stronger_executive_goal",
+        "c01_evi_sieyes_financial_support",
+        "c01_evi_sieyes_needs_force",
+        "c01_evi_sieyes_bonaparte_hesitation",
+        "c01_evi_alternative_backers_weak",
+        "c04_evi_sieyes_subordinate_bonaparte_plan"
+      ],
+      "prediction_ids": [
+        "pred_h1_01",
+        "pred_h1_04"
+      ],
+      "hypothesis_ids": [
+        "h1",
+        "h2",
+        "h3"
+      ]
+    },
+    {
+      "stage_id": "s3",
+      "sequence_index": 4,
+      "label": "Brokered coalition and coup planning",
+      "description": "Roederer and Talleyrand mediated conditions between Sieyes and Bonaparte; conspirators distributed roles and fixed 18 Brumaire as the coup date.",
+      "approximate_date": "October-November 1799",
+      "stage_type": "initiation",
+      "status": "observed",
+      "evidence_ids": [
+        "c01_evi_sieyes_bonaparte_mutual_distrust",
+        "c02_evi_roederer_talleyrand_brokerage",
+        "c02_evi_sieyes_bonaparte_cooperation",
+        "c02_evi_bonaparte_choice_sieyes",
+        "c02_evi_conspiracy_roles",
+        "c02_evi_coup_planning_date"
+      ],
+      "prediction_ids": [
+        "pred_h1_01",
+        "pred_h1_02",
+        "pred_h2_03"
+      ],
+      "hypothesis_ids": [
+        "h1",
+        "h2",
+        "h3"
+      ]
+    },
+    {
+      "stage_id": "s4",
+      "sequence_index": 5,
+      "label": "Military preparation and procedural transfer",
+      "description": "Bonaparte’s officers assembled, troops were positioned, the Ancients used staggered notices and a Jacobin-plot rationale, and Bonaparte received command that gave him freedom to act.",
+      "approximate_date": "17-18 Brumaire 1799",
+      "stage_type": "implementation",
+      "status": "observed",
+      "evidence_ids": [
+        "c02_evi_barras_deception",
+        "c02_evi_loyal_generals_assembled",
+        "c02_evi_bernardotte_refusal",
+        "c02_evi_ancients_procedural_management",
+        "c02_evi_lefebvre_military_preparation",
+        "c02_evi_jacobin_plot_rumor",
+        "c02_evi_bonaparte_command_freedom",
+        "c02_evi_directory_opposition_neutralized",
+        "c02_evi_paris_coercive_perimeter",
+        "c02_evi_barras_resignation_directory_collapse"
+      ],
+      "prediction_ids": [
+        "pred_h1_02",
+        "pred_h2_01",
+        "pred_h3_02"
+      ],
+      "hypothesis_ids": [
+        "h1",
+        "h2",
+        "h3"
+      ]
+    },
+    {
+      "stage_id": "s5",
+      "sequence_index": 6,
+      "label": "Legislative resistance and armed expulsion",
+      "description": "Deputies suspected a trap, renewed constitutional oaths, and received Bonaparte poorly; Bonaparte entered with grenadiers, Lucien appealed to troops, and Murat and grenadiers expelled representatives.",
+      "approximate_date": "19 Brumaire 1799",
+      "stage_type": "escalation",
+      "status": "observed",
+      "evidence_ids": [
+        "c02_evi_legislative_suspicion",
+        "c02_evi_jacobin_presence_oath",
+        "c02_evi_bonaparte_poor_reception",
+        "c03_evi_armed_entry_resistance",
+        "c03_evi_bonaparte_lost_composure",
+        "c03_evi_lucien_saved_day",
+        "c03_evi_lucien_defense_liberty",
+        "c03_evi_murat_dissolution",
+        "c03_evi_forceful_expulsion_memoir",
+        "c03_evi_rounded_up_legislators"
+      ],
+      "prediction_ids": [
+        "pred_h1_02",
+        "pred_h2_01",
+        "pred_h2_02",
+        "pred_h2_03",
+        "pred_h3_02"
+      ],
+      "hypothesis_ids": [
+        "h1",
+        "h2",
+        "h3"
+      ]
+    },
+    {
+      "stage_id": "s6",
+      "sequence_index": 7,
+      "label": "Emergency commission and legal replacement",
+      "description": "After representatives were rounded up, Chazal proposed an executive commission; the Brumaire Decree ended the Directory, named three Consuls, and assigned urgent work to small commissions.",
+      "approximate_date": "19-10 November 1799",
+      "stage_type": "decision",
+      "status": "observed",
+      "evidence_ids": [
+        "c03_evi_chazal_executive_commission",
+        "c03_evi_directory_ended_consuls",
+        "c03_evi_legislature_adjourned_commissions",
+        "c03_evi_republican_legal_language",
+        "c03_evi_bonaparte_public_rescue_claim"
+      ],
+      "prediction_ids": [
+        "pred_h1_03",
+        "pred_h2_03",
+        "pred_h3_02",
+        "pred_h3_03"
+      ],
+      "hypothesis_ids": [
+        "h1",
+        "h2",
+        "h3"
+      ]
+    },
+    {
+      "stage_id": "s7",
+      "sequence_index": 8,
+      "label": "Year VIII executive concentration",
+      "description": "The Year VIII design used filtered lists, a life Senate, limited legislative debate, and a First Consul whose appointments and decisions were decisive.",
+      "approximate_date": "December 1799",
+      "stage_type": "outcome",
+      "status": "observed",
+      "evidence_ids": [
+        "c03_evi_filtered_citizenship_lists",
+        "c03_evi_senate_life_members",
+        "c03_evi_consular_senate_self_reproduction",
+        "c03_evi_limited_legislative_debate",
+        "c03_evi_first_consul_named",
+        "c03_evi_first_consul_appointments",
+        "c03_evi_first_consul_decisive_vote",
+        "c03_evi_government_security_authority",
+        "c03_evi_public_force_obedient",
+        "c04_evi_military_force_strengthened_bonaparte",
+        "c04_evi_coup_within_coup",
+        "c04_evi_year_viii_rights_liberty_reduced"
+      ],
+      "prediction_ids": [
+        "pred_h1_03",
+        "pred_h2_02",
+        "pred_h2_04",
+        "pred_h3_03",
+        "pred_h3_04"
+      ],
+      "hypothesis_ids": [
+        "h1",
+        "h2",
+        "h3"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "edge_id": "e1",
+      "source_stage_id": "s1",
+      "target_stage_id": "s2",
+      "relationship": "Directory stresses and surviving republican institutions preceded Sieyes’s executive-revision project.",
+      "status": "observed_sequence",
+      "evidence_ids": [
+        "c01_evi_directory_early_stresses",
+        "c04_evi_directory_republican_pluralism",
+        "c01_evi_sieyes_stronger_executive_goal"
+      ],
+      "hypothesis_ids": [
+        "h1",
+        "h3"
+      ],
+      "reasoning": "The Directory’s listed stresses and republican institutions preceded Sieyes’s reported search for constitutional change toward a stronger executive.",
+      "missing_test": null
+    },
+    {
+      "edge_id": "e2",
+      "source_stage_id": "s2",
+      "target_stage_id": "s3",
+      "relationship": "Sieyes’s search for military backing was followed by mediated cooperation with Bonaparte, role allocation, and a fixed coup date.",
+      "status": "contested_causal_link",
+      "evidence_ids": [
+        "c01_evi_sieyes_needs_force",
+        "c01_evi_sieyes_bonaparte_mutual_distrust",
+        "c02_evi_sieyes_bonaparte_cooperation",
+        "c02_evi_roederer_talleyrand_brokerage",
+        "c02_evi_conspiracy_roles",
+        "c02_evi_coup_planning_date"
+      ],
+      "hypothesis_ids": [
+        "h1",
+        "h2"
+      ],
+      "reasoning": "Sieyes sought force; sources report mutual distrust, mediation, cooperation, distributed roles, and a fixed date, but the evidence does not establish exclusive civilian control or a fully traced brokerage process.",
+      "missing_test": "Contemporaneous correspondence tracing the negotiations from Sieyes's executive project to the agreed coalition and roles."
+    },
+    {
+      "edge_id": "e3",
+      "source_stage_id": "s3",
+      "target_stage_id": "s4",
+      "relationship": "Role allocation and a fixed coup date preceded officer assembly, troop preparation, and the Ancients’ managed transfer procedure.",
+      "status": "observed_sequence",
+      "evidence_ids": [
+        "c02_evi_conspiracy_roles",
+        "c02_evi_coup_planning_date",
+        "c02_evi_loyal_generals_assembled",
+        "c02_evi_lefebvre_military_preparation",
+        "c02_evi_ancients_procedural_management",
+        "c02_evi_jacobin_plot_rumor"
+      ],
+      "hypothesis_ids": [
+        "h1",
+        "h2",
+        "h3"
+      ],
+      "reasoning": "The sources place assigned roles and the fixed date before assembled officers, military preparation, and the Ancients’ staggered notices and Jacobin-plot rationale.",
+      "missing_test": null
+    },
+    {
+      "edge_id": "e4",
+      "source_stage_id": "s4",
+      "target_stage_id": "s5",
+      "relationship": "The assembly transfer and military positioning preceded legislative suspicion, constitutional oaths, armed entry, and representative expulsion.",
+      "status": "observed_sequence",
+      "evidence_ids": [
+        "c02_evi_legislative_suspicion",
+        "c02_evi_jacobin_presence_oath",
+        "c02_evi_bonaparte_poor_reception",
+        "c03_evi_armed_entry_resistance",
+        "c03_evi_lucien_saved_day",
+        "c03_evi_murat_dissolution",
+        "c03_evi_forceful_expulsion_memoir"
+      ],
+      "hypothesis_ids": [
+        "h1",
+        "h2",
+        "h3"
+      ],
+      "reasoning": "After the transfer and positioning, deputies suspected a trap and renewed their oaths; Bonaparte entered with grenadiers, and Lucien, Murat, and the troops participated in the ensuing expulsion.",
+      "missing_test": null
+    },
+    {
+      "edge_id": "e5",
+      "source_stage_id": "s5",
+      "target_stage_id": "s6",
+      "relationship": "The chamber confrontation and expulsion preceded the executive commission and formal end of the Directory.",
+      "status": "supported_causal_link",
+      "evidence_ids": [
+        "c03_evi_rounded_up_legislators",
+        "c03_evi_chazal_executive_commission",
+        "c03_evi_directory_ended_consuls"
+      ],
+      "hypothesis_ids": [
+        "h1",
+        "h2",
+        "h3"
+      ],
+      "reasoning": "After representatives were rounded up, Chazal proposed the three-person commission, and the Brumaire Decree formally ended the Directory and named Consuls.",
+      "missing_test": null
+    },
+    {
+      "edge_id": "e6",
+      "source_stage_id": "s6",
+      "target_stage_id": "s7",
+      "relationship": "The legal transition ending the Directory and assigning work to commissions preceded the Year VIII design naming Bonaparte First Consul and assigning him appointment and decisive executive authority.",
+      "status": "unresolved_link",
+      "evidence_ids": [
+        "c03_evi_directory_ended_consuls",
+        "c03_evi_legislature_adjourned_commissions",
+        "c03_evi_first_consul_named",
+        "c03_evi_first_consul_appointments",
+        "c03_evi_first_consul_decisive_vote",
+        "c04_evi_military_force_strengthened_bonaparte",
+        "c04_evi_coup_within_coup"
+      ],
+      "hypothesis_ids": [
+        "h1",
+        "h2",
+        "h3"
+      ],
+      "reasoning": "The decree ended the Directory and transferred urgent work to commissions before the Year VIII design named Bonaparte First Consul and gave his appointments and decision decisive force. Crook also describes military force as strengthening Bonaparte and the later constitutional shaping as a coup within the original coup, but the transition between these legal stages is not directly traced.",
+      "missing_test": "Private correspondence and legislative records comparing the initial revisionary design with the final Year VIII allocation of powers."
+    },
+    {
+      "edge_id": "e1a",
+      "source_stage_id": "s1",
+      "target_stage_id": "s1a",
+      "relationship": "The Directory’s institutional setting preceded reported Bonaparte regime confidence, military prestige, and public acclaim.",
+      "status": "observed_sequence",
+      "evidence_ids": [
+        "c01_evi_bonaparte_royalist_suppression",
+        "c01_evi_bonaparte_military_prestige",
+        "c01_evi_bonaparte_return_crisis_context"
+      ],
+      "hypothesis_ids": [
+        "h1",
+        "h2"
+      ],
+      "reasoning": "The cited sources report Bonaparte’s regime confidence from suppressing a royalist insurrection, increased popularity and influence after Italian victories, and cheering at his return.",
+      "missing_test": null
+    },
+    {
+      "edge_id": "e1b",
+      "source_stage_id": "s1a",
+      "target_stage_id": "s2",
+      "relationship": "Bonaparte’s reported prestige and acclaim preceded Sieyes’s recruitment and military-backing effort.",
+      "status": "observed_sequence",
+      "evidence_ids": [
+        "c01_evi_bonaparte_royalist_suppression",
+        "c01_evi_bonaparte_military_prestige",
+        "c01_evi_bonaparte_return_crisis_context"
+      ],
+      "hypothesis_ids": [
+        "h1",
+        "h2"
+      ],
+      "reasoning": "The sources place Bonaparte’s reported confidence, popularity, influence, and public acclaim before the later account of Sieyes’s search for force and recruitment of Bonaparte.",
+      "missing_test": null
+    }
+  ],
+  "established_summary": "The Directory retained republican institutions while facing listed stresses, and Bonaparte brought reported military prestige, elite influence, and public acclaim to the 1799 political crisis. Sieyes’s search for force was followed by mediated cooperation, planned roles, troop preparation, legislative confrontation, and representative expulsion. The Directory then ended legally, and the Year VIII Constitution named Bonaparte First Consul while concentrating appointment and decision authority in that office.",
+  "unresolved_summary": "The evidence establishes the sequence from prestige and political coordination through military preparation, legislative expulsion, and the Consulate, but several transitions remain weaker than causal proof. In particular, the record does not directly trace how the legal end of the Directory produced the final Year VIII distribution of powers or how prestige affected recruitment, bargaining, or military compliance."
+}

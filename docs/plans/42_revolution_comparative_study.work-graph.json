@@ -1,0 +1,205 @@
+{
+  "units": [
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "plan042-coercive-command-comparison",
+      "initiative_id": "process-tracing-multi-case-revolution-study",
+      "goal_id": "bounded-revolution-comparative-study",
+      "design_revision": "sha256:a28bc737992fa6024021e639a8215df9c7fc7a81d22651f1fbd9948306abe1a6",
+      "spec_revision": "sha256:a28bc737992fa6024021e639a8215df9c7fc7a81d22651f1fbd9948306abe1a6",
+      "title": "Build the bounded coercive-command ComparativeStudy vertical",
+      "class": "implementation",
+      "objective": "Consume the two immutable Plan 041 CaseTrace artifacts, explicitly harmonize case-local coercive-command constructs and timing, compare configurations and sequences without averaging support, independently audit false equivalence and overclaim, and expose one accepted, source-limited, or blocked ComparativeStudy through the existing revolution-study API and professor page.",
+      "profile": "standard",
+      "execution_class": "independently_executable",
+      "claimability": "ready_for_execution",
+      "authorization_mode": "registry_claim",
+      "scope": {
+        "included": [
+          "Strict ComparativeStudy design, construct-harmonization, comparative observation, configuration/sequence comparison, comparative claim, evidence-target, terminal-audit, manifest, and execution-receipt contracts",
+          "Exact read-only binding to selected set, source-packet manifest, accepted shared design, and both immutable Plan 041 CaseTrace artifacts",
+          "Equivalent, partially comparable, and not comparable construct dispositions with both case-local definitions, retained differences, evidence paths, and permitted comparative use",
+          "One integrated Luna Medium comparison proposal and one independent Luna Medium false-equivalence and overclaim audit",
+          "Deterministic identity, coverage, reference-resolution, no-averaging, prohibited-claim, conservative-correction, hashing, checkpoint, and resume validation",
+          "One decision-relevant evidence target tied to an unresolved implication, mechanism edge, or comparative claim",
+          "Existing revolution-study read-only API and professor-page comparison path with exact step-down to both traces and source packets",
+          "Focused contract, corruption, live trace, API, desktop, responsive, keyboard, negative-route, console, network, and server-log evidence"
+        ],
+        "excluded": [
+          "Mutating or rerunning accepted selected-set, source-packet, case-boundary, provisional-outcome, shared-design, or CaseTrace artifacts",
+          "Averaging, summing, or normalizing within-case support across cases",
+          "Population effects, necessity, sufficiency, representativeness, historical truth, QCA, CausalQueries, regression, or cross-case Bayesian aggregation",
+          "Open-web acquisition, adding cases, substituting the selected pair, a new demo, a generalized comparison framework, or external-product hardening",
+          "Professor comprehension or general SOTA claims"
+        ]
+      },
+      "inputs": [
+        {
+          "kind": "design",
+          "id": "plan042-bounded-revolution-comparative-study",
+          "revision": "sha256:a28bc737992fa6024021e639a8215df9c7fc7a81d22651f1fbd9948306abe1a6"
+        },
+        {
+          "kind": "selected_set",
+          "id": "plan038-slice-d-v4-selected-set",
+          "revision": "sha256:7ce411a4cb647d26308c56a3c096f535df52c018e1bdcd97420fada90bcccd10"
+        },
+        {
+          "kind": "accepted_source_packets",
+          "id": "plan041-slice-b-complete-source-packets",
+          "revision": "sha256:739876771bca32004348942ed384cfe1af3b87fdde7add50a986450748069d77"
+        },
+        {
+          "kind": "accepted_case_trace",
+          "id": "romania-case-trace",
+          "revision": "sha256:fdc35f5b28c854b7ad72bb4c54fe78f2ce379460b51490a27892be30564127db"
+        },
+        {
+          "kind": "accepted_case_trace",
+          "id": "myanmar-case-trace",
+          "revision": "sha256:09df4e3c9fb30deb8d5b815125e4259de34f41845f99b544c07d1f258a161239"
+        },
+        {
+          "kind": "runtime",
+          "id": "governed-llm-client",
+          "revision": "config:config/llm_client_runtime.json"
+        }
+      ],
+      "outputs": [
+        "One immutable typed ComparativeStudy proposal with complete construct dispositions, case-local comparison views, bounded claims/non-claims, source asymmetry, and one evidence target",
+        "One independent terminal audit with exhaustive harmonization, observation, and claim coverage plus conservative correction lineage",
+        "One accepted, source-limited, or blocked ComparativeStudy manifest with exact input hashes, prompt/schema/model/runtime identity, tokens, cost, latency, retries, checkpoints, and resume state",
+        "Existing-workbench/API comparison journey with exact step-down to both immutable traces, source assessments, and admitted passages"
+      ],
+      "dependencies": [],
+      "conflict_surfaces": [
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/schemas_study.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/revolution_comparative_study.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/prompts/revolution_comparative_study.yaml",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/prompts/revolution_comparative_study_audit.yaml",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "scripts/run_revolution_comparative_study.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/workbench.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/templates/workbench.html",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "tests/test_revolution_comparative_study.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "tests/test_workbench.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "data",
+          "target": "process_tracing/revolution_study/v1/comparative_studies/plan042_v1",
+          "access": "exclusive"
+        },
+        {
+          "kind": "route",
+          "target": "openrouter/openai/gpt-5.6-luna:medium",
+          "access": "write"
+        }
+      ],
+      "acceptance": [
+        {
+          "id": "plan042-input-and-harmonization",
+          "criterion": "All accepted Plan 041 inputs replay before dispatch and every selected construct receives exactly one equivalent, partially comparable, or not comparable disposition with both case-local definitions, evidence paths, retained differences, and permitted comparative use.",
+          "evidence_required": [
+            "immutable_input_replay",
+            "complete_harmonization_contract_tests",
+            "unknown_reference_and_duplicate_disposition_negative_controls"
+          ],
+          "negative_control": "Input drift, a missing or duplicate construct disposition, an unknown trace/evidence reference, or equivalence without both local definitions fails before acceptance."
+        },
+        {
+          "id": "plan042-bounded-comparison",
+          "criterion": "The comparison preserves typed rival relationships, configuration and timing differences, source asymmetry, and case-local limits; every material observation and claim steps down through both traces to exact admitted evidence, while within-case support is never aggregated.",
+          "evidence_required": [
+            "exact_two_case_step_down",
+            "source_asymmetry_and_sequence_controls",
+            "no_averaging_or_normalization_control",
+            "prohibited_claim_language_control"
+          ],
+          "negative_control": "Averaged support, false source equivalence, manufactured common timing, or population/necessity/sufficiency/effect/general-truth claim fails acceptance."
+        },
+        {
+          "id": "plan042-terminal-audit-and-runtime",
+          "criterion": "One independent audit covers every harmonization, observation, and claim and can only retain, remove, or weaken it; one live two-call Luna Medium run retains exact execution and progressive-result custody.",
+          "evidence_required": [
+            "complete_terminal_audit_coverage",
+            "conservative_correction_lineage",
+            "two_live_traced_semantic_calls",
+            "checkpoint_resume_and_artifact_hash_replay"
+          ],
+          "negative_control": "An audit that upgrades comparability, adds evidence, strengthens causal language, mutates a trace, or omits a reviewed surface is rejected; late failure retains an inspectable blocked proposal."
+        },
+        {
+          "id": "plan042-professor-journey",
+          "criterion": "The existing revolution-study API and page render the accepted or source-limited comparison, explicit non-claims, one evidence target, and a no-dead-end path to both traces, exact evidence, source packets, and reproducibility custody.",
+          "evidence_required": [
+            "focused_api_parity_and_invalid_route_checks",
+            "authentic_1440x900_chromium_journey",
+            "responsive_behavior_for_touched_780px_layout",
+            "keyboard_console_network_and_server_log_checks"
+          ],
+          "negative_control": "A blocked result is never labeled accepted, and the page cannot imply professor comprehension, population generality, or an executed open-web acquisition."
+        }
+      ],
+      "readiness": {
+        "status": "complete",
+        "required_approval_types": [],
+        "approvals": [],
+        "failed_guards": []
+      },
+      "claim_policy": {
+        "eligibility_rule": "One registry claimant may implement and execute the exact adopted Plan 042 vertical from the immutable Plan 041 artifacts.",
+        "lease_policy": "renewable",
+        "lease_duration_minutes": 720,
+        "max_active_per_claimant": 1
+      },
+      "status": "accepted",
+      "record_version": 2,
+      "created_at": "2026-08-12T22:30:00Z",
+      "updated_at": "2026-08-12T23:40:00Z"
+    }
+  ]
+}

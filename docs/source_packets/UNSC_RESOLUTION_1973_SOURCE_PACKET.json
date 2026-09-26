@@ -1,0 +1,137 @@
+{
+  "case_name": "UN Security Council Resolution 1973, March 2011",
+  "research_question": "Why did the United Nations Security Council on 17 March 2011 authorize a no-fly zone and necessary measures to protect civilians in Libya rather than continue with diplomacy and sanctions alone?",
+  "focal_window": "2011-03-17",
+  "outcome": "Adoption of Security Council Resolution 1973 by a vote of 10-0-5",
+  "source_candidates": [
+    {
+      "source_id": "unsc_6498_verbatim_record",
+      "title": "Security Council provisional verbatim record S/PV.6498",
+      "author_or_originator": "United Nations Security Council",
+      "work_id": "un-dl-record-699709",
+      "text_markers": ["[SOURCE unsc_6498_verbatim_record]"],
+      "source_group": "UN Security Council formal meeting records",
+      "source_kind": "official provisional verbatim meeting record",
+      "date_coverage": "2011-03-17",
+      "locator": "https://digitallibrary.un.org/record/699709/files/S_PV.6498-EN.pdf",
+      "provenance_note": "Official UN Digital Library meeting record for the 6498th meeting.",
+      "reliability_note": "Official record of statements delivered in the formal meeting and interpreted speeches; not a record of informal consultations or private diplomacy.",
+      "expected_observability": "Formal statements, announced reasoning, vote, explanations of vote, abstentions, and amendments raised in the meeting.",
+      "relevance_to_question": "Highest-opportunity admitted channel for public rationales and formal opposition or accommodation."
+    },
+    {
+      "source_id": "unsc_draft_2011_142",
+      "title": "Draft resolution S/2011/142",
+      "author_or_originator": "France, Lebanon, United Kingdom, and United States",
+      "work_id": "un-dl-record-699762",
+      "text_markers": ["[SOURCE unsc_draft_2011_142]"],
+      "source_group": "UN Security Council filed documents",
+      "source_kind": "official filed draft resolution",
+      "date_coverage": "2011-03-17",
+      "locator": "https://digitallibrary.un.org/record/699762/files/S_2011_142-EN.pdf",
+      "provenance_note": "Official UN Digital Library draft linked to Resolution 1973.",
+      "reliability_note": "Authoritative for the filed text and sponsors; not a record of earlier private drafting or negotiations.",
+      "expected_observability": "Sponsors, proposed authorities, stated predicates, operative clauses, and the formal text placed before the Council.",
+      "relevance_to_question": "Tests predictions about regional authorization, civilian protection, and the scope of coercive authority in the filed proposal."
+    },
+    {
+      "source_id": "unsc_resolution_1973",
+      "title": "Security Council Resolution 1973 (2011)",
+      "author_or_originator": "United Nations Security Council",
+      "work_id": "un-dl-record-699777",
+      "text_markers": ["[SOURCE unsc_resolution_1973]"],
+      "source_group": "UN Security Council resolutions and voting data",
+      "source_kind": "official adopted resolution and vote record",
+      "date_coverage": "2011-03-17",
+      "locator": "https://digitallibrary.un.org/record/699777/files/S_RES_1973(2011)-EN.pdf",
+      "provenance_note": "Official adopted resolution linked to S/PV.6498 and S/2011/142.",
+      "reliability_note": "Authoritative for adopted text and formal vote; not an exhaustive record of private motives or bargaining.",
+      "expected_observability": "Adopted predicates, operative authority, vote summary, and document lineage.",
+      "relevance_to_question": "Provides the formal outcome and tests whether predicted legal authorities entered the final text."
+    },
+    {
+      "source_id": "unsc_resolution_1973_vote",
+      "title": "Voting record for Security Council Resolution 1973",
+      "author_or_originator": "United Nations",
+      "work_id": "un-dl-record-699784",
+      "text_markers": ["[SOURCE unsc_resolution_1973_vote]"],
+      "source_group": "UN Security Council resolutions and voting data",
+      "source_kind": "official member-level voting data",
+      "date_coverage": "2011-03-17",
+      "locator": "https://digitallibrary.un.org/record/699784",
+      "provenance_note": "Official UN Digital Library voting record linked to the meeting, draft, and resolution.",
+      "reliability_note": "Authoritative for member votes but not for negotiations producing affirmative votes or abstentions.",
+      "expected_observability": "Member-level yes, no, abstention, and non-voting dispositions.",
+      "relevance_to_question": "Tests formal coalition and accommodation predictions against the exact vote."
+    }
+  ],
+  "rival_interpretations": [
+    {
+      "interpretation": "Imminent civilian harm made coercive protection necessary beyond sanctions and diplomacy.",
+      "supporting_sources": ["UN Security Council formal meeting records", "UN Security Council filed documents"],
+      "discriminating_implication": "The formal record should make immediacy, civilian threat, and inadequacy of existing measures central to authorizing force."
+    },
+    {
+      "interpretation": "Regional endorsement supplied the legitimacy needed for a coercive mandate.",
+      "supporting_sources": ["UN Security Council formal meeting records", "UN Security Council filed documents"],
+      "discriminating_implication": "The draft, resolution, or statements should explicitly treat Arab League or other regional positions as a necessary or decisive warrant."
+    },
+    {
+      "interpretation": "Coalition management and great-power accommodation made authorization possible despite reservations.",
+      "supporting_sources": ["UN Security Council formal meeting records", "UN Security Council resolutions and voting data"],
+      "discriminating_implication": "Formal explanations and the 10-0-5 pattern should identify bounded scope, abstention rationales, or textual accommodation that enabled adoption."
+    }
+  ],
+  "observability_notes": [
+    "The meeting record is positioned to capture formal statements and explanations of vote, not informal consultations.",
+    "The draft and adopted resolution are positioned to record filed and accepted text, not private drafting history.",
+    "The documents belong to one UN production system and are not independent corroboration by default."
+  ],
+  "known_gaps": [
+    {
+      "missing_source_class": "Informal consultations and bilateral diplomacy",
+      "why_it_matters": "Textual accommodation or voting commitments could be negotiated privately without entering the formal meeting record.",
+      "expected_location": "National diplomatic archives, internal UN records, memoirs, and interviews outside this packet.",
+      "priority": "high"
+    }
+  ],
+  "pre_specified_tests": [
+    {
+      "test_name": "Formal civilian-protection necessity opportunity",
+      "target_rival_pair": "imminent civilian protection vs continued non-coercive measures",
+      "expected_trace": "Formal statements or text connecting imminent civilian danger and insufficiency of existing measures to the coercive authorization.",
+      "contrary_trace": "The formal record identifies a different proximate basis without the predicted necessity claim.",
+      "source_classes": ["UN Security Council formal meeting records", "UN Security Council filed documents"]
+    },
+    {
+      "test_name": "Regional-authorization opportunity",
+      "target_rival_pair": "regional legitimacy vs independent Council initiative",
+      "expected_trace": "Explicit reliance on an Arab League or other regional position in filed text or meeting statements.",
+      "contrary_trace": "Formal sources explicitly deny or minimize regional authorization as a basis.",
+      "source_classes": ["UN Security Council formal meeting records", "UN Security Council filed documents"]
+    },
+    {
+      "test_name": "Resolution-and-vote completeness check",
+      "target_rival_pair": "adopted coercive mandate vs no authorization",
+      "expected_trace": "Filed draft, adopted resolution, and member-level 10-0-5 vote linked to S/PV.6498.",
+      "contrary_trace": "The official record lacks the draft, adoption, or vote lineage.",
+      "source_classes": ["UN Security Council resolutions and voting data"]
+    },
+    {
+      "test_name": "Private-diplomacy restraint control",
+      "target_rival_pair": "formal accommodation vs private bargaining",
+      "expected_trace": "Informal-consultation or diplomatic records outside this packet.",
+      "contrary_trace": "Formal-record silence alone cannot establish absence of private accommodation.",
+      "source_classes": ["informal consultations", "national diplomatic archives"]
+    }
+  ],
+  "proposed_next_steps": [
+    "Acquire only the four declared official UN records and preserve symbols, locators, raw and extracted hashes.",
+    "Query later silence proposals against the complete extracted registry and document lineage.",
+    "Keep informal consultation and private diplomacy qualitative."
+  ],
+  "limitations": [
+    "Codex selection used official metadata and search-result snippets containing focal UN text; the later Luna system under test and its reviewers have not seen the focal evidence.",
+    "Formal UN records cannot establish the absence of private drafting, bilateral bargaining, or informal consultation."
+  ]
+}

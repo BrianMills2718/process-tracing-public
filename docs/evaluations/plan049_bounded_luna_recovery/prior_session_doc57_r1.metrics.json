@@ -1,0 +1,194 @@
+{
+  "schema_version": "control002-ladder-metrics/v1",
+  "trace_scope": "plan049-canary-cia-doc57",
+  "run_dir": "/home/brian/projects/data/process_tracing/plan049-canary-cia-doc57-20260924",
+  "documents": 1,
+  "explicit_budget_usd": 1.0,
+  "models": [
+    "openrouter/openai/gpt-5.6-luna"
+  ],
+  "total_calls": 54,
+  "failed_calls": 0,
+  "calls_per_document": 54.0,
+  "total_cost_usd": 0.23801400999999997,
+  "cost_per_document_usd": 0.23801400999999997,
+  "prompt_tokens_total": 725369,
+  "completion_tokens_total": 52980,
+  "by_task": {
+    "process_tracing.extract_inventory": {
+      "calls": 2,
+      "errors": 0,
+      "prompt_tokens": 10393,
+      "completion_tokens": 8467,
+      "cost_usd": 0.01275835,
+      "max_prompt_tokens_observed": 5557,
+      "max_prompt_chars_observed": 19879,
+      "prompt_ceiling_tokens": 32000,
+      "max_prompt_ceiling_fraction": 0.17365625
+    },
+    "process_tracing.extract_structure": {
+      "calls": 1,
+      "errors": 0,
+      "prompt_tokens": 5300,
+      "completion_tokens": 1340,
+      "cost_usd": 0.00293285,
+      "max_prompt_tokens_observed": 5300,
+      "max_prompt_chars_observed": 14364,
+      "prompt_ceiling_tokens": 150000,
+      "max_prompt_ceiling_fraction": 0.035333333333333335
+    },
+    "process_tracing.extract_edges": {
+      "calls": 1,
+      "errors": 0,
+      "prompt_tokens": 5235,
+      "completion_tokens": 2616,
+      "cost_usd": 0.0044478,
+      "max_prompt_tokens_observed": 5235,
+      "max_prompt_chars_observed": 16967,
+      "prompt_ceiling_tokens": 60000,
+      "max_prompt_ceiling_fraction": 0.08725
+    },
+    "process_tracing.hypothesize": {
+      "calls": 1,
+      "errors": 0,
+      "prompt_tokens": 6536,
+      "completion_tokens": 1881,
+      "cost_usd": 0.00389105,
+      "max_prompt_tokens_observed": 6536,
+      "max_prompt_chars_observed": 27423,
+      "prompt_ceiling_tokens": 200000,
+      "max_prompt_ceiling_fraction": 0.03268
+    },
+    "process_tracing.partition": {
+      "calls": 3,
+      "errors": 0,
+      "prompt_tokens": 11053,
+      "completion_tokens": 3086,
+      "cost_usd": 0.006466,
+      "max_prompt_tokens_observed": 4186,
+      "max_prompt_chars_observed": 15851,
+      "prompt_ceiling_tokens": 200000,
+      "max_prompt_ceiling_fraction": 0.02093
+    },
+    "process_tracing.partition_repair": {
+      "calls": 2,
+      "errors": 0,
+      "prompt_tokens": 48283,
+      "completion_tokens": 2149,
+      "cost_usd": 0.014649249999999999,
+      "max_prompt_tokens_observed": 24697,
+      "max_prompt_chars_observed": 100594,
+      "prompt_ceiling_tokens": 200000,
+      "max_prompt_ceiling_fraction": 0.123485
+    },
+    "process_tracing.test": {
+      "calls": 1,
+      "errors": 0,
+      "prompt_tokens": 10385,
+      "completion_tokens": 3560,
+      "cost_usd": 0.0068681,
+      "max_prompt_tokens_observed": 10385,
+      "max_prompt_chars_observed": 36724,
+      "prompt_ceiling_tokens": 200000,
+      "max_prompt_ceiling_fraction": 0.051925
+    },
+    "process_tracing.absence": {
+      "calls": 1,
+      "errors": 0,
+      "prompt_tokens": 24845,
+      "completion_tokens": 870,
+      "cost_usd": 0.0072551,
+      "max_prompt_tokens_observed": 24845,
+      "max_prompt_chars_observed": 98771,
+      "prompt_ceiling_tokens": 200000,
+      "max_prompt_ceiling_fraction": 0.124225
+    },
+    "process_tracing.mechanism_trace": {
+      "calls": 1,
+      "errors": 0,
+      "prompt_tokens": 11814,
+      "completion_tokens": 3288,
+      "cost_usd": 0.00689895,
+      "max_prompt_tokens_observed": 11814,
+      "max_prompt_chars_observed": 50699,
+      "prompt_ceiling_tokens": 200000,
+      "max_prompt_ceiling_fraction": 0.05907
+    },
+    "process_tracing.mechanism_audit": {
+      "calls": 1,
+      "errors": 0,
+      "prompt_tokens": 13424,
+      "completion_tokens": 2480,
+      "cost_usd": 0.00633185,
+      "max_prompt_tokens_observed": 13424,
+      "max_prompt_chars_observed": 54374,
+      "prompt_ceiling_tokens": 200000,
+      "max_prompt_ceiling_fraction": 0.06712
+    },
+    "process_tracing.synthesize": {
+      "calls": 1,
+      "errors": 0,
+      "prompt_tokens": 34799,
+      "completion_tokens": 1097,
+      "cost_usd": 0.010016,
+      "max_prompt_tokens_observed": 34799,
+      "max_prompt_chars_observed": 145547,
+      "prompt_ceiling_tokens": 200000,
+      "max_prompt_ceiling_fraction": 0.173995
+    },
+    "process_tracing.central_claim_inventory": {
+      "calls": 19,
+      "errors": 0,
+      "prompt_tokens": 14111,
+      "completion_tokens": 8717,
+      "cost_usd": 0.013282599999999997,
+      "max_prompt_tokens_observed": 776,
+      "max_prompt_chars_observed": 3042,
+      "prompt_ceiling_tokens": 200000,
+      "max_prompt_ceiling_fraction": 0.00388
+    },
+    "process_tracing.central_claim_review": {
+      "calls": 20,
+      "errors": 0,
+      "prompt_tokens": 529191,
+      "completion_tokens": 13429,
+      "cost_usd": 0.14221610999999998,
+      "max_prompt_tokens_observed": 45647,
+      "max_prompt_chars_observed": 183822,
+      "prompt_ceiling_tokens": 200000,
+      "max_prompt_ceiling_fraction": 0.228235
+    }
+  },
+  "forecast_reservations": {
+    "count": 54,
+    "reserved_usd_total": 10.125,
+    "settled_usd_total": 0.238038,
+    "unsafe": [],
+    "statuses": [
+      "settled"
+    ]
+  },
+  "extraction": {
+    "result_json_present": false,
+    "checkpoint_inventories": 2,
+    "retained_grounded_items": 35,
+    "excluded_grounded_items": 10,
+    "anchor_exclusion_rate": 0.2222222222222222
+  },
+  "edge_prompt_tokens": 5235,
+  "thresholds": {
+    "max_anchor_exclusion_rate": 0.2,
+    "max_prompt_ceiling_fraction": 0.5,
+    "max_per_document_growth": 2.0
+  },
+  "gates": {
+    "result_json_written": false,
+    "luna_only_no_fallback": true,
+    "zero_anchor_repair_calls": true,
+    "anchor_exclusion_rate_within_threshold": false,
+    "prompts_below_half_ceiling": true,
+    "forecast_never_below_actual": true,
+    "within_explicit_budget": true
+  },
+  "passed": false
+}

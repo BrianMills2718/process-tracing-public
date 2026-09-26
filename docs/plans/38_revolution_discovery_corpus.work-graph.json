@@ -1,0 +1,1055 @@
+{
+  "units": [
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "plan038-slice-a-study-contracts",
+      "initiative_id": "process-tracing-multi-case-revolution-study",
+      "goal_id": "revolution-discovery-corpus-and-comparative-study-foundation",
+      "design_revision": "git:cc7fb9964ab49fa05c84b9abab6e029bc508f3ca",
+      "spec_revision": "sha256:6c0e2b2fada04d8f338dc352082c53739619a19bd4e16483df3614e4f000db88",
+      "title": "Freeze the revolution study and candidate-universe contracts",
+      "class": "implementation",
+      "objective": "Implement strict typed study, case-selection, case-definition, corpus-custody, and outcome-review contracts plus one validated v1 study-design artifact before any corpus acquisition or semantic classification.",
+      "profile": "small",
+      "execution_class": "independently_executable",
+      "claimability": "not_applicable",
+      "authorization_mode": "registry_claim",
+      "scope": {
+        "included": [
+          "Strict Pydantic study and corpus contracts",
+          "Transformation outcome definition and explicit discovery scope",
+          "Outcome-status and selection-role separation",
+          "Inclusion, exclusion, duplicate, overlap, redirect, and indeterminate-case policy",
+          "One frozen versioned study-design JSON artifact",
+          "Focused round-trip, corruption, uniqueness, and outcome-variation tests",
+          "Plan and status transition to Slice A in progress"
+        ],
+        "excluded": [
+          "Wikipedia retrieval or revision acquisition",
+          "Semantic LLM case classification",
+          "Selection of the final comparative case set",
+          "Workbench corpus UI",
+          "Full case-trace runs or CausalQueries"
+        ]
+      },
+      "inputs": [
+        {
+          "kind": "design",
+          "id": "plan038-revolution-discovery-corpus",
+          "revision": "sha256:6c0e2b2fada04d8f338dc352082c53739619a19bd4e16483df3614e4f000db88"
+        },
+        {
+          "kind": "architecture",
+          "id": "sota-plus-study-level-architecture",
+          "revision": "git:cc7fb9964ab49fa05c84b9abab6e029bc508f3ca"
+        }
+      ],
+      "outputs": [
+        "pt/schemas_study.py strict public contracts",
+        "input_text/revolution_study/study_design_v1.json frozen design",
+        "Focused Plan 038 Slice A contract evidence",
+        "Updated Plan 038 and current-status lifecycle"
+      ],
+      "dependencies": [],
+      "conflict_surfaces": [
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/schemas_study.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "input_text/revolution_study/study_design_v1.json",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "tests/test_revolution_corpus.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "docs/plans/038_revolution_discovery_corpus.md",
+          "access": "write"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "docs/CURRENT_STATUS.md",
+          "access": "write"
+        }
+      ],
+      "acceptance": [
+        {
+          "id": "plan038-a-contracts",
+          "criterion": "Strict native contracts represent the study question, selection design, case definition, corpus source/manifest, and reviewed provisional outcome without conflating outcome status and selection role.",
+          "evidence_required": [
+            "focused_contract_tests",
+            "unknown_field_negative_control",
+            "round_trip_receipt"
+          ],
+          "negative_control": "Unknown fields, duplicate identities, invalid references, or outcome-role conflation fail validation."
+        },
+        {
+          "id": "plan038-a-frozen-design",
+          "criterion": "One versioned design artifact freezes the question, unit, scope, outcome, discovery surfaces, policies, limitations, and non-claims before acquisition.",
+          "evidence_required": [
+            "validated_design_json",
+            "canonical_sha256",
+            "plan_status_update"
+          ]
+        },
+        {
+          "id": "plan038-a-variation-gate",
+          "criterion": "The contract can require transformation/non-transformation outcome variation without imposing arbitrary case quotas or treating deviance as an outcome.",
+          "evidence_required": [
+            "variation_positive_test",
+            "all_positive_negative_control",
+            "selection_role_separation_test"
+          ]
+        }
+      ],
+      "readiness": {
+        "status": "ready",
+        "required_approval_types": [],
+        "approvals": [],
+        "failed_guards": []
+      },
+      "claim_policy": {
+        "eligibility_rule": "One registry claimant may implement the exact Plan 038 Slice A surfaces after this graph is canonical on the default branch.",
+        "lease_policy": "renewable",
+        "lease_duration_minutes": 720,
+        "max_active_per_claimant": 1
+      },
+      "status": "accepted",
+      "record_version": 2,
+      "created_at": "2026-08-12T00:00:00Z",
+      "updated_at": "2026-08-12T00:40:00Z"
+    },
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "plan038-slice-b-acquire-corpus",
+      "initiative_id": "process-tracing-multi-case-revolution-study",
+      "goal_id": "revolution-discovery-corpus-and-comparative-study-foundation",
+      "design_revision": "git:bb9be3fee26668266997d6f81f55f25b3f846872",
+      "spec_revision": "sha256:bb1807ebe730ba682c0641d29229ee48fde0a5d6e698558faa605e63fc8240fd",
+      "title": "Acquire and replay the version-pinned revolution discovery corpus",
+      "class": "implementation",
+      "objective": "Enumerate the complete high-recall candidate inventory exposed by the frozen discovery surfaces, acquire immutable MediaWiki revisions with local content custody, replay every hash, and disposition the six legacy inputs without semantic classification or LLM spend.",
+      "profile": "standard",
+      "execution_class": "independently_executable",
+      "claimability": "not_applicable",
+      "authorization_mode": "registry_claim",
+      "scope": {
+        "included": [
+          "Deterministic structural enumeration from the exact frozen discovery revisions",
+          "High-recall retention of ambiguous and non-event linked pages for later semantic disposition",
+          "MediaWiki canonical-page, redirect, revision, timestamp, attribution, and content custody",
+          "Raw and lossless normalized local artifacts with exact SHA-256 receipts",
+          "Immutable-revision replay, corruption, omission, redirect, and unavailable-page controls",
+          "Complete acquired-lifecycle manifest and aggregate digest",
+          "Explicit reconciliation of all six legacy revolution convenience texts",
+          "Plan and status evidence for the observed corpus scale and Slice C budget boundary"
+        ],
+        "excluded": [
+          "Semantic episode-boundary or outcome classification",
+          "Selection-role assignment or comparative-case selection",
+          "LLM calls or semantic budget admission",
+          "Workbench corpus UI",
+          "Full process-tracing runs, Bayesian updates, or CausalQueries"
+        ]
+      },
+      "inputs": [
+        {
+          "kind": "design",
+          "id": "plan038-revolution-discovery-corpus",
+          "revision": "sha256:bb1807ebe730ba682c0641d29229ee48fde0a5d6e698558faa605e63fc8240fd"
+        },
+        {
+          "kind": "contract",
+          "id": "revolution-study-design-v1",
+          "revision": "sha256:bcf5a90aaad7edff1ccb99bdc1b59602f4a49ba10f0c5af5f57110f3184e7b27"
+        },
+        {
+          "kind": "implementation",
+          "id": "plan038-slice-a-study-contracts",
+          "revision": "git:bb9be3fee26668266997d6f81f55f25b3f846872"
+        }
+      ],
+      "outputs": [
+        "pt/revolution_corpus.py deterministic acquisition and replay owner",
+        "scripts/build_revolution_corpus.py operator entry point",
+        "input_text/revolution_study/corpus_v1_manifest.json immutable acquisition manifest",
+        "Durable raw and normalized corpus under the configured Process Tracing data root",
+        "Focused Plan 038 Slice B acquisition, replay, corruption, and reconciliation evidence",
+        "Updated Plan 038 and current-status lifecycle"
+      ],
+      "dependencies": [
+        {
+          "unit_id": "plan038-slice-a-study-contracts",
+          "type": "hard",
+          "gate": {
+            "type": "unit_status",
+            "required_status": "accepted"
+          },
+          "rationale": "Acquisition must consume the exact frozen design and strict custody contracts established before external source exposure."
+        }
+      ],
+      "conflict_surfaces": [
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/revolution_corpus.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/schemas_study.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "scripts/build_revolution_corpus.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "input_text/revolution_study/corpus_v1_manifest.json",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "tests/test_revolution_corpus.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "docs/plans/038_revolution_discovery_corpus.md",
+          "access": "write"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "docs/CURRENT_STATUS.md",
+          "access": "write"
+        },
+        {
+          "kind": "data",
+          "target": "process_tracing/revolution_study/v1",
+          "access": "exclusive"
+        }
+      ],
+      "acceptance": [
+        {
+          "id": "plan038-b-universe",
+          "criterion": "Every structurally enumerated entry and retained main-namespace link from each exact discovery revision has one stable candidate or explicit omission record without semantic keyword filtering.",
+          "evidence_required": [
+            "surface_revision_receipts",
+            "candidate_coverage_reconciliation",
+            "stable_id_replay"
+          ],
+          "negative_control": "Deleting, duplicating, or reordering a source entry cannot silently change or pass candidate coverage."
+        },
+        {
+          "id": "plan038-b-custody",
+          "criterion": "Every acquired page resolves to a canonical page and immutable revision with redirect lineage, attribution, raw and normalized hashes, and exact replay.",
+          "evidence_required": [
+            "live_mediawiki_receipt",
+            "immutable_revision_replay",
+            "aggregate_manifest_digest"
+          ],
+          "negative_control": "Latest-page substitution, content corruption, redirect drift, missing attribution, or unavailable content fails loud or remains explicitly unavailable."
+        },
+        {
+          "id": "plan038-b-legacy",
+          "criterion": "All six existing revolution convenience texts are hash-compared with acquired pages and are either exactly reconciled or visibly recorded as legacy_unpinned without overwrite.",
+          "evidence_required": [
+            "legacy_inventory",
+            "hash_comparison_receipt",
+            "no_overwrite_check"
+          ]
+        },
+        {
+          "id": "plan038-b-budget-boundary",
+          "criterion": "The completed provider-free corpus reports exact candidate, page, byte, omission, and ambiguity counts before any Slice C semantic budget is selected.",
+          "evidence_required": [
+            "corpus_scale_summary",
+            "zero_semantic_call_receipt",
+            "slice_c_cost_input"
+          ]
+        }
+      ],
+      "readiness": {
+        "status": "ready",
+        "required_approval_types": [],
+        "approvals": [],
+        "failed_guards": []
+      },
+      "claim_policy": {
+        "eligibility_rule": "One registry claimant may implement the exact Plan 038 Slice B acquisition surfaces after this unit is canonical on the default branch.",
+        "lease_policy": "renewable",
+        "lease_duration_minutes": 720,
+        "max_active_per_claimant": 1
+      },
+      "status": "accepted",
+      "record_version": 2,
+      "created_at": "2026-08-12T00:40:00Z",
+      "updated_at": "2026-08-12T01:12:00Z"
+    },
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "plan038-slice-c-adjudication-canary",
+      "initiative_id": "process-tracing-multi-case-revolution-study",
+      "goal_id": "revolution-discovery-corpus-and-comparative-study-foundation",
+      "design_revision": "git:2304c2126d33e40db3c00d0d61f638faba086fe9",
+      "spec_revision": "sha256:bfeb37a76cc3ff6dfed32622dc004265b3d1dd63bd09d01316b47046a14aa633",
+      "title": "Prove the source-bound candidate-adjudication canary",
+      "class": "implementation",
+      "objective": "Implement resumable typed candidate triage and independent review, then run one representative governed canary that measures quality, payload partition, cost, and completion behavior before admitting the 3,150-candidate semantic batch.",
+      "profile": "standard",
+      "execution_class": "independently_executable",
+      "claimability": "not_applicable",
+      "authorization_mode": "registry_claim",
+      "scope": {
+        "included": [
+          "Typed candidate eligibility, boundary, provisional outcome, uncertainty, and exact-anchor proposal contracts",
+          "Candidate payload construction from exact structural excerpts and only the pinned linked pages needed for the judgment",
+          "Resumable producer and independent-review checkpoints with raw response custody",
+          "Governed shared-client routing with explicit model, reasoning, trace, timing, token, and cost receipts",
+          "One representative live canary spanning all three discovery surfaces and structural, link-only, ambiguous, unavailable, redirect, and non-episode conditions where present",
+          "Measured call partition and projected full-corpus cost used to set the successor aggregate admission cap",
+          "Focused corruption, missing-anchor, unsupported-outcome, stale-review, and resume controls"
+        ],
+        "excluded": [
+          "Full-corpus semantic adjudication",
+          "Final comparative-case selection or selection-role assignment",
+          "Deterministic title or keyword classification",
+          "Workbench UI",
+          "Full case traces, Bayesian updates, or CausalQueries",
+          "Silent retry, provider switch, or unapproved fallback"
+        ]
+      },
+      "inputs": [
+        {
+          "kind": "design",
+          "id": "plan038-revolution-discovery-corpus",
+          "revision": "sha256:bfeb37a76cc3ff6dfed32622dc004265b3d1dd63bd09d01316b47046a14aa633"
+        },
+        {
+          "kind": "manifest",
+          "id": "revolution-corpus-v1",
+          "revision": "sha256:784c2a0aa08847bda0cc5d04212bd0541f10ef0bd5e1ff4de97eede9a1e9acd2"
+        },
+        {
+          "kind": "implementation",
+          "id": "plan038-slice-b-acquire-corpus",
+          "revision": "git:2304c2126d33e40db3c00d0d61f638faba086fe9"
+        }
+      ],
+      "outputs": [
+        "Typed candidate-adjudication and independent-review contracts",
+        "Resumable governed adjudication runner and focused tests",
+        "Durable representative canary with raw producer/reviewer judgments",
+        "Measured quality, payload, token, cost, route, and completion receipt",
+        "Exact full-corpus partition and proposed aggregate admission cap for the successor batch"
+      ],
+      "dependencies": [
+        {
+          "unit_id": "plan038-slice-b-acquire-corpus",
+          "type": "hard",
+          "gate": {
+            "type": "unit_status",
+            "required_status": "accepted"
+          },
+          "rationale": "Semantic exposure must consume the exact accepted corpus manifest and immutable source cache."
+        }
+      ],
+      "conflict_surfaces": [
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/revolution_adjudication.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/schemas_study.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/prompts/revolution_candidate_adjudication.yaml",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "scripts/run_revolution_adjudication.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "tests/test_revolution_adjudication.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "docs/plans/038_revolution_discovery_corpus.md",
+          "access": "write"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "docs/CURRENT_STATUS.md",
+          "access": "write"
+        },
+        {
+          "kind": "data",
+          "target": "process_tracing/revolution_study/v1/adjudication_canary",
+          "access": "exclusive"
+        }
+      ],
+      "acceptance": [
+        {
+          "id": "plan038-c-canary-contract",
+          "criterion": "The producer can distinguish likely episode, non-episode, and ambiguous candidates; propose boundaries and an outcome only when exact pinned-source anchors support them; and leave selection roles unassigned.",
+          "evidence_required": [
+            "typed_contract_tests",
+            "exact_anchor_validation",
+            "unsupported_outcome_negative_control"
+          ],
+          "negative_control": "A title-derived decision, missing anchor, unknown source, forced outcome, or selection-role assignment fails validation."
+        },
+        {
+          "id": "plan038-c-canary-review",
+          "criterion": "An independent review covers every directional eligibility, boundary, and outcome proposal without overwriting the raw producer judgment.",
+          "evidence_required": [
+            "complete_review_coverage",
+            "producer_and_review_hashes",
+            "stale_review_negative_control"
+          ]
+        },
+        {
+          "id": "plan038-c-canary-live",
+          "criterion": "One representative governed live canary completes or fails loud with inspectable route, model, reasoning, trace, timing, tokens, cost, checkpoint, and quality evidence.",
+          "evidence_required": [
+            "authentic_llm_trace",
+            "resumable_checkpoint",
+            "decision_readout"
+          ],
+          "negative_control": "Provider, route, schema, payload, quota, transport, and semantic failures remain distinct and no silent fallback occurs."
+        },
+        {
+          "id": "plan038-c-canary-budget",
+          "criterion": "The canary yields a reproducible full-corpus call partition and cost projection before the successor batch receives an aggregate admission cap.",
+          "evidence_required": [
+            "measured_canary_cost",
+            "full_partition_count",
+            "proposed_aggregate_cap"
+          ]
+        }
+      ],
+      "readiness": {
+        "status": "ready",
+        "required_approval_types": [],
+        "approvals": [],
+        "failed_guards": []
+      },
+      "claim_policy": {
+        "eligibility_rule": "One registry claimant may implement and execute the bounded Slice C canary after this unit is canonical on the default branch.",
+        "lease_policy": "renewable",
+        "lease_duration_minutes": 720,
+        "max_active_per_claimant": 1
+      },
+      "status": "accepted",
+      "record_version": 2,
+      "created_at": "2026-08-12T01:12:00Z",
+      "updated_at": "2026-08-12T01:37:01Z"
+    },
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "plan038-slice-c-full-candidate-triage",
+      "initiative_id": "process-tracing-multi-case-revolution-study",
+      "goal_id": "revolution-discovery-corpus-and-comparative-study-foundation",
+      "design_revision": "git:15d8050f95bd27b7304bbf31f263f7a0e8b61cf4",
+      "spec_revision": "sha256:68b3d33cbb185d48244d0fcbdafe95bb85990248a55f56342d2cbf72de1b0d3c",
+      "title": "Run checkpointed full-corpus candidate triage and review",
+      "class": "implementation",
+      "objective": "Extend the accepted canary path into a resumable 3,150-candidate producer/reviewer batch run under the measured aggregate admission ceiling, retain every raw judgment and exact materialized anchor, and emit the global structural overlap agenda needed before semantic case reconciliation.",
+      "profile": "standard",
+      "execution_class": "independently_executable",
+      "claimability": "not_applicable",
+      "authorization_mode": "registry_claim",
+      "scope": {
+        "included": [
+          "All 3,150 frozen candidates in exact candidate-ID order and the accepted 342-producer/342-review transport partition",
+          "Luna Medium producer and separate hash-bound reviewer calls through the governed shared client",
+          "Deterministically materialized immutable source anchors selected by typed anchor ID",
+          "Atomic per-batch producer and review checkpoints with restart from the first incomplete batch",
+          "One aggregate run admission ceiling of 8.36304534375 USD, including the measured one-maximum-batch resume reserve",
+          "Fail-loud distinction among provider, route, schema, payload, quota, transport, semantic-contract, and local-custody failures",
+          "Aggregate eligibility, outcome, correction, rejection, ambiguity, source-truncation, token, timing, route, and cost receipts",
+          "A deterministic global candidate-linkage graph using shared pinned sources and exact linked-title identity to expose possible cross-batch duplicate or overlap clusters for later semantic reconciliation"
+        ],
+        "excluded": [
+          "Automatic acceptance of deterministic linkage as semantic duplicate or case overlap",
+          "Cross-cluster semantic merge, split, duplicate, or overlap adjudication",
+          "Materialization of the final CaseDefinition inventory or mutation of the frozen acquired manifest",
+          "Selection-role assignment or comparative-case selection",
+          "Workbench UI",
+          "Full process-tracing runs, Bayesian updates, QCA, statistical estimation, or CausalQueries",
+          "Silent retry outside governed client policy, provider/model switch, or aggregate-cap increase"
+        ]
+      },
+      "inputs": [
+        {
+          "kind": "manifest",
+          "id": "revolution-corpus-v1",
+          "revision": "sha256:784c2a0aa08847bda0cc5d04212bd0541f10ef0bd5e1ff4de97eede9a1e9acd2"
+        },
+        {
+          "kind": "implementation",
+          "id": "plan038-slice-c-adjudication-canary",
+          "revision": "git:15d8050f95bd27b7304bbf31f263f7a0e8b61cf4"
+        },
+        {
+          "kind": "runtime_receipt",
+          "id": "plan038-revolution-adjudication-canary-v3",
+          "revision": "sha256:35d8888a65139855202dd73fa94c6792ac72129fb0f80ec409a035924bc44e80"
+        }
+      ],
+      "outputs": [
+        "Resumable full-corpus producer/reviewer runner and focused checkpoint controls",
+        "Complete hash-bound raw and effective adjudication ledgers for all reached candidates",
+        "Final or budget-stopped operational receipt with exact completed-batch and remaining-candidate counts",
+        "Aggregate distributions and source-transport limitations without quota-based recoding",
+        "Global structural duplicate/overlap candidate graph and explicit semantic-reconciliation agenda",
+        "Observed total cost and any justified successor admission decision"
+      ],
+      "dependencies": [
+        {
+          "unit_id": "plan038-slice-c-adjudication-canary",
+          "type": "hard",
+          "gate": {
+            "type": "unit_status",
+            "required_status": "accepted"
+          },
+          "rationale": "The full batch must reuse the exact anchor-ID, typed-review, checkpoint, route, and cost contract proven by the accepted canary."
+        }
+      ],
+      "conflict_surfaces": [
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/revolution_adjudication.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/schemas_study.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/prompts/revolution_candidate_adjudication.yaml",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "scripts/run_revolution_adjudication.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "tests/test_revolution_adjudication.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "docs/plans/038_revolution_discovery_corpus.md",
+          "access": "write"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "docs/CURRENT_STATUS.md",
+          "access": "write"
+        },
+        {
+          "kind": "data",
+          "target": "process_tracing/revolution_study/v1/adjudication_full",
+          "access": "exclusive"
+        }
+      ],
+      "acceptance": [
+        {
+          "id": "plan038-c-full-coverage",
+          "criterion": "Every frozen candidate reached by the run appears exactly once in a producer checkpoint and exactly once in a hash-bound independent-review checkpoint; a completed run covers all 3,150 candidates.",
+          "evidence_required": [
+            "candidate_order_digest",
+            "producer_review_coverage_receipt",
+            "duplicate_missing_unknown_id_negative_controls"
+          ],
+          "negative_control": "A missing, repeated, unknown, stale-reviewed, or silently reordered candidate blocks aggregate completion."
+        },
+        {
+          "id": "plan038-c-full-grounding",
+          "criterion": "Every retained semantic proposal and correction uses only typed immutable anchor IDs from its candidate packet; code materializes exact source identity and text and no model-authored quote is accepted.",
+          "evidence_required": [
+            "typed_anchor_materialization",
+            "exact_source_replay",
+            "unknown_anchor_negative_control"
+          ]
+        },
+        {
+          "id": "plan038-c-full-resume",
+          "criterion": "Producer and review results persist atomically per batch, and an interruption or aggregate-budget stop resumes at the first incomplete stage without overwriting accepted checkpoints or silently repeating charged work.",
+          "evidence_required": [
+            "interruption_control",
+            "checkpoint_hash_replay",
+            "completed_and_remaining_counts"
+          ],
+          "negative_control": "A partial, stale, hash-mismatched, or input-drifted checkpoint fails closed instead of being repaired implicitly."
+        },
+        {
+          "id": "plan038-c-full-budget",
+          "criterion": "The governed run starts under the measured 8.36304534375 USD aggregate ceiling, preserves settled cost and checkpoints when that ceiling is insufficient, and may continue only after an explicit monotonic compare-and-set raise; the accepted run completed under an 11.00 USD ceiling.",
+          "evidence_required": [
+            "budget_scope_trace_id",
+            "observed_cost_and_tokens",
+            "budget_stop_or_completion_receipt"
+          ],
+          "negative_control": "The runner cannot raise the ceiling, switch model/provider, or discard completed batches automatically after a budget stop."
+        },
+        {
+          "id": "plan038-c-full-overlap-agenda",
+          "criterion": "A complete deterministic linkage graph exposes every shared-source and exact-title candidate cluster across batch boundaries while explicitly withholding semantic duplicate, split, merge, and overlap dispositions for a later source-bound review.",
+          "evidence_required": [
+            "global_linkage_graph",
+            "cross_batch_cluster_count",
+            "semantic_non_claim"
+          ],
+          "negative_control": "Shared source, title, surface, or keyword identity cannot itself merge cases or assign an overlap disposition."
+        }
+      ],
+      "readiness": {
+        "status": "ready",
+        "required_approval_types": [],
+        "approvals": [],
+        "failed_guards": []
+      },
+      "claim_policy": {
+        "eligibility_rule": "One registry claimant may implement and execute the checkpointed full candidate-triage batch after this unit is canonical on the default branch.",
+        "lease_policy": "renewable",
+        "lease_duration_minutes": 720,
+        "max_active_per_claimant": 1
+      },
+      "status": "accepted",
+      "record_version": 2,
+      "created_at": "2026-08-12T01:38:34Z",
+      "updated_at": "2026-08-12T15:25:00Z"
+    },
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "plan038-cross-batch-identity-reconciliation",
+      "initiative_id": "process-tracing-multi-case-revolution-study",
+      "goal_id": "revolution-discovery-corpus-and-comparative-study-foundation",
+      "design_revision": "git:5ad8b936c33905f765191d5157c31a43f28ea228",
+      "spec_revision": "sha256:c828d17f8a5367cff6d411102fbd5181f0b992425c6f6f47ebaa3f7652c0f54c",
+      "title": "Reconcile cross-batch candidate identities into provisional cases",
+      "class": "implementation",
+      "objective": "Convert the accepted candidate-triage ledger into an exactly replayable provisional case inventory by source-bounded merge, split, canonical-case, and overlap judgment with independent review, without treating discovery-list co-occurrence as identity evidence.",
+      "profile": "standard",
+      "execution_class": "independently_executable",
+      "claimability": "not_applicable",
+      "authorization_mode": "registry_claim",
+      "scope": {
+        "included": [
+          "High-recall identity neighborhoods from exact reviewed names and shared non-discovery source anchors",
+          "Whole-neighborhood Luna Medium producer and independent-review transport",
+          "Deterministic partition, overlap-symmetry, hash-binding, checkpoint, and inventory integrity",
+          "Complete candidate dispositions and provisional CaseDefinition inventory",
+          "Authentic canary, resumable full execution, route, cost, trace, and exact replay evidence"
+        ],
+        "excluded": [
+          "Discovery-list co-occurrence as duplicate or overlap evidence",
+          "Selection-role assignment or comparative-case selection",
+          "Historical-truth, source-adequacy, or representative-population claims",
+          "Full case tracing, comparative inference, workbench UI, QCA, or CausalQueries"
+        ]
+      },
+      "inputs": [
+        {
+          "kind": "work_unit",
+          "id": "plan038-slice-c-full-candidate-triage",
+          "revision": "sha256:22b02a97c41ae1bce322d6c54846dcfd258438e6c7b3b164fa91c4fa18998f3a"
+        },
+        {
+          "kind": "runtime",
+          "id": "llm-client",
+          "revision": "git:16b9eb19ae6402c23271ee8384c0508dce0f5acd"
+        }
+      ],
+      "outputs": [
+        "Source-anchored 272-neighborhood reconciliation ledger with 28 producer and 28 independent-review checkpoints",
+        "Complete 1,963-case provisional inventory and 3,150 candidate dispositions",
+        "Exact inventory SHA-256 0b8819d969dd642e45a23fe091a88921acc07ba11ab056eec18cdc2ae6ef229c",
+        "Observed 57-call Luna Medium trace and 0.209039795 USD cost receipt",
+        "Documented unresolved outcome-disagreement and broad-dependence selection gates"
+      ],
+      "dependencies": [
+        {
+          "unit_id": "plan038-slice-c-full-candidate-triage",
+          "type": "hard",
+          "gate": {
+            "type": "unit_status",
+            "required_status": "accepted"
+          },
+          "rationale": "Identity reconciliation consumes the exact completed candidate-triage ledger and cannot precede complete reviewed candidate custody."
+        }
+      ],
+      "conflict_surfaces": [
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/revolution_reconciliation.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/schemas_study.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "scripts/run_revolution_reconciliation.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "data",
+          "target": "process_tracing/revolution_study/v1/reconciliation/plan038_identity_v1",
+          "access": "exclusive"
+        }
+      ],
+      "acceptance": [
+        {
+          "id": "plan038-identity-complete-partition",
+          "criterion": "Every likely-episode candidate is either a singleton or belongs exactly once to one independently reviewed semantic group; every discovery candidate retains one explicit disposition.",
+          "evidence_required": [
+            "candidate_partition_replay",
+            "producer_review_checkpoint_coverage",
+            "duplicate_missing_unknown_negative_controls"
+          ]
+        },
+        {
+          "id": "plan038-identity-no-discovery-cooccurrence",
+          "criterion": "Discovery-list source co-occurrence cannot create an identity neighborhood, merge, or overlap; all semantic neighborhoods expose only the accepted high-recall agenda evidence.",
+          "evidence_required": [
+            "neighborhood_construction_test",
+            "discovery_surface_exclusion_control",
+            "semantic_non_claim"
+          ]
+        },
+        {
+          "id": "plan038-identity-authentic-replay",
+          "criterion": "One exact clean governed Luna execution completes every producer/reviewer checkpoint and deterministically rematerializes byte-identical inventory bytes with retained route, budget, cost, and trace custody.",
+          "evidence_required": [
+            "observed_run_receipt",
+            "trace_summary",
+            "case_inventory_sha256",
+            "deterministic_replay"
+          ]
+        }
+      ],
+      "readiness": {
+        "status": "ready",
+        "required_approval_types": [],
+        "approvals": [],
+        "failed_guards": []
+      },
+      "claim_policy": {
+        "eligibility_rule": "Accepted historical unit; no new claim is available. Successor changes require a new scoped unit.",
+        "lease_policy": "none",
+        "max_active_per_claimant": 1
+      },
+      "status": "accepted",
+      "record_version": 1,
+      "created_at": "2026-08-12T08:05:06Z",
+      "updated_at": "2026-08-12T15:25:00Z"
+    },
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "plan038-slice-d-select-comparative-set",
+      "initiative_id": "process-tracing-multi-case-revolution-study",
+      "goal_id": "revolution-discovery-corpus-and-comparative-study-foundation",
+      "design_revision": "git:75314134873bbaba9c42d1ef7b5380a5d7ae920f",
+      "spec_revision": "sha256:603a56428af78cb723a578d08e5fab0e121dd88d24d1dd78d8d01cc5ff8a8ec1",
+      "title": "Select and freeze the first outcome-varying comparative case set",
+      "class": "research",
+      "objective": "Apply the frozen selection design to the exact provisional inventory, resolve or exclude outcome and dependence conflicts, select a defensible transformation/non-transformation comparison with separately justified roles, and freeze a case-specific source-development agenda.",
+      "profile": "standard",
+      "execution_class": "independently_executable",
+      "claimability": "not_applicable",
+      "authorization_mode": "registry_claim",
+      "scope": {
+        "included": [
+          "Deterministic eligibility projection from exact case and candidate lineage",
+          "Source-bounded resolution or exclusion of merged-outcome disagreements",
+          "Typed relationship review or exclusion of dependent case pairs",
+          "Outcome, source-regime, mechanism-candidate, and scope-condition variation review",
+          "Separately justified selection roles without quotas or population-representativeness claims",
+          "Case-specific source-development agenda and frozen selected-set digest"
+        ],
+        "excluded": [
+          "Selection of pending or unresolved cases by deterministic guess",
+          "Full case-trace execution or comparative causal inference",
+          "QCA, CausalQueries, statistical estimation, or population-effect claims",
+          "Workbench implementation"
+        ]
+      },
+      "inputs": [
+        {
+          "kind": "case_inventory",
+          "id": "plan038-identity-v1",
+          "revision": "sha256:0b8819d969dd642e45a23fe091a88921acc07ba11ab056eec18cdc2ae6ef229c"
+        },
+        {
+          "kind": "design",
+          "id": "revolution-study-design-v1",
+          "revision": "sha256:bcf5a90aaad7edff1ccb99bdc1b59602f4a49ba10f0c5af5f57110f3184e7b27"
+        }
+      ],
+      "outputs": [
+        "Typed selected comparative case set with exact inventory lineage",
+        "Outcome and source-regime variation receipt",
+        "Resolved or excluded outcome/dependence conflict ledger",
+        "Separately justified case-selection roles and non-claims",
+        "Case-specific source-development agenda and immutable selected-set digest",
+        "Accepted 8888 Uprising/Romanian Revolution selected set at SHA-256 7ce411a4cb647d26308c56a3c096f535df52c018e1bdcd97420fada90bcccd10",
+        "Observed Luna Medium producer/reviewer trace with 927565 tokens and 0.2367796 USD cost"
+      ],
+      "dependencies": [
+        {
+          "unit_id": "plan038-cross-batch-identity-reconciliation",
+          "type": "hard",
+          "gate": {
+            "type": "unit_status",
+            "required_status": "accepted"
+          },
+          "rationale": "Selection must consume the exact accepted case identities and candidate dispositions rather than structural discovery records."
+        }
+      ],
+      "conflict_surfaces": [
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/schemas_study.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/revolution_selection.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "scripts/select_revolution_cases.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "data",
+          "target": "process_tracing/revolution_study/v1/selection/plan038_slice_d_v4",
+          "access": "exclusive"
+        }
+      ],
+      "acceptance": [
+        {
+          "id": "plan038-d-outcome-variation",
+          "criterion": "The selected set contains defensible transformation and non-transformation outcomes under the frozen ontology, or selection blocks without substituting indeterminate or disputed outcomes.",
+          "evidence_required": [
+            "selected_outcome_distribution",
+            "outcome_lineage",
+            "all_one_outcome_negative_control"
+          ]
+        },
+        {
+          "id": "plan038-d-conflict-safety",
+          "criterion": "No selected case has unresolved merged-candidate outcome disagreement, and no selected pair is treated as independent while its overlap or dependence relationship remains untyped.",
+          "evidence_required": [
+            "outcome_conflict_ledger",
+            "case_relationship_ledger",
+            "unresolved_conflict_negative_control"
+          ]
+        },
+        {
+          "id": "plan038-d-selection-rationale",
+          "criterion": "Every selection role and exclusion follows the frozen comparative design and exact case evidence without fixed-count adequacy, title/category rules, or population-representativeness claims.",
+          "evidence_required": [
+            "case_selection_rationales",
+            "selection_non_claims",
+            "role_outcome_separation_test"
+          ]
+        },
+        {
+          "id": "plan038-d-source-agenda",
+          "criterion": "Every selected case has an explicit source-development agenda and readiness disposition before any full case trace begins.",
+          "evidence_required": [
+            "per_case_source_agenda",
+            "source_readiness_dispositions",
+            "selected_set_sha256"
+          ]
+        }
+      ],
+      "readiness": {
+        "status": "ready",
+        "required_approval_types": [],
+        "approvals": [],
+        "failed_guards": []
+      },
+      "claim_policy": {
+        "eligibility_rule": "Accepted historical unit; no new claim is available. Successor changes require a new scoped unit.",
+        "lease_policy": "none",
+        "max_active_per_claimant": 1
+      },
+      "status": "accepted",
+      "record_version": 2,
+      "created_at": "2026-08-12T15:25:00Z",
+      "updated_at": "2026-08-12T16:36:10Z"
+    },
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "plan038-slice-e-workbench-study-view",
+      "initiative_id": "process-tracing-multi-case-revolution-study",
+      "goal_id": "revolution-discovery-corpus-and-comparative-study-foundation",
+      "design_revision": "git:40ca04145b0cdf42f5d2f5e2d813c9f1ae198625",
+      "spec_revision": "sha256:603a56428af78cb723a578d08e5fab0e121dd88d24d1dd78d8d01cc5ff8a8ec1",
+      "title": "Expose the accepted revolution study foundation in the workbench",
+      "class": "implementation",
+      "objective": "Render the exact accepted study, corpus, provisional inventory, selected set, source agenda, and limitations with JSON parity and a professor-reviewable corpus-to-case drill-down.",
+      "profile": "standard",
+      "execution_class": "independently_executable",
+      "claimability": "not_applicable",
+      "authorization_mode": "registry_claim",
+      "scope": {
+        "included": [
+          "Study and corpus overview backed by accepted typed artifacts",
+          "Outcome, selection-role, provenance, conflict, exclusion, and limitation surfaces",
+          "Corpus-to-case-to-exact-Wikipedia-revision drill-down",
+          "Read-only JSON parity and one representative desktop professor walkthrough"
+        ],
+        "excluded": [
+          "Editing accepted semantic decisions in place",
+          "Full CaseTrace or ComparativeStudy execution",
+          "Mobile acceptance matrix, QCA, CausalQueries, or population inference"
+        ]
+      },
+      "inputs": [
+        {
+          "kind": "work_unit",
+          "id": "plan038-slice-d-select-comparative-set",
+          "revision": "sha256:7ce411a4cb647d26308c56a3c096f535df52c018e1bdcd97420fada90bcccd10"
+        }
+      ],
+      "outputs": [
+        "Workbench study/corpus overview and case-provenance drill-down",
+        "Read-only JSON endpoints with exact artifact parity",
+        "Desktop task receipt for the professor walkthrough"
+      ],
+      "dependencies": [
+        {
+          "unit_id": "plan038-slice-d-select-comparative-set",
+          "type": "hard",
+          "gate": {
+            "type": "unit_status",
+            "required_status": "accepted"
+          },
+          "rationale": "The UI must render one accepted selected-set digest and cannot define or silently revise selection itself."
+        }
+      ],
+      "conflict_surfaces": [
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/workbench.py",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/templates/workbench.html",
+          "access": "exclusive"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "tests/test_workbench.py",
+          "access": "exclusive"
+        }
+      ],
+      "acceptance": [
+        {
+          "id": "plan038-e-artifact-parity",
+          "criterion": "Every displayed count, outcome, role, source, conflict, hash, and limitation matches the exact accepted study artifacts and read-only JSON projection.",
+          "evidence_required": [
+            "ui_api_parity_tests",
+            "artifact_digest_receipt",
+            "stale_or_mismatched_artifact_negative_control"
+          ]
+        },
+        {
+          "id": "plan038-e-professor-path",
+          "criterion": "One representative desktop journey moves from study question to selected case and exact source revision, then returns to comparison limits without console, network, server, or horizontal-overflow failure.",
+          "evidence_required": [
+            "desktop_browser_receipt",
+            "case_source_drilldown",
+            "console_network_server_log"
+          ]
+        }
+      ],
+      "readiness": {
+        "status": "ready",
+        "required_approval_types": [],
+        "approvals": [],
+        "failed_guards": []
+      },
+      "claim_policy": {
+        "eligibility_rule": "Accepted historical unit; no new claim is available. Successor changes require a new scoped unit.",
+        "lease_policy": "none",
+        "max_active_per_claimant": 1
+      },
+      "status": "accepted",
+      "record_version": 2,
+      "created_at": "2026-08-12T15:25:00Z",
+      "updated_at": "2026-08-12T21:45:00Z"
+    }
+  ]
+}

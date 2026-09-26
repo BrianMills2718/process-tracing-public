@@ -1,0 +1,118 @@
+{
+  "schema_version": "revolution-ten-case-selection-design/v2",
+  "design_id": "revolution_ten_case_selection_v2",
+  "study_id": "revolution_discovery_v1",
+  "status": "frozen_provider_free",
+  "research_purpose": "Develop bounded typological and mechanism theory about the configurations and sequences under which serious mass challenges to incumbent sovereign authority produce institutional displacement, and the scope conditions under which comparable challenges end in incumbent restoration.",
+  "unit_of_analysis": "A bounded challenge episode directed at an identified incumbent sovereign political order, with observable mobilization, response, and endpoint.",
+  "inferential_use": "Structured, focused comparison of within-case mechanisms and rival explanations across deliberately selected theoretical contrasts.",
+  "eligibility_rules": [
+    "The episode has a defensible temporal boundary and a named incumbent sovereign authority or political order.",
+    "The challenge seriously contests incumbent sovereign authority or fundamental political ordering rather than only a policy decision.",
+    "Mobilization, incumbent response, and an episode endpoint are observable in principle.",
+    "The episode is national in scope or has an explicit justification for treating a subnational authority contest as a construct-boundary case.",
+    "The outcome window is complete enough to classify displacement, restoration, or indeterminacy without using a fixed durability threshold.",
+    "There is a plausible opportunity to obtain multiple source roles; present source abundance does not by itself establish eligibility or selection priority."
+  ],
+  "preoutcome_dimensions": [
+    "episode_and_authority_boundary",
+    "regime_and_coercive_system",
+    "mobilization_form_and_scale",
+    "war_and_external_intervention",
+    "colonial_or_sovereign_context",
+    "era_and_region",
+    "source_opportunity_and_source_regime",
+    "overlap_diffusion_and_dependence",
+    "plausible_mechanism_families",
+    "construct_boundary_risk"
+  ],
+  "selection_stages": [
+    "Assess eligibility and pre-outcome dimensions first from an outcome-field-separated finalist packet plus reviewed identity and boundary context; do not claim genuine outcome blinding.",
+    "Freeze the eligibility assessment before joining the separately retained provisional outcome ledger.",
+    "Use outcome variation only after eligibility to assign theoretical roles and construct focused comparison blocks.",
+    "Review the proposed set for outcome-driven eligibility, fame or source convenience, post-hoc theory, dependence, partition sensitivity, and construct drift.",
+    "Freeze ten selected cases, ranked reserves, and replacement rules before case-specific evidence development."
+  ],
+  "theoretical_slots": [
+    {
+      "slot_id": "anchor_pathway",
+      "purpose": "Retain a deeply inspectable anchor case for the principal transformation pathway."
+    },
+    {
+      "slot_id": "most_similar_opposite_outcome",
+      "purpose": "Pair a serious challenge with a contextually similar case ending differently."
+    },
+    {
+      "slot_id": "similar_context_replication",
+      "purpose": "Probe whether an anchor mechanism recurs in a related context without treating diffusion as independence."
+    },
+    {
+      "slot_id": "same_polity_temporal_contrast",
+      "purpose": "Compare different episodes within one polity while explicitly modeling historical dependence."
+    },
+    {
+      "slot_id": "alternative_path_transformation",
+      "purpose": "Represent a transformation reached through a meaningfully different mechanism configuration."
+    },
+    {
+      "slot_id": "most_different_same_outcome",
+      "purpose": "Test the scope of a mechanism across substantially different contexts sharing an endpoint class."
+    },
+    {
+      "slot_id": "deviant_non_transformation",
+      "purpose": "Retain a non-transformation that strains the leading restoration explanation."
+    },
+    {
+      "slot_id": "external_intervention",
+      "purpose": "Identify how foreign military or diplomatic intervention changes the challenge sequence."
+    },
+    {
+      "slot_id": "near_miss",
+      "purpose": "Inspect a serious challenge approaching displacement without satisfying the transformation endpoint."
+    },
+    {
+      "slot_id": "construct_boundary",
+      "purpose": "Expose ambiguity in national scope, sovereign authority, challenge intent, or transformation coding."
+    }
+  ],
+  "target_case_count": 10,
+  "finalist_case_count": 20,
+  "target_outcome_distribution": {
+    "revolutionary_transformation": 5,
+    "non_transformation": 5
+  },
+  "comparison_blocks": [
+    "Romania 1989 and Myanmar 1988 remain the stable inspectable anchor contrast.",
+    "France 1789, Russia 1905, and Russia February 1917 form a sequence-sensitive historical contrast, subject to dependence review.",
+    "Iran 1978-1979, the Philippines 1986, and selected 1989-era challenges probe alternative mobilization and coercive-defection configurations.",
+    "No ten-case grand average is permitted; cross-case claims must resolve to declared blocks and then to within-case traces."
+  ],
+  "replacement_rules": [
+    "Replace a case only for failed eligibility, inadequate source opportunity after a documented search, unresolved identity overlap, or inability to fill its declared theoretical role.",
+    "Choose the highest-ranked reserve capable of filling the same theoretical role; do not replace a difficult or inconvenient case merely because another is famous or source-rich.",
+    "Record the failed rule, affected role, replacement candidate, and resulting change to comparison blocks before source development continues.",
+    "A replacement that changes the outcome distribution, unit of analysis, or research purpose requires a new frozen design revision."
+  ],
+  "mandatory_review_rejections": [
+    "Eligibility was inferred from the observed endpoint rather than the frozen challenge and boundary rules.",
+    "The set is justified primarily by fame, canonical status, or current source abundance.",
+    "Theoretical roles merely rename observed outcomes or were invented after inspecting case evidence.",
+    "A subnational, colonial, coup, or policy-protest episode is admitted without resolving its unit-of-analysis implications.",
+    "Pair or block claims treat diffusion, common actors, shared wars, or same-polity history as independent replication.",
+    "The proposal implies prevalence, an average effect, necessity, sufficiency, or representativeness from the purposive set."
+  ],
+  "non_claims": [
+    "The twenty finalists are not a random or representative sample of revolutions or contentious episodes.",
+    "The ten selected cases will not estimate prevalence, an average treatment effect, or a universal theory of revolution.",
+    "A balanced five-five endpoint distribution is a design aid for contrast, not an estimate of population frequencies.",
+    "Case names and reviewed boundary/inclusion rationales remain visible and can reveal endpoints, so this is an eligibility-first decision order rather than genuine outcome blinding; it does not prevent historical-knowledge or fame contamination.",
+    "Discovery-level source references establish custody and research opportunity, not source adequacy or causal evidence.",
+    "Cross-case comparison will not average case-level evidentiary scores."
+  ],
+  "mvp_validation_scope": "For the MVP, prompts and outputs must produce plausible, source-auditable judgments under human review; numerical likelihood calibration is not a release criterion.",
+  "deferred_validation": [
+    "Representative likelihood calibration against synthetic or semi-synthetic known-data-generating cases.",
+    "Entity, date, and hypothesis-label contamination tests.",
+    "Formal set calibration and limited-diversity analysis required for QCA necessity or sufficiency claims."
+  ]
+}

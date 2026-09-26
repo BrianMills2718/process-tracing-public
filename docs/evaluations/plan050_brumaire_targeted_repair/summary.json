@@ -1,0 +1,16 @@
+{
+  "mode": "retained-first-audit",
+  "status": "accepted",
+  "semantic_calls_after_construction": 2,
+  "defect_count": 5,
+  "defect_kinds": [
+    "edge_revision",
+    "edge_revision",
+    "edge_revision",
+    "edge_revision",
+    "omission"
+  ],
+  "protected_stage_count": 7,
+  "resolved_defect_count": 5,
+  "verification_status": "accepted"
+}

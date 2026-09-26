@@ -1,0 +1,16 @@
+{
+  "schema_version": "plan044-ncase-audit-correction/v1",
+  "artifact": "data://revolution_study/v1/comparative_studies/plan044_ten_case_v2/terminal_audit.json",
+  "artifact_sha256": "e4f6a10c6a7fd9617f6af12d4ac4760e7651aee4f526be8ec6d112bf01ec2f6f",
+  "scope": "A transcription correction only; the accepted decision arrays and comparison are unchanged.",
+  "observed_rationale_error": "The original rationale says eleven observations.",
+  "deterministic_coverage": {
+    "blocks": 5,
+    "observations": 10,
+    "claims": 6,
+    "evidence_targets": 5
+  },
+  "corrected_reading": "Every accepted block, observation, claim, and evidence target is retained exactly once. The comparison remains a bounded, source-limited five-block synthesis.",
+  "verified_at": "2026-08-14",
+  "non_claim": "This correction does not alter the original model response, accepted comparison content, or historical interpretation."
+}

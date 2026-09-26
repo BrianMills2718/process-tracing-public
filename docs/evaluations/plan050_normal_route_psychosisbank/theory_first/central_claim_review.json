@@ -1,0 +1,1991 @@
+{
+  "status": "accepted",
+  "claims": [
+    {
+      "claim_id": "stage_s1_c1",
+      "target_id": "stage_s1",
+      "claim_text": "The cited evidence supports privacy, consent, misuse, workload, and jurisdictional barriers.",
+      "source_field": "mechanism_established",
+      "severity": "composite_claim",
+      "supports": [
+        {
+          "basis": "source_evidence",
+          "covers": "privacy, consent",
+          "evidence_ids": [
+            "c01_evi_consent_differentiated_responses"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        },
+        {
+          "basis": "source_evidence",
+          "covers": "misuse",
+          "evidence_ids": [
+            "c01_evi_misuse_not_occurred_but_controls_possible"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        },
+        {
+          "basis": "source_evidence",
+          "covers": "workload",
+          "evidence_ids": [
+            "c01_evi_workload_funding_support"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        },
+        {
+          "basis": "source_evidence",
+          "covers": "jurisdictional barriers",
+          "evidence_ids": [
+            "c01_evi_gdpr_jurisdiction_constraint"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        }
+      ],
+      "reasoning": "Each listed barrier is supported individually, but the claim asserts their conjunction and therefore is composite."
+    },
+    {
+      "claim_id": "stage_s2_c1",
+      "target_id": "stage_s2",
+      "claim_text": "TalkBank states that AdminView was created with funding from a 2023 NIH FAIR grant.",
+      "source_field": "mechanism_established",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "source_evidence",
+          "covers": "TalkBank states that AdminView was created with funding from a 2023 NIH FAIR grant.",
+          "evidence_ids": [
+            "c01_evi_adminview_nih_funding"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        }
+      ],
+      "reasoning": "The claim is directly supported by the accepted TalkBank source evidence."
+    },
+    {
+      "claim_id": "stage_s3_c01",
+      "target_id": "stage_s3",
+      "claim_text": "TalkBank guidance records IRB approval,",
+      "source_field": "mechanism_established",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "source_evidence",
+          "covers": "TalkBank guidance records IRB approval",
+          "evidence_ids": [
+            "c02_evi_irb_consent_required"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        }
+      ],
+      "reasoning": "The guidance directly states that contributions should obtain study IRB approval."
+    },
+    {
+      "claim_id": "stage_s3_c02",
+      "target_id": "stage_s3",
+      "claim_text": " participant consent,",
+      "source_field": "mechanism_established",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "source_evidence",
+          "covers": "participant consent",
+          "evidence_ids": [
+            "c02_evi_irb_consent_required"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        }
+      ],
+      "reasoning": "The guidance directly states that participant informed consent should be obtained for data sharing."
+    },
+    {
+      "claim_id": "stage_s3_c03",
+      "target_id": "stage_s3",
+      "claim_text": " selectable access levels,",
+      "source_field": "mechanism_established",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "source_evidence",
+          "covers": "selectable access levels",
+          "evidence_ids": [
+            "c02_evi_graduated_authorized_access"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        }
+      ],
+      "reasoning": "The guidance states that contributors can select from a series of TalkBank access options."
+    },
+    {
+      "claim_id": "stage_s3_c04",
+      "target_id": "stage_s3",
+      "claim_text": " password protection,",
+      "source_field": "mechanism_established",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "source_evidence",
+          "covers": "password protection",
+          "evidence_ids": [
+            "c02_evi_graduated_authorized_access"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        }
+      ],
+      "reasoning": "The guidance directly describes password-protected access for authorized researchers."
+    },
+    {
+      "claim_id": "stage_s3_c05",
+      "target_id": "stage_s3",
+      "claim_text": " and risk-specific restrictions for clinical, disability, and video data.",
+      "source_field": "mechanism_established",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "source_evidence",
+          "covers": "risk-specific restrictions for clinical, disability, and video data",
+          "evidence_ids": [
+            "c02_evi_risk_specific_restrictions",
+            "c02_evi_video_consent_or_protection"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        }
+      ],
+      "reasoning": "The guidance describes additional restrictions for clinical or communication-disability data and special consent or protection requirements for video."
+    },
+    {
+      "claim_id": "stage_s4_c1",
+      "target_id": "stage_s4",
+      "claim_text": "TalkBank identifies PsychosisBank as requiring controlled access,",
+      "source_field": "mechanism_established",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "source_evidence",
+          "covers": "TalkBank identifies PsychosisBank as requiring controlled access",
+          "evidence_ids": [
+            "c01_evi_psychosisbank_controlled_requirements"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        }
+      ],
+      "reasoning": "The evidence directly states that PsychosisBank requires controlled access."
+    },
+    {
+      "claim_id": "stage_s4_c2",
+      "target_id": "stage_s4",
+      "claim_text": "a special interview,",
+      "source_field": "mechanism_established",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "source_evidence",
+          "covers": "a special interview",
+          "evidence_ids": [
+            "c01_evi_psychosisbank_controlled_requirements"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        }
+      ],
+      "reasoning": "The evidence directly states that PsychosisBank requires a special interview process."
+    },
+    {
+      "claim_id": "stage_s4_c3",
+      "target_id": "stage_s4",
+      "claim_text": "and proof of CITI training.",
+      "source_field": "mechanism_established",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "source_evidence",
+          "covers": "proof of CITI training",
+          "evidence_ids": [
+            "c01_evi_psychosisbank_controlled_requirements"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        }
+      ],
+      "reasoning": "The evidence directly states that PsychosisBank requires proof of CITI training."
+    },
+    {
+      "claim_id": "edge_e1_c1",
+      "target_id": "edge_e1",
+      "claim_text": "The 2022 commentary identifies barriers to psychiatric speech-data sharing,",
+      "source_field": "mechanism_unresolved",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "source_evidence",
+          "covers": "The 2022 commentary identifies barriers to psychiatric speech-data sharing",
+          "evidence_ids": [
+            "c01_evi_consent_differentiated_responses",
+            "c01_evi_workload_funding_support",
+            "c01_evi_misuse_not_occurred_but_controls_possible",
+            "c01_evi_gdpr_jurisdiction_constraint"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        }
+      ],
+      "reasoning": "The cited 2022 commentary directly identifies consent, workload, misuse, and jurisdictional barriers to sharing."
+    },
+    {
+      "claim_id": "edge_e1_c2",
+      "target_id": "edge_e1",
+      "claim_text": "and TalkBank states that AdminView was funded by an NIH FAIR grant in 2023.",
+      "source_field": "mechanism_unresolved",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "source_evidence",
+          "covers": "TalkBank states that AdminView was funded by an NIH FAIR grant in 2023",
+          "evidence_ids": [
+            "c01_evi_adminview_nih_funding"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        }
+      ],
+      "reasoning": "The TalkBank access-level page directly states that AdminView was funded by a 2023 NIH FAIR grant."
+    },
+    {
+      "claim_id": "edge_e2_c1",
+      "target_id": "edge_e2",
+      "claim_text": "TalkBank states that AdminView was created with 2023 NIH FAIR funding,",
+      "source_field": "mechanism_unresolved",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "source_evidence",
+          "covers": "TalkBank states that AdminView was created with 2023 NIH FAIR funding",
+          "evidence_ids": [
+            "c01_evi_adminview_nih_funding"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        }
+      ],
+      "reasoning": "Directly supported by TalkBank's statement identifying the 2023 NIH FAIR grant funding."
+    },
+    {
+      "claim_id": "edge_e2_c2",
+      "target_id": "edge_e2",
+      "claim_text": "and TalkBank guidance records IRB, consent, selectable access, and risk-specific provisions.",
+      "source_field": "mechanism_unresolved",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "source_evidence",
+          "covers": "IRB and consent",
+          "evidence_ids": [
+            "c02_evi_irb_consent_required"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        },
+        {
+          "basis": "source_evidence",
+          "covers": "selectable access",
+          "evidence_ids": [
+            "c02_evi_graduated_authorized_access"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        },
+        {
+          "basis": "source_evidence",
+          "covers": "risk-specific provisions",
+          "evidence_ids": [
+            "c02_evi_risk_specific_restrictions"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        }
+      ],
+      "reasoning": "TalkBank guidance directly records IRB and consent requirements, selectable access options, and additional restrictions for clinical or communication-disability data."
+    },
+    {
+      "claim_id": "edge_e3_c1",
+      "target_id": "edge_e3",
+      "claim_text": "TalkBank guidance records graduated and risk-sensitive access provisions,",
+      "source_field": "mechanism_unresolved",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "source_evidence",
+          "covers": "graduated and risk-sensitive access provisions",
+          "evidence_ids": [
+            "c02_evi_graduated_authorized_access",
+            "c02_evi_risk_specific_restrictions"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        }
+      ],
+      "reasoning": "The guidance describes selectable access levels and additional restrictions for clinical or communication-disability data."
+    },
+    {
+      "claim_id": "edge_e3_c2",
+      "target_id": "edge_e3",
+      "claim_text": "while TalkBank identifies PsychosisBank as requiring controlled access, a special interview, and CITI training proof.",
+      "source_field": "mechanism_unresolved",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "source_evidence",
+          "covers": "PsychosisBank as requiring controlled access, a special interview, and CITI training proof",
+          "evidence_ids": [
+            "c01_evi_psychosisbank_controlled_requirements"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        }
+      ],
+      "reasoning": "TalkBank explicitly lists these three PsychosisBank requirements."
+    },
+    {
+      "claim_id": "edge_relationship_e1_c1",
+      "target_id": "edge_relationship_e1",
+      "claim_text": "The 2022 commentary and the 2023-funded AdminView system are documented in sequence.",
+      "source_field": "mechanism_unresolved",
+      "severity": "composite_claim",
+      "supports": [
+        {
+          "basis": "source_evidence",
+          "covers": "The 2022 commentary",
+          "evidence_ids": [
+            "c01_evi_consent_differentiated_responses"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        },
+        {
+          "basis": "source_evidence",
+          "covers": "the 2023-funded AdminView system",
+          "evidence_ids": [
+            "c01_evi_adminview_nih_funding"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        }
+      ],
+      "reasoning": "The two dated components are separately documented, and their conjunction states a chronological sequence."
+    },
+    {
+      "claim_id": "edge_relationship_e2_c1",
+      "target_id": "edge_relationship_e2",
+      "claim_text": "TalkBank documents an NIH-funded access-control system ",
+      "source_field": "mechanism_unresolved",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "source_evidence",
+          "covers": "TalkBank documents an NIH-funded access-control system",
+          "evidence_ids": [
+            "c01_evi_adminview_nih_funding"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        }
+      ],
+      "reasoning": "TalkBank states that AdminView controls access and was funded by a 2023 NIH FAIR grant."
+    },
+    {
+      "claim_id": "edge_relationship_e2_c2",
+      "target_id": "edge_relationship_e2",
+      "claim_text": "and separate guidance governing consent, access levels, and risk-specific protections.",
+      "source_field": "mechanism_unresolved",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "source_evidence",
+          "covers": "separate guidance governing consent, access levels, and risk-specific protections",
+          "evidence_ids": [
+            "c02_evi_irb_consent_required",
+            "c02_evi_graduated_authorized_access",
+            "c02_evi_risk_specific_restrictions"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        }
+      ],
+      "reasoning": "TalkBank guidance addresses consent, selectable access levels, and additional restrictions for clinical or communication-disability data."
+    },
+    {
+      "claim_id": "edge_relationship_e3_c1",
+      "target_id": "edge_relationship_e3",
+      "claim_text": "TalkBank guidance records graduated and risk-sensitive access provisions,",
+      "source_field": "mechanism_unresolved",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "source_evidence",
+          "covers": "TalkBank guidance records graduated and risk-sensitive access provisions",
+          "evidence_ids": [
+            "c02_evi_graduated_authorized_access",
+            "c02_evi_risk_specific_restrictions"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        }
+      ],
+      "reasoning": "The guidance explicitly describes selectable access options and additional restrictions for clinical or communication-disability data."
+    },
+    {
+      "claim_id": "edge_relationship_e3_c2",
+      "target_id": "edge_relationship_e3",
+      "claim_text": "while TalkBank separately records controlled access requirements for PsychosisBank.",
+      "source_field": "mechanism_unresolved",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "source_evidence",
+          "covers": "TalkBank separately records controlled access requirements for PsychosisBank",
+          "evidence_ids": [
+            "c01_evi_psychosisbank_controlled_requirements"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        }
+      ],
+      "reasoning": "TalkBank explicitly states that PsychosisBank requires controlled access, an interview process, and CITI-training proof."
+    },
+    {
+      "claim_id": "verdict_h1_c1",
+      "target_id": "verdict_h1",
+      "claim_text": "Comparative support remains at the declared prior of 0.25.",
+      "source_field": "verdict_reasoning",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "pipeline_artifact",
+          "covers": "Comparative support remains at the declared prior of 0.25.",
+          "evidence_ids": [],
+          "artifact_refs": [
+            "bayesian"
+          ],
+          "artifact_locators": [
+            {
+              "artifact_ref": "bayesian",
+              "json_pointer": "/posteriors/0/prior"
+            },
+            {
+              "artifact_ref": "bayesian",
+              "json_pointer": "/posteriors/0/final_posterior"
+            }
+          ]
+        }
+      ],
+      "reasoning": "The h1 prior and final posterior are both 0.25."
+    },
+    {
+      "claim_id": "verdict_h1_c2",
+      "target_id": "verdict_h1",
+      "claim_text": "All supplied likelihood ratios equal 1.0,",
+      "source_field": "verdict_reasoning",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "pipeline_artifact",
+          "covers": "All supplied likelihood ratios equal 1.0,",
+          "evidence_ids": [],
+          "artifact_refs": [
+            "bayesian"
+          ],
+          "artifact_locators": [
+            {
+              "artifact_ref": "bayesian",
+              "json_pointer": "/posteriors/0/updates"
+            },
+            {
+              "artifact_ref": "bayesian",
+              "json_pointer": "/posteriors/1/updates"
+            },
+            {
+              "artifact_ref": "bayesian",
+              "json_pointer": "/posteriors/2/updates"
+            },
+            {
+              "artifact_ref": "bayesian",
+              "json_pointer": "/posteriors/3/updates"
+            }
+          ]
+        }
+      ],
+      "reasoning": "Every listed Bayesian update has a likelihood_ratio of 1.0."
+    },
+    {
+      "claim_id": "verdict_h1_c3",
+      "target_id": "verdict_h1",
+      "claim_text": "and the positive-evidence matrix contains no realized favorable discriminator against h2 or h3.",
+      "source_field": "verdict_reasoning",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "pipeline_artifact",
+          "covers": "and the positive-evidence matrix contains no realized favorable discriminator against h2 or h3.",
+          "evidence_ids": [],
+          "artifact_refs": [
+            "diagnostic_matrix",
+            "discriminator_audit_resolution"
+          ],
+          "artifact_locators": [
+            {
+              "artifact_ref": "diagnostic_matrix",
+              "json_pointer": "/rival_pair_diagnostics/0/discriminators"
+            },
+            {
+              "artifact_ref": "diagnostic_matrix",
+              "json_pointer": "/rival_pair_diagnostics/1/discriminators"
+            },
+            {
+              "artifact_ref": "discriminator_audit_resolution",
+              "json_pointer": "/attempts/0/audit/accepted_count"
+            }
+          ]
+        }
+      ],
+      "reasoning": "The h1-h2 and h1-h3 discriminator lists are empty, and the audit accepted zero discriminators."
+    },
+    {
+      "claim_id": "verdict_h2_c1",
+      "target_id": "verdict_h2",
+      "claim_text": "Comparative support remains at the declared prior of 0.25.",
+      "source_field": "verdict_reasoning",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "pipeline_artifact",
+          "covers": "Comparative support remains at the declared prior of 0.25.",
+          "evidence_ids": [],
+          "artifact_refs": [
+            "bayesian"
+          ],
+          "artifact_locators": [
+            {
+              "artifact_ref": "bayesian",
+              "json_pointer": "/posteriors/1/final_posterior"
+            }
+          ]
+        }
+      ],
+      "reasoning": "The h2 posterior is 0.25, equal to its declared prior of 0.25."
+    },
+    {
+      "claim_id": "verdict_h2_c2",
+      "target_id": "verdict_h2",
+      "claim_text": "All supplied likelihood ratios equal 1.0,",
+      "source_field": "verdict_reasoning",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "pipeline_artifact",
+          "covers": "All supplied likelihood ratios equal 1.0,",
+          "evidence_ids": [],
+          "artifact_refs": [
+            "testing",
+            "bayesian"
+          ],
+          "artifact_locators": [
+            {
+              "artifact_ref": "testing",
+              "json_pointer": "/evidence_likelihoods"
+            },
+            {
+              "artifact_ref": "bayesian",
+              "json_pointer": "/likelihood_lineage"
+            }
+          ]
+        }
+      ],
+      "reasoning": "The supplied testing likelihoods and Bayesian likelihood lineage report ratios of 1.0 throughout."
+    },
+    {
+      "claim_id": "verdict_h2_c3",
+      "target_id": "verdict_h2",
+      "claim_text": " and the positive-evidence matrix contains no realized favorable discriminator against h1 or h3.",
+      "source_field": "verdict_reasoning",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "pipeline_artifact",
+          "covers": " and the positive-evidence matrix contains no realized favorable discriminator against h1 or h3.",
+          "evidence_ids": [],
+          "artifact_refs": [
+            "diagnostic_matrix"
+          ],
+          "artifact_locators": [
+            {
+              "artifact_ref": "diagnostic_matrix",
+              "json_pointer": "/rival_pair_diagnostics"
+            }
+          ]
+        }
+      ],
+      "reasoning": "The rival-pair diagnostic matrix lists empty discriminator sets for comparisons involving h1 and h3."
+    },
+    {
+      "claim_id": "verdict_h3_c1",
+      "target_id": "verdict_h3",
+      "claim_text": "Comparative support remains at the declared prior of 0.25.",
+      "source_field": "verdict_reasoning",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "pipeline_artifact",
+          "covers": "Comparative support remains at the declared prior of 0.25.",
+          "evidence_ids": [],
+          "artifact_refs": [
+            "bayesian"
+          ],
+          "artifact_locators": [
+            {
+              "artifact_ref": "bayesian",
+              "json_pointer": "/posteriors/2/prior"
+            },
+            {
+              "artifact_ref": "bayesian",
+              "json_pointer": "/posteriors/2/final_posterior"
+            }
+          ]
+        }
+      ],
+      "reasoning": "The h3 prior and final posterior are both 0.25."
+    },
+    {
+      "claim_id": "verdict_h3_c2",
+      "target_id": "verdict_h3",
+      "claim_text": "All supplied likelihood ratios equal 1.0,",
+      "source_field": "verdict_reasoning",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "pipeline_artifact",
+          "covers": "All supplied likelihood ratios equal 1.0,",
+          "evidence_ids": [],
+          "artifact_refs": [
+            "testing",
+            "bayesian"
+          ],
+          "artifact_locators": [
+            {
+              "artifact_ref": "testing",
+              "json_pointer": "/evidence_likelihoods"
+            },
+            {
+              "artifact_ref": "bayesian",
+              "json_pointer": "/likelihood_lineage"
+            }
+          ]
+        }
+      ],
+      "reasoning": "The supplied testing likelihoods and Bayesian likelihood lineage report ratios of 1.0 throughout."
+    },
+    {
+      "claim_id": "verdict_h3_c3",
+      "target_id": "verdict_h3",
+      "claim_text": " and the positive-evidence matrix contains no realized favorable discriminator against h1 or h2.",
+      "source_field": "verdict_reasoning",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "pipeline_artifact",
+          "covers": " and the positive-evidence matrix contains no realized favorable discriminator against h1 or h2.",
+          "evidence_ids": [],
+          "artifact_refs": [
+            "diagnostic_matrix"
+          ],
+          "artifact_locators": [
+            {
+              "artifact_ref": "diagnostic_matrix",
+              "json_pointer": "/rival_pair_diagnostics"
+            }
+          ]
+        }
+      ],
+      "reasoning": "All rival-pair discriminator lists are empty and the matrix reports no discriminators."
+    },
+    {
+      "claim_id": "comparative-01",
+      "target_id": "comparative",
+      "claim_text": "The observed sequence is: a 2022 commentary identified barriers;",
+      "source_field": "comparative_analysis",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "source_evidence",
+          "covers": "a 2022 commentary identified barriers",
+          "evidence_ids": [
+            "c01_evi_consent_differentiated_responses",
+            "c01_evi_workload_funding_support",
+            "c01_evi_misuse_not_occurred_but_controls_possible",
+            "c01_evi_gdpr_jurisdiction_constraint"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        }
+      ],
+      "reasoning": "The cited 2022 commentary directly identifies consent, workload, misuse, and jurisdictional barriers."
+    },
+    {
+      "claim_id": "comparative-02",
+      "target_id": "comparative",
+      "claim_text": "a 2023 NIH FAIR grant funded AdminView;",
+      "source_field": "comparative_analysis",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "source_evidence",
+          "covers": "a 2023 NIH FAIR grant funded AdminView",
+          "evidence_ids": [
+            "c01_evi_adminview_nih_funding"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        }
+      ],
+      "reasoning": "The accepted evidence directly states that AdminView was created with 2023 NIH FAIR grant funding."
+    },
+    {
+      "claim_id": "comparative-03",
+      "target_id": "comparative",
+      "claim_text": "TalkBank documented consent, selectable access, and risk-specific controls;",
+      "source_field": "comparative_analysis",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "source_evidence",
+          "covers": "consent",
+          "evidence_ids": [
+            "c02_evi_irb_consent_required"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        },
+        {
+          "basis": "source_evidence",
+          "covers": "selectable access",
+          "evidence_ids": [
+            "c02_evi_graduated_authorized_access"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        },
+        {
+          "basis": "source_evidence",
+          "covers": "risk-specific controls",
+          "evidence_ids": [
+            "c02_evi_risk_specific_restrictions"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        }
+      ],
+      "reasoning": "The three stated TalkBank policy features are directly documented by the cited guidance."
+    },
+    {
+      "claim_id": "comparative-04",
+      "target_id": "comparative",
+      "claim_text": "and PsychosisBank was identified as requiring controlled access, an interview, and CITI training.",
+      "source_field": "comparative_analysis",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "source_evidence",
+          "covers": "PsychosisBank was identified as requiring controlled access, an interview, and CITI training",
+          "evidence_ids": [
+            "c01_evi_psychosisbank_controlled_requirements"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        }
+      ],
+      "reasoning": "The access-level page directly states all three PsychosisBank requirements."
+    },
+    {
+      "claim_id": "comparative-05",
+      "target_id": "comparative",
+      "claim_text": "The positive-evidence diagnostic matrix records no realized discriminator for any rival pair.",
+      "source_field": "comparative_analysis",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "pipeline_artifact",
+          "covers": "no realized discriminator for any rival pair",
+          "evidence_ids": [],
+          "artifact_refs": [
+            "diagnostic_matrix"
+          ],
+          "artifact_locators": [
+            {
+              "artifact_ref": "diagnostic_matrix",
+              "json_pointer": "/rival_pair_diagnostics"
+            }
+          ]
+        }
+      ],
+      "reasoning": "The diagnostic matrix lists empty discriminator arrays for all three rival pairs."
+    },
+    {
+      "claim_id": "comparative-06",
+      "target_id": "comparative",
+      "claim_text": "No accepted source-silence comparison is supplied.",
+      "source_field": "comparative_analysis",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "pipeline_artifact",
+          "covers": "No accepted source-silence comparison is supplied",
+          "evidence_ids": [],
+          "artifact_refs": [
+            "absence"
+          ],
+          "artifact_locators": [
+            {
+              "artifact_ref": "absence",
+              "json_pointer": "/source_silence_likelihoods"
+            }
+          ]
+        }
+      ],
+      "reasoning": "The absence artifact contains no source-silence likelihood comparisons and no resolved source-silence audit."
+    },
+    {
+      "claim_id": "comparative-07",
+      "target_id": "comparative",
+      "claim_text": "The Bayesian ranking lists h1, h2, h3, and H0_residual in that order,",
+      "source_field": "comparative_analysis",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "pipeline_artifact",
+          "covers": "The Bayesian ranking lists h1, h2, h3, and H0_residual in that order",
+          "evidence_ids": [],
+          "artifact_refs": [
+            "bayesian"
+          ],
+          "artifact_locators": [
+            {
+              "artifact_ref": "bayesian",
+              "json_pointer": "/ranking"
+            }
+          ]
+        }
+      ],
+      "reasoning": "The Bayesian artifact gives exactly that ranking array."
+    },
+    {
+      "claim_id": "comparative-08",
+      "target_id": "comparative",
+      "claim_text": "but all have comparative support of 0.25,",
+      "source_field": "comparative_analysis",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "pipeline_artifact",
+          "covers": "all have comparative support of 0.25",
+          "evidence_ids": [],
+          "artifact_refs": [
+            "bayesian"
+          ],
+          "artifact_locators": [
+            {
+              "artifact_ref": "bayesian",
+              "json_pointer": "/policy_sensitivity/scenarios/0/comparative_support"
+            }
+          ]
+        }
+      ],
+      "reasoning": "The primary policy-sensitivity scenario assigns 0.25 comparative support to all four listed hypotheses."
+    },
+    {
+      "claim_id": "comparative-09",
+      "target_id": "comparative",
+      "claim_text": "so the ordering is a tie in support rather than a substantive lead.",
+      "source_field": "comparative_analysis",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "pipeline_artifact",
+          "covers": "so the ordering is a tie in support rather than a substantive lead.",
+          "evidence_ids": [],
+          "artifact_refs": [
+            "bayesian"
+          ],
+          "artifact_locators": [
+            {
+              "artifact_ref": "bayesian",
+              "json_pointer": "/ranking"
+            },
+            {
+              "artifact_ref": "bayesian",
+              "json_pointer": "/policy_sensitivity/scenarios/0/comparative_support"
+            }
+          ]
+        }
+      ],
+      "reasoning": "The Bayesian artifact lists the ordering and assigns identical comparative support of 0.25 to all hypotheses, entailing a tie rather than a substantive lead."
+    },
+    {
+      "claim_id": "narrative_1_claim_01",
+      "target_id": "narrative_1",
+      "claim_text": "The corpus observes the stages of barrier identification, access-control infrastructure funding, graduated governance documentation, and PsychosisBank controlled access.",
+      "source_field": "analytical_narrative",
+      "severity": "composite_claim",
+      "supports": [
+        {
+          "basis": "source_evidence",
+          "covers": "barrier identification",
+          "evidence_ids": [
+            "c01_evi_consent_differentiated_responses",
+            "c01_evi_workload_funding_support",
+            "c01_evi_misuse_not_occurred_but_controls_possible",
+            "c01_evi_gdpr_jurisdiction_constraint"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        },
+        {
+          "basis": "source_evidence",
+          "covers": "access-control infrastructure funding",
+          "evidence_ids": [
+            "c01_evi_adminview_nih_funding"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        },
+        {
+          "basis": "source_evidence",
+          "covers": "graduated governance documentation",
+          "evidence_ids": [
+            "c02_evi_irb_consent_required",
+            "c02_evi_graduated_authorized_access",
+            "c02_evi_risk_specific_restrictions",
+            "c02_evi_video_consent_or_protection"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        },
+        {
+          "basis": "source_evidence",
+          "covers": "PsychosisBank controlled access",
+          "evidence_ids": [
+            "c01_evi_psychosisbank_controlled_requirements"
+          ],
+          "artifact_refs": [],
+          "artifact_locators": []
+        }
+      ],
+      "reasoning": "Each stated stage is directly recorded in the cited source evidence and corresponds to an observed mechanism-trace stage."
+    },
+    {
+      "claim_id": "narrative_1_claim_02",
+      "target_id": "narrative_1",
+      "claim_text": "It establishes no supported causal production link:",
+      "source_field": "analytical_narrative",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "pipeline_artifact",
+          "covers": "no supported causal production link",
+          "evidence_ids": [],
+          "artifact_refs": [
+            "mechanism_trace"
+          ],
+          "artifact_locators": [
+            {
+              "artifact_ref": "mechanism_trace",
+              "json_pointer": "/established_summary"
+            }
+          ]
+        }
+      ],
+      "reasoning": "The mechanism trace explicitly states that the documented stages do not establish causal transitions."
+    },
+    {
+      "claim_id": "narrative_1_claim_03",
+      "target_id": "narrative_1",
+      "claim_text": " edges e1, e2, and e3 are all unresolved.",
+      "source_field": "analytical_narrative",
+      "severity": "composite_claim",
+      "supports": [
+        {
+          "basis": "pipeline_artifact",
+          "covers": "edges e1, e2, and e3 are all unresolved",
+          "evidence_ids": [],
+          "artifact_refs": [
+            "mechanism_trace"
+          ],
+          "artifact_locators": [
+            {
+              "artifact_ref": "mechanism_trace",
+              "json_pointer": "/edges/0/status"
+            },
+            {
+              "artifact_ref": "mechanism_trace",
+              "json_pointer": "/edges/1/status"
+            },
+            {
+              "artifact_ref": "mechanism_trace",
+              "json_pointer": "/edges/2/status"
+            }
+          ]
+        }
+      ],
+      "reasoning": "All three listed edge records have status unresolved_link."
+    },
+    {
+      "claim_id": "narrative_1_claim_04",
+      "target_id": "narrative_1",
+      "claim_text": "Their meanings therefore remain unresolved rather than contested causal links, with licensed tests concerning grant records, implementation and policy histories, contemporaneous project records, consent materials, or interviews.",
+      "source_field": "analytical_narrative",
+      "severity": "composite_claim",
+      "supports": [
+        {
+          "basis": "pipeline_artifact",
+          "covers": "Their meanings therefore remain unresolved rather than contested causal links",
+          "evidence_ids": [],
+          "artifact_refs": [
+            "mechanism_trace"
+          ],
+          "artifact_locators": [
+            {
+              "artifact_ref": "mechanism_trace",
+              "json_pointer": "/unresolved_summary"
+            }
+          ]
+        },
+        {
+          "basis": "pipeline_artifact",
+          "covers": "licensed tests concerning grant records, implementation and policy histories, contemporaneous project records, consent materials, or interviews",
+          "evidence_ids": [],
+          "artifact_refs": [
+            "mechanism_trace",
+            "absence"
+          ],
+          "artifact_locators": [
+            {
+              "artifact_ref": "mechanism_trace",
+              "json_pointer": "/edges/0/missing_test"
+            },
+            {
+              "artifact_ref": "mechanism_trace",
+              "json_pointer": "/edges/1/missing_test"
+            },
+            {
+              "artifact_ref": "mechanism_trace",
+              "json_pointer": "/edges/2/missing_test"
+            },
+            {
+              "artifact_ref": "absence",
+              "json_pointer": "/evaluations/0/expected_source_location"
+            },
+            {
+              "artifact_ref": "absence",
+              "json_pointer": "/evaluations/1/expected_source_location"
+            },
+            {
+              "artifact_ref": "absence",
+              "json_pointer": "/evaluations/2/expected_source_location"
+            }
+          ]
+        }
+      ],
+      "reasoning": "The unresolved-summary and edge test fields identify unresolved causal meanings and the listed categories of further records."
+    },
+    {
+      "claim_id": "narrative_1_claim_05",
+      "target_id": "narrative_1",
+      "claim_text": "The Bayesian computation leaves h1, h2, h3, and H0_residual at 0.25;",
+      "source_field": "analytical_narrative",
+      "severity": "composite_claim",
+      "supports": [
+        {
+          "basis": "pipeline_artifact",
+          "covers": "h1, h2, h3, and H0_residual at 0.25",
+          "evidence_ids": [],
+          "artifact_refs": [
+            "bayesian"
+          ],
+          "artifact_locators": [
+            {
+              "artifact_ref": "bayesian",
+              "json_pointer": "/posteriors/0/final_posterior"
+            },
+            {
+              "artifact_ref": "bayesian",
+              "json_pointer": "/posteriors/1/final_posterior"
+            },
+            {
+              "artifact_ref": "bayesian",
+              "json_pointer": "/posteriors/2/final_posterior"
+            },
+            {
+              "artifact_ref": "bayesian",
+              "json_pointer": "/posteriors/3/final_posterior"
+            }
+          ]
+        }
+      ],
+      "reasoning": "The four final posterior values are each exactly 0.25."
+    },
+    {
+      "claim_id": "narrative_1_claim_06",
+      "target_id": "narrative_1",
+      "claim_text": " the supplied local-likelihood sensitivity output also gives each a range of 0.25 to 0.25.",
+      "source_field": "analytical_narrative",
+      "severity": "composite_claim",
+      "supports": [
+        {
+          "basis": "pipeline_artifact",
+          "covers": "each a range of 0.25 to 0.25",
+          "evidence_ids": [],
+          "artifact_refs": [
+            "bayesian"
+          ],
+          "artifact_locators": [
+            {
+              "artifact_ref": "bayesian",
+              "json_pointer": "/sensitivity/0/posterior_low"
+            },
+            {
+              "artifact_ref": "bayesian",
+              "json_pointer": "/sensitivity/0/posterior_high"
+            },
+            {
+              "artifact_ref": "bayesian",
+              "json_pointer": "/sensitivity/1/posterior_low"
+            },
+            {
+              "artifact_ref": "bayesian",
+              "json_pointer": "/sensitivity/1/posterior_high"
+            },
+            {
+              "artifact_ref": "bayesian",
+              "json_pointer": "/sensitivity/2/posterior_low"
+            },
+            {
+              "artifact_ref": "bayesian",
+              "json_pointer": "/sensitivity/2/posterior_high"
+            },
+            {
+              "artifact_ref": "bayesian",
+              "json_pointer": "/sensitivity/3/posterior_low"
+            },
+            {
+              "artifact_ref": "bayesian",
+              "json_pointer": "/sensitivity/3/posterior_high"
+            }
+          ]
+        }
+      ],
+      "reasoning": "The sensitivity record gives low and high values of 0.25 for all four hypotheses."
+    },
+    {
+      "claim_id": "narrative_1_claim_07",
+      "target_id": "narrative_1",
+      "claim_text": "Prior sensitivity is unavailable because no prior-perturbation result was supplied.",
+      "source_field": "analytical_narrative",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "pipeline_artifact",
+          "covers": "Prior sensitivity is unavailable because no prior-perturbation result was supplied",
+          "evidence_ids": [],
+          "artifact_refs": [
+            "bayesian"
+          ],
+          "artifact_locators": [
+            {
+              "artifact_ref": "bayesian",
+              "json_pointer": "/prior_sensitivity"
+            }
+          ]
+        }
+      ],
+      "reasoning": "The permitted Bayesian artifact records prior_sensitivity as null."
+    },
+    {
+      "claim_id": "narrative_1_claim_08",
+      "target_id": "narrative_1",
+      "claim_text": "The absence findings are typed as not extractable:",
+      "source_field": "analytical_narrative",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "pipeline_artifact",
+          "covers": "absence findings are typed as not extractable",
+          "evidence_ids": [],
+          "artifact_refs": [
+            "absence"
+          ],
+          "artifact_locators": [
+            {
+              "artifact_ref": "absence",
+              "json_pointer": "/evaluations/0/would_be_extractable"
+            },
+            {
+              "artifact_ref": "absence",
+              "json_pointer": "/evaluations/1/would_be_extractable"
+            },
+            {
+              "artifact_ref": "absence",
+              "json_pointer": "/evaluations/2/would_be_extractable"
+            }
+          ]
+        }
+      ],
+      "reasoning": "All three absence evaluations set would_be_extractable to false."
+    },
+    {
+      "claim_id": "narrative_1_claim_09",
+      "target_id": "narrative_1",
+      "claim_text": " they identify missing records needed to test h1's deliberation sequence, h2's rule-change sequence, and h3's earlier routine,",
+      "source_field": "analytical_narrative",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "pipeline_artifact",
+          "covers": " they identify missing records needed to test h1's deliberation sequence, h2's rule-change sequence, and h3's earlier routine,",
+          "evidence_ids": [],
+          "artifact_refs": [
+            "absence"
+          ],
+          "artifact_locators": [
+            {
+              "artifact_ref": "absence",
+              "json_pointer": "/evaluations/0/missing_evidence"
+            },
+            {
+              "artifact_ref": "absence",
+              "json_pointer": "/evaluations/1/missing_evidence"
+            },
+            {
+              "artifact_ref": "absence",
+              "json_pointer": "/evaluations/2/missing_evidence"
+            }
+          ]
+        }
+      ],
+      "reasoning": "The absence evaluations explicitly identify unavailable records needed to test the three corresponding mechanisms."
+    },
+    {
+      "claim_id": "narrative_1_claim_10",
+      "target_id": "narrative_1",
+      "claim_text": " but they do not establish whether those missing records would affect the hypotheses.",
+      "source_field": "analytical_narrative",
+      "severity": "grounded",
+      "supports": [
+        {
+          "basis": "pipeline_artifact",
+          "covers": " but they do not establish whether those missing records would affect the hypotheses.",
+          "evidence_ids": [],
+          "artifact_refs": [
+            "absence"
+          ],
+          "artifact_locators": [
+            {
+              "artifact_ref": "absence",
+              "json_pointer": "/evaluations/0/reasoning"
+            },
+            {
+              "artifact_ref": "absence",
+              "json_pointer": "/evaluations/1/reasoning"
+            },
+            {
+              "artifact_ref": "absence",
+              "json_pointer": "/evaluations/2/reasoning"
+            }
+          ]
+        }
+      ],
+      "reasoning": "The absence analyses state that the missing records prevent establishing the relevant mechanisms or rule changes, rather than determining the hypotheses."
+    }
+  ],
+  "overall_assessment": "The evidence supports each named barrier separately, but the claim combines them into one conjunctive proposition. Accepted target judgment carried from the hash-bound prior review. Accepted target judgment carried from the hash-bound prior review. Accepted target judgment carried from the hash-bound prior review. Accepted target judgment carried from the hash-bound prior review. Accepted target judgment carried from the hash-bound prior review. Accepted target judgment carried from the hash-bound prior review. Accepted target judgment carried from the hash-bound prior review. Accepted target judgment carried from the hash-bound prior review. Accepted target judgment carried from the hash-bound prior review. Accepted target judgment carried from the hash-bound prior review. Accepted target judgment carried from the hash-bound prior review. Accepted target judgment carried from the hash-bound prior review. Accepted target judgment carried from the hash-bound prior review. All inventory claims are supported by the supplied evidence or permitted artifacts; conjunctions are marked composite where appropriate, with no substantive overstatement. Both inventory claims are directly supported by the supplied absence analyses and their stated limitations.",
+  "manifest": {
+    "contract_version": "v6",
+    "inventory_prompt_sha256": "aa2d3c7dde71a949539015ae8183c0b5ae33f93aef81fe6413870bdc13bc6b6a",
+    "review_prompt_sha256": "2b45bedee4758886f4c499e6c5fd1ce72b88c7c20604be567fe39faba84f1e0b",
+    "targets": [
+      {
+        "target_id": "stage_s1",
+        "source_field": "mechanism_established",
+        "target_text_sha256": "33328e0d64e3ae460ecbc63654809b7f262e22b1e2d4efc4f7017ce05eec843b",
+        "inventory_input_sha256": "20ce0c903457079c1f17843dd036144b809e2d43f58572b8377d1fb257f30bca",
+        "review_input_sha256": "75442109172fbd5a6f2e51e89588328c779a429f58285cc7fd7d46d84cafb0a1",
+        "inventory": {
+          "claims": [
+            {
+              "claim_id": "stage_s1_c1",
+              "target_id": "stage_s1",
+              "claim_text": "The cited evidence supports privacy, consent, misuse, workload, and jurisdictional barriers.",
+              "source_field": "mechanism_established",
+              "target_start": 0,
+              "target_end": 92,
+              "covered_text": "The cited evidence supports privacy, consent, misuse, workload, and jurisdictional barriers."
+            }
+          ]
+        },
+        "judgment_origin": "fresh",
+        "dependency_sha256": "aa526d33f391413912f67577dcd99a9225ee615f10c64ca74ae3d558a7496b20",
+        "source_review_sha256": null,
+        "source_review_input_sha256": null
+      },
+      {
+        "target_id": "stage_s2",
+        "source_field": "mechanism_established",
+        "target_text_sha256": "1521f4ef707f14d6ebd947673ba68b394ce972e51a7dc3ebe0cbd1af5628bd2b",
+        "inventory_input_sha256": "b31ff08f74f9195dca04cbe59ada764cba37911172d9c13300133ee92eb26cb7",
+        "review_input_sha256": "fbbef46bb0c7ecb4f95f19c923b36a475b3f736bb07923561f821241f77532cf",
+        "inventory": {
+          "claims": [
+            {
+              "claim_id": "stage_s2_c1",
+              "target_id": "stage_s2",
+              "claim_text": "TalkBank states that AdminView was created with funding from a 2023 NIH FAIR grant.",
+              "source_field": "mechanism_established",
+              "target_start": 0,
+              "target_end": 83,
+              "covered_text": "TalkBank states that AdminView was created with funding from a 2023 NIH FAIR grant."
+            }
+          ]
+        },
+        "judgment_origin": "carried_forward",
+        "dependency_sha256": "60e7bf86cc60ff0128e9ff866a5d66888bdb5be8fad75980b5fcbc0f050ef9f5",
+        "source_review_sha256": "65b79158a9ca3e261ecb2bb3845129bc2ace22fa1f80160c111ac40036bee243",
+        "source_review_input_sha256": "fbbef46bb0c7ecb4f95f19c923b36a475b3f736bb07923561f821241f77532cf"
+      },
+      {
+        "target_id": "stage_s3",
+        "source_field": "mechanism_established",
+        "target_text_sha256": "8e72a591ae0061beeabbd1972f205d7e9cc6eac6385f551cc24577e81a17e901",
+        "inventory_input_sha256": "22b26e5f69552729d7c0549e5869ce528515e702a1c3b95c2d84721d7577e36c",
+        "review_input_sha256": "e8dba33136abac96b81e5ee7dadfc2afab3269bcb3fe9c980b27db79ae736f5b",
+        "inventory": {
+          "claims": [
+            {
+              "claim_id": "stage_s3_c01",
+              "target_id": "stage_s3",
+              "claim_text": "TalkBank guidance records IRB approval,",
+              "source_field": "mechanism_established",
+              "target_start": 0,
+              "target_end": 39,
+              "covered_text": "TalkBank guidance records IRB approval,"
+            },
+            {
+              "claim_id": "stage_s3_c02",
+              "target_id": "stage_s3",
+              "claim_text": " participant consent,",
+              "source_field": "mechanism_established",
+              "target_start": 39,
+              "target_end": 60,
+              "covered_text": " participant consent,"
+            },
+            {
+              "claim_id": "stage_s3_c03",
+              "target_id": "stage_s3",
+              "claim_text": " selectable access levels,",
+              "source_field": "mechanism_established",
+              "target_start": 60,
+              "target_end": 86,
+              "covered_text": " selectable access levels,"
+            },
+            {
+              "claim_id": "stage_s3_c04",
+              "target_id": "stage_s3",
+              "claim_text": " password protection,",
+              "source_field": "mechanism_established",
+              "target_start": 86,
+              "target_end": 107,
+              "covered_text": " password protection,"
+            },
+            {
+              "claim_id": "stage_s3_c05",
+              "target_id": "stage_s3",
+              "claim_text": " and risk-specific restrictions for clinical, disability, and video data.",
+              "source_field": "mechanism_established",
+              "target_start": 107,
+              "target_end": 180,
+              "covered_text": " and risk-specific restrictions for clinical, disability, and video data."
+            }
+          ]
+        },
+        "judgment_origin": "carried_forward",
+        "dependency_sha256": "cdad6b06e7b02fe723d8e02e9c81b5441c1852376b09bcfd2955b676341fde48",
+        "source_review_sha256": "65b79158a9ca3e261ecb2bb3845129bc2ace22fa1f80160c111ac40036bee243",
+        "source_review_input_sha256": "e8dba33136abac96b81e5ee7dadfc2afab3269bcb3fe9c980b27db79ae736f5b"
+      },
+      {
+        "target_id": "stage_s4",
+        "source_field": "mechanism_established",
+        "target_text_sha256": "477717b506765d6f6344182f8244f544b0aeaed89d0f0c120fb226266c94d03c",
+        "inventory_input_sha256": "38e956930037168d5a0f82dd1b2c28b58120447bf36ef2518674b0b88aa8459c",
+        "review_input_sha256": "5497edf3db13d72bf4839fc17f9589c630f47fff3393f92a43e327f90cba3f9f",
+        "inventory": {
+          "claims": [
+            {
+              "claim_id": "stage_s4_c1",
+              "target_id": "stage_s4",
+              "claim_text": "TalkBank identifies PsychosisBank as requiring controlled access,",
+              "source_field": "mechanism_established",
+              "target_start": 0,
+              "target_end": 65,
+              "covered_text": "TalkBank identifies PsychosisBank as requiring controlled access,"
+            },
+            {
+              "claim_id": "stage_s4_c2",
+              "target_id": "stage_s4",
+              "claim_text": "a special interview,",
+              "source_field": "mechanism_established",
+              "target_start": 66,
+              "target_end": 86,
+              "covered_text": "a special interview,"
+            },
+            {
+              "claim_id": "stage_s4_c3",
+              "target_id": "stage_s4",
+              "claim_text": "and proof of CITI training.",
+              "source_field": "mechanism_established",
+              "target_start": 87,
+              "target_end": 114,
+              "covered_text": "and proof of CITI training."
+            }
+          ]
+        },
+        "judgment_origin": "carried_forward",
+        "dependency_sha256": "c71ffb04467e1cec34ed1521f057a4ada20af5b94188d1c059877b4460d29fe5",
+        "source_review_sha256": "65b79158a9ca3e261ecb2bb3845129bc2ace22fa1f80160c111ac40036bee243",
+        "source_review_input_sha256": "5497edf3db13d72bf4839fc17f9589c630f47fff3393f92a43e327f90cba3f9f"
+      },
+      {
+        "target_id": "edge_e1",
+        "source_field": "mechanism_unresolved",
+        "target_text_sha256": "6078a32e6ee91eefa5acdd5f82af036d206401823741d0b74c226a315ac1de2b",
+        "inventory_input_sha256": "e8c24e0e3caaaca4db107892c178e63a866a8322224bdfb6d4396c578ce05b68",
+        "review_input_sha256": "747d5d16f59e8636505532dde98b54828439c3679ab9a73459bedc522ddcdbee",
+        "inventory": {
+          "claims": [
+            {
+              "claim_id": "edge_e1_c1",
+              "target_id": "edge_e1",
+              "claim_text": "The 2022 commentary identifies barriers to psychiatric speech-data sharing,",
+              "source_field": "mechanism_unresolved",
+              "target_start": 0,
+              "target_end": 75,
+              "covered_text": "The 2022 commentary identifies barriers to psychiatric speech-data sharing,"
+            },
+            {
+              "claim_id": "edge_e1_c2",
+              "target_id": "edge_e1",
+              "claim_text": "and TalkBank states that AdminView was funded by an NIH FAIR grant in 2023.",
+              "source_field": "mechanism_unresolved",
+              "target_start": 76,
+              "target_end": 151,
+              "covered_text": "and TalkBank states that AdminView was funded by an NIH FAIR grant in 2023."
+            }
+          ]
+        },
+        "judgment_origin": "carried_forward",
+        "dependency_sha256": "e180cd9fc4be51308bb363831e3449cd2d7bf6012ab5d42153c016f8801410b1",
+        "source_review_sha256": "65b79158a9ca3e261ecb2bb3845129bc2ace22fa1f80160c111ac40036bee243",
+        "source_review_input_sha256": "747d5d16f59e8636505532dde98b54828439c3679ab9a73459bedc522ddcdbee"
+      },
+      {
+        "target_id": "edge_e2",
+        "source_field": "mechanism_unresolved",
+        "target_text_sha256": "e448ff2f631d412c3ecb371b23bb1c28eaac8a638ec7153f1d469abd7957bce7",
+        "inventory_input_sha256": "bb4e4b67a181096474f2374f97702b3ab84270684556da11c634796e0af33461",
+        "review_input_sha256": "1028bb3c99f4d360429cad67796695f5c7e18f57bf77b51d5a991828bf8a4ea8",
+        "inventory": {
+          "claims": [
+            {
+              "claim_id": "edge_e2_c1",
+              "target_id": "edge_e2",
+              "claim_text": "TalkBank states that AdminView was created with 2023 NIH FAIR funding,",
+              "source_field": "mechanism_unresolved",
+              "target_start": 0,
+              "target_end": 70,
+              "covered_text": "TalkBank states that AdminView was created with 2023 NIH FAIR funding,"
+            },
+            {
+              "claim_id": "edge_e2_c2",
+              "target_id": "edge_e2",
+              "claim_text": "and TalkBank guidance records IRB, consent, selectable access, and risk-specific provisions.",
+              "source_field": "mechanism_unresolved",
+              "target_start": 71,
+              "target_end": 163,
+              "covered_text": "and TalkBank guidance records IRB, consent, selectable access, and risk-specific provisions."
+            }
+          ]
+        },
+        "judgment_origin": "carried_forward",
+        "dependency_sha256": "1f8b7907c214652252e0ef540673351ce6b50c07811a51609b0efee0002b6d57",
+        "source_review_sha256": "65b79158a9ca3e261ecb2bb3845129bc2ace22fa1f80160c111ac40036bee243",
+        "source_review_input_sha256": "1028bb3c99f4d360429cad67796695f5c7e18f57bf77b51d5a991828bf8a4ea8"
+      },
+      {
+        "target_id": "edge_e3",
+        "source_field": "mechanism_unresolved",
+        "target_text_sha256": "9bd6c9f2122e6119f1d48172ffe988d1d029080adf9e49061190ad3b1675854f",
+        "inventory_input_sha256": "0052758784e8f03274e0475a2f85fc5cb4f7e5ca0aa6f1ecaf2f42e4a06aac98",
+        "review_input_sha256": "9277b4796a987ce37146b3ced5e8e8867ccdbb5403dada4e09252536a7275ce4",
+        "inventory": {
+          "claims": [
+            {
+              "claim_id": "edge_e3_c1",
+              "target_id": "edge_e3",
+              "claim_text": "TalkBank guidance records graduated and risk-sensitive access provisions,",
+              "source_field": "mechanism_unresolved",
+              "target_start": 0,
+              "target_end": 73,
+              "covered_text": "TalkBank guidance records graduated and risk-sensitive access provisions,"
+            },
+            {
+              "claim_id": "edge_e3_c2",
+              "target_id": "edge_e3",
+              "claim_text": "while TalkBank identifies PsychosisBank as requiring controlled access, a special interview, and CITI training proof.",
+              "source_field": "mechanism_unresolved",
+              "target_start": 74,
+              "target_end": 191,
+              "covered_text": "while TalkBank identifies PsychosisBank as requiring controlled access, a special interview, and CITI training proof."
+            }
+          ]
+        },
+        "judgment_origin": "carried_forward",
+        "dependency_sha256": "803c6a8117b291601811cea142859105c7f252e2d62920da3318e16ba187aedc",
+        "source_review_sha256": "65b79158a9ca3e261ecb2bb3845129bc2ace22fa1f80160c111ac40036bee243",
+        "source_review_input_sha256": "9277b4796a987ce37146b3ced5e8e8867ccdbb5403dada4e09252536a7275ce4"
+      },
+      {
+        "target_id": "edge_relationship_e1",
+        "source_field": "mechanism_unresolved",
+        "target_text_sha256": "914ae7748ceab094893e6111653f99e6a60051ab4e66c598c4d91aa6418d5772",
+        "inventory_input_sha256": "782c7f36c831af47f912427fc8c16ebf0c040b795d269967ef56b1ef80bff354",
+        "review_input_sha256": "3074e6c9f8db9a1ff3e25e67ec9878255c110c242ddd1081074a4c15cb6c3b9d",
+        "inventory": {
+          "claims": [
+            {
+              "claim_id": "edge_relationship_e1_c1",
+              "target_id": "edge_relationship_e1",
+              "claim_text": "The 2022 commentary and the 2023-funded AdminView system are documented in sequence.",
+              "source_field": "mechanism_unresolved",
+              "target_start": 0,
+              "target_end": 84,
+              "covered_text": "The 2022 commentary and the 2023-funded AdminView system are documented in sequence."
+            }
+          ]
+        },
+        "judgment_origin": "carried_forward",
+        "dependency_sha256": "d648fe8c5de3248167b56f22f3a78fe4e39f5c63eff40ade36c1b9e85ad6e67c",
+        "source_review_sha256": "65b79158a9ca3e261ecb2bb3845129bc2ace22fa1f80160c111ac40036bee243",
+        "source_review_input_sha256": "3074e6c9f8db9a1ff3e25e67ec9878255c110c242ddd1081074a4c15cb6c3b9d"
+      },
+      {
+        "target_id": "edge_relationship_e2",
+        "source_field": "mechanism_unresolved",
+        "target_text_sha256": "be45e86e20a3f46d751651775a0a4b26b19243b6e7fe55d0b1abaf0cede707c9",
+        "inventory_input_sha256": "601b964c6e94133c998e2d1d03fe45c97814e2d20ef3b0889194864e8329adb5",
+        "review_input_sha256": "d6ddb2d7a4518af8644bf210709aad2abbeb7097e8e1bdef4d073d5288d91463",
+        "inventory": {
+          "claims": [
+            {
+              "claim_id": "edge_relationship_e2_c1",
+              "target_id": "edge_relationship_e2",
+              "claim_text": "TalkBank documents an NIH-funded access-control system ",
+              "source_field": "mechanism_unresolved",
+              "target_start": 0,
+              "target_end": 55,
+              "covered_text": "TalkBank documents an NIH-funded access-control system "
+            },
+            {
+              "claim_id": "edge_relationship_e2_c2",
+              "target_id": "edge_relationship_e2",
+              "claim_text": "and separate guidance governing consent, access levels, and risk-specific protections.",
+              "source_field": "mechanism_unresolved",
+              "target_start": 55,
+              "target_end": 141,
+              "covered_text": "and separate guidance governing consent, access levels, and risk-specific protections."
+            }
+          ]
+        },
+        "judgment_origin": "carried_forward",
+        "dependency_sha256": "9c2e79adf84fe13fe682ab964fe7d927139ae0740fd9b0335e8cba47bd6e1bb2",
+        "source_review_sha256": "65b79158a9ca3e261ecb2bb3845129bc2ace22fa1f80160c111ac40036bee243",
+        "source_review_input_sha256": "d6ddb2d7a4518af8644bf210709aad2abbeb7097e8e1bdef4d073d5288d91463"
+      },
+      {
+        "target_id": "edge_relationship_e3",
+        "source_field": "mechanism_unresolved",
+        "target_text_sha256": "84894da73a6f1efdcfe9bf81c95839be87b45e4e57d00bec0d60ad631c9277ee",
+        "inventory_input_sha256": "39dfaf4ba15db434cf56870f0b6f4ee82cfcb84f77ea802cdf2a7133fc228e13",
+        "review_input_sha256": "c7a977f8ddfe27e7fcc4cbd94654c2709eb0ac59c3137c04c87a01433f6e20b6",
+        "inventory": {
+          "claims": [
+            {
+              "claim_id": "edge_relationship_e3_c1",
+              "target_id": "edge_relationship_e3",
+              "claim_text": "TalkBank guidance records graduated and risk-sensitive access provisions,",
+              "source_field": "mechanism_unresolved",
+              "target_start": 0,
+              "target_end": 73,
+              "covered_text": "TalkBank guidance records graduated and risk-sensitive access provisions,"
+            },
+            {
+              "claim_id": "edge_relationship_e3_c2",
+              "target_id": "edge_relationship_e3",
+              "claim_text": "while TalkBank separately records controlled access requirements for PsychosisBank.",
+              "source_field": "mechanism_unresolved",
+              "target_start": 74,
+              "target_end": 157,
+              "covered_text": "while TalkBank separately records controlled access requirements for PsychosisBank."
+            }
+          ]
+        },
+        "judgment_origin": "carried_forward",
+        "dependency_sha256": "c3ae9685ae1d6d83ff6b4b182c68b45ec88aafe9bde7cef12151db09f456e053",
+        "source_review_sha256": "65b79158a9ca3e261ecb2bb3845129bc2ace22fa1f80160c111ac40036bee243",
+        "source_review_input_sha256": "c7a977f8ddfe27e7fcc4cbd94654c2709eb0ac59c3137c04c87a01433f6e20b6"
+      },
+      {
+        "target_id": "verdict_h1",
+        "source_field": "verdict_reasoning",
+        "target_text_sha256": "fb02d692c143d4f5b630226fa3cd88713bb4b1c647706019f51a9d18db10b9c3",
+        "inventory_input_sha256": "bba9c7da41adc0d6af8eea6c60e644f3647b9513877032467a2aaa658b6bb940",
+        "review_input_sha256": "cc029ef91a72bedf7d64849a8beadafb2a34a1ac45c55ab99267ebf1b742598f",
+        "inventory": {
+          "claims": [
+            {
+              "claim_id": "verdict_h1_c1",
+              "target_id": "verdict_h1",
+              "claim_text": "Comparative support remains at the declared prior of 0.25.",
+              "source_field": "verdict_reasoning",
+              "target_start": 0,
+              "target_end": 58,
+              "covered_text": "Comparative support remains at the declared prior of 0.25."
+            },
+            {
+              "claim_id": "verdict_h1_c2",
+              "target_id": "verdict_h1",
+              "claim_text": "All supplied likelihood ratios equal 1.0,",
+              "source_field": "verdict_reasoning",
+              "target_start": 59,
+              "target_end": 100,
+              "covered_text": "All supplied likelihood ratios equal 1.0,"
+            },
+            {
+              "claim_id": "verdict_h1_c3",
+              "target_id": "verdict_h1",
+              "claim_text": "and the positive-evidence matrix contains no realized favorable discriminator against h2 or h3.",
+              "source_field": "verdict_reasoning",
+              "target_start": 101,
+              "target_end": 196,
+              "covered_text": "and the positive-evidence matrix contains no realized favorable discriminator against h2 or h3."
+            }
+          ]
+        },
+        "judgment_origin": "carried_forward",
+        "dependency_sha256": "00d618649c9c64e078149eb728646db1bd44646e52c70771ff22228b97027e71",
+        "source_review_sha256": "65b79158a9ca3e261ecb2bb3845129bc2ace22fa1f80160c111ac40036bee243",
+        "source_review_input_sha256": "d2257c6291a6370d1eca0ca740b0417530f9abd50fc0e83c016a613db1217192"
+      },
+      {
+        "target_id": "verdict_h2",
+        "source_field": "verdict_reasoning",
+        "target_text_sha256": "aa71bcacca237a3aef42ffdacc3aec9820dedc2aacf34a9e04317a530530381c",
+        "inventory_input_sha256": "2bcd94737cc5b1898729b91e41f638d2e69fbc8a6ec8b57d98755b4f87154545",
+        "review_input_sha256": "acc1192c98331aec4f5623de3d611d3b796500a105071cf8536eea0c5080cec8",
+        "inventory": {
+          "claims": [
+            {
+              "claim_id": "verdict_h2_c1",
+              "target_id": "verdict_h2",
+              "claim_text": "Comparative support remains at the declared prior of 0.25.",
+              "source_field": "verdict_reasoning",
+              "target_start": 0,
+              "target_end": 58,
+              "covered_text": "Comparative support remains at the declared prior of 0.25."
+            },
+            {
+              "claim_id": "verdict_h2_c2",
+              "target_id": "verdict_h2",
+              "claim_text": "All supplied likelihood ratios equal 1.0,",
+              "source_field": "verdict_reasoning",
+              "target_start": 59,
+              "target_end": 100,
+              "covered_text": "All supplied likelihood ratios equal 1.0,"
+            },
+            {
+              "claim_id": "verdict_h2_c3",
+              "target_id": "verdict_h2",
+              "claim_text": " and the positive-evidence matrix contains no realized favorable discriminator against h1 or h3.",
+              "source_field": "verdict_reasoning",
+              "target_start": 100,
+              "target_end": 196,
+              "covered_text": " and the positive-evidence matrix contains no realized favorable discriminator against h1 or h3."
+            }
+          ]
+        },
+        "judgment_origin": "carried_forward",
+        "dependency_sha256": "23ed82bf86964bbad961d572bf2b5fcaf9e7539a84cfd3d8b133ec28f7526987",
+        "source_review_sha256": "65b79158a9ca3e261ecb2bb3845129bc2ace22fa1f80160c111ac40036bee243",
+        "source_review_input_sha256": "1207efd421026b77eac254c09172935dccc5194e368ea9080a9d9b5b0f10beb8"
+      },
+      {
+        "target_id": "verdict_h3",
+        "source_field": "verdict_reasoning",
+        "target_text_sha256": "0a04ac876010dce0a184a03173d623e46798077963b55f15d4b93e09f63191f9",
+        "inventory_input_sha256": "e0216c881fb425492e74b0a024a0613ebb982cda5584bae34fc8f4f55edbe36f",
+        "review_input_sha256": "2a6dcfd346a90949240df575b53f6bd4eb82b195d777e4e41ff32360bd139a16",
+        "inventory": {
+          "claims": [
+            {
+              "claim_id": "verdict_h3_c1",
+              "target_id": "verdict_h3",
+              "claim_text": "Comparative support remains at the declared prior of 0.25.",
+              "source_field": "verdict_reasoning",
+              "target_start": 0,
+              "target_end": 58,
+              "covered_text": "Comparative support remains at the declared prior of 0.25."
+            },
+            {
+              "claim_id": "verdict_h3_c2",
+              "target_id": "verdict_h3",
+              "claim_text": "All supplied likelihood ratios equal 1.0,",
+              "source_field": "verdict_reasoning",
+              "target_start": 59,
+              "target_end": 100,
+              "covered_text": "All supplied likelihood ratios equal 1.0,"
+            },
+            {
+              "claim_id": "verdict_h3_c3",
+              "target_id": "verdict_h3",
+              "claim_text": " and the positive-evidence matrix contains no realized favorable discriminator against h1 or h2.",
+              "source_field": "verdict_reasoning",
+              "target_start": 100,
+              "target_end": 196,
+              "covered_text": " and the positive-evidence matrix contains no realized favorable discriminator against h1 or h2."
+            }
+          ]
+        },
+        "judgment_origin": "carried_forward",
+        "dependency_sha256": "df178cefe7c3b2c2fed2852a378248df7a489f58fc0be796a761d3f481d3ffd0",
+        "source_review_sha256": "65b79158a9ca3e261ecb2bb3845129bc2ace22fa1f80160c111ac40036bee243",
+        "source_review_input_sha256": "0a7d7083ff5f2c9d768d8a8a7e73bc8f5999b022310f3372aeafbb4dcbe885c4"
+      },
+      {
+        "target_id": "comparative",
+        "source_field": "comparative_analysis",
+        "target_text_sha256": "83d07b874936b91daa8083e1950fb7eee01f1361ea6b1bd7de3a9921f7c1714d",
+        "inventory_input_sha256": "f671ab188c3553eeaec360944aa44bc4c52d35f2a6919ee0e107ff5ca3663db1",
+        "review_input_sha256": "9ca28b2467b5cefb14ac48f63579d0cfc6ba6ff0e3bba2eeb542273a43d43aa1",
+        "inventory": {
+          "claims": [
+            {
+              "claim_id": "comparative-01",
+              "target_id": "comparative",
+              "claim_text": "The observed sequence is: a 2022 commentary identified barriers;",
+              "source_field": "comparative_analysis",
+              "target_start": 0,
+              "target_end": 64,
+              "covered_text": "The observed sequence is: a 2022 commentary identified barriers;"
+            },
+            {
+              "claim_id": "comparative-02",
+              "target_id": "comparative",
+              "claim_text": "a 2023 NIH FAIR grant funded AdminView;",
+              "source_field": "comparative_analysis",
+              "target_start": 65,
+              "target_end": 104,
+              "covered_text": "a 2023 NIH FAIR grant funded AdminView;"
+            },
+            {
+              "claim_id": "comparative-03",
+              "target_id": "comparative",
+              "claim_text": "TalkBank documented consent, selectable access, and risk-specific controls;",
+              "source_field": "comparative_analysis",
+              "target_start": 105,
+              "target_end": 180,
+              "covered_text": "TalkBank documented consent, selectable access, and risk-specific controls;"
+            },
+            {
+              "claim_id": "comparative-04",
+              "target_id": "comparative",
+              "claim_text": "and PsychosisBank was identified as requiring controlled access, an interview, and CITI training.",
+              "source_field": "comparative_analysis",
+              "target_start": 181,
+              "target_end": 278,
+              "covered_text": "and PsychosisBank was identified as requiring controlled access, an interview, and CITI training."
+            },
+            {
+              "claim_id": "comparative-05",
+              "target_id": "comparative",
+              "claim_text": "The positive-evidence diagnostic matrix records no realized discriminator for any rival pair.",
+              "source_field": "comparative_analysis",
+              "target_start": 279,
+              "target_end": 372,
+              "covered_text": "The positive-evidence diagnostic matrix records no realized discriminator for any rival pair."
+            },
+            {
+              "claim_id": "comparative-06",
+              "target_id": "comparative",
+              "claim_text": "No accepted source-silence comparison is supplied.",
+              "source_field": "comparative_analysis",
+              "target_start": 373,
+              "target_end": 423,
+              "covered_text": "No accepted source-silence comparison is supplied."
+            },
+            {
+              "claim_id": "comparative-07",
+              "target_id": "comparative",
+              "claim_text": "The Bayesian ranking lists h1, h2, h3, and H0_residual in that order,",
+              "source_field": "comparative_analysis",
+              "target_start": 424,
+              "target_end": 493,
+              "covered_text": "The Bayesian ranking lists h1, h2, h3, and H0_residual in that order,"
+            },
+            {
+              "claim_id": "comparative-08",
+              "target_id": "comparative",
+              "claim_text": "but all have comparative support of 0.25,",
+              "source_field": "comparative_analysis",
+              "target_start": 494,
+              "target_end": 535,
+              "covered_text": "but all have comparative support of 0.25,"
+            },
+            {
+              "claim_id": "comparative-09",
+              "target_id": "comparative",
+              "claim_text": "so the ordering is a tie in support rather than a substantive lead.",
+              "source_field": "comparative_analysis",
+              "target_start": 536,
+              "target_end": 603,
+              "covered_text": "so the ordering is a tie in support rather than a substantive lead."
+            }
+          ]
+        },
+        "judgment_origin": "carried_forward",
+        "dependency_sha256": "a64a0b568de26e369884560acb9166d837f5e3ad0c6768a9df8d05772d9b10e3",
+        "source_review_sha256": "65b79158a9ca3e261ecb2bb3845129bc2ace22fa1f80160c111ac40036bee243",
+        "source_review_input_sha256": "e4b5c69dec91ad6a74bf653507c046ca37722c6ef126e3acace15c8e8666500f"
+      },
+      {
+        "target_id": "narrative_1",
+        "source_field": "analytical_narrative",
+        "target_text_sha256": "74bea4d2065f0ee6a90821eaa8831adb270f12e551dfcd4fd1c37c32f5cfac87",
+        "inventory_input_sha256": "47788946687d6c48f3587e2b1a79573d374e8d1112ea41fc2ad7f3452ac19cb9",
+        "review_input_sha256": "cae9ea063ad1335f649a833423bb41eed029464f3004d77e9ba5110ef919dc27",
+        "inventory": {
+          "claims": [
+            {
+              "claim_id": "narrative_1_claim_01",
+              "target_id": "narrative_1",
+              "claim_text": "The corpus observes the stages of barrier identification, access-control infrastructure funding, graduated governance documentation, and PsychosisBank controlled access.",
+              "source_field": "analytical_narrative",
+              "target_start": 0,
+              "target_end": 169,
+              "covered_text": "The corpus observes the stages of barrier identification, access-control infrastructure funding, graduated governance documentation, and PsychosisBank controlled access."
+            },
+            {
+              "claim_id": "narrative_1_claim_02",
+              "target_id": "narrative_1",
+              "claim_text": "It establishes no supported causal production link:",
+              "source_field": "analytical_narrative",
+              "target_start": 170,
+              "target_end": 221,
+              "covered_text": "It establishes no supported causal production link:"
+            },
+            {
+              "claim_id": "narrative_1_claim_03",
+              "target_id": "narrative_1",
+              "claim_text": " edges e1, e2, and e3 are all unresolved.",
+              "source_field": "analytical_narrative",
+              "target_start": 221,
+              "target_end": 262,
+              "covered_text": " edges e1, e2, and e3 are all unresolved."
+            },
+            {
+              "claim_id": "narrative_1_claim_04",
+              "target_id": "narrative_1",
+              "claim_text": "Their meanings therefore remain unresolved rather than contested causal links, with licensed tests concerning grant records, implementation and policy histories, contemporaneous project records, consent materials, or interviews.",
+              "source_field": "analytical_narrative",
+              "target_start": 263,
+              "target_end": 491,
+              "covered_text": "Their meanings therefore remain unresolved rather than contested causal links, with licensed tests concerning grant records, implementation and policy histories, contemporaneous project records, consent materials, or interviews."
+            },
+            {
+              "claim_id": "narrative_1_claim_05",
+              "target_id": "narrative_1",
+              "claim_text": "The Bayesian computation leaves h1, h2, h3, and H0_residual at 0.25;",
+              "source_field": "analytical_narrative",
+              "target_start": 492,
+              "target_end": 560,
+              "covered_text": "The Bayesian computation leaves h1, h2, h3, and H0_residual at 0.25;"
+            },
+            {
+              "claim_id": "narrative_1_claim_06",
+              "target_id": "narrative_1",
+              "claim_text": " the supplied local-likelihood sensitivity output also gives each a range of 0.25 to 0.25.",
+              "source_field": "analytical_narrative",
+              "target_start": 560,
+              "target_end": 650,
+              "covered_text": " the supplied local-likelihood sensitivity output also gives each a range of 0.25 to 0.25."
+            },
+            {
+              "claim_id": "narrative_1_claim_07",
+              "target_id": "narrative_1",
+              "claim_text": "Prior sensitivity is unavailable because no prior-perturbation result was supplied.",
+              "source_field": "analytical_narrative",
+              "target_start": 651,
+              "target_end": 734,
+              "covered_text": "Prior sensitivity is unavailable because no prior-perturbation result was supplied."
+            },
+            {
+              "claim_id": "narrative_1_claim_08",
+              "target_id": "narrative_1",
+              "claim_text": "The absence findings are typed as not extractable:",
+              "source_field": "analytical_narrative",
+              "target_start": 735,
+              "target_end": 785,
+              "covered_text": "The absence findings are typed as not extractable:"
+            },
+            {
+              "claim_id": "narrative_1_claim_09",
+              "target_id": "narrative_1",
+              "claim_text": " they identify missing records needed to test h1's deliberation sequence, h2's rule-change sequence, and h3's earlier routine,",
+              "source_field": "analytical_narrative",
+              "target_start": 785,
+              "target_end": 911,
+              "covered_text": " they identify missing records needed to test h1's deliberation sequence, h2's rule-change sequence, and h3's earlier routine,"
+            },
+            {
+              "claim_id": "narrative_1_claim_10",
+              "target_id": "narrative_1",
+              "claim_text": " but they do not establish whether those missing records would affect the hypotheses.",
+              "source_field": "analytical_narrative",
+              "target_start": 911,
+              "target_end": 996,
+              "covered_text": " but they do not establish whether those missing records would affect the hypotheses."
+            }
+          ]
+        },
+        "judgment_origin": "fresh",
+        "dependency_sha256": "61f2bd353e29f3d5ddce632adc7565443313e5fe5226b853e3ab93fd63546932",
+        "source_review_sha256": null,
+        "source_review_input_sha256": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "units": [
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "plan033-non-admission-audit",
+      "initiative_id": "process-tracing-source-silence-calibration",
+      "goal_id": "distinguish-valid-restraint-from-missed-source-silence-candidates",
+      "design_revision": "plan033-preregistered-v1",
+      "spec_revision": "plan033-non-admission-audit@1",
+      "title": "Audit Plan 032 qualitative non-admissions independently",
+      "class": "research",
+      "objective": "Determine whether each of Plan 032's 11 qualitative non-admissions reflects valid restraint, a missed numerical candidate, a borderline boundary, or an invalid finding.",
+      "profile": "standard",
+      "execution_class": "independently_executable",
+      "claimability": "ready_for_execution",
+      "authorization_mode": "registry_claim",
+      "scope": {
+        "included": [
+          "Frozen Plan 032 non-admission reconstruction and custody validation",
+          "Independent blinded review and adjudication",
+          "Retained positive, restraint, and corruption controls",
+          "Deterministic readout and independent decision sign-off"
+        ],
+        "excluded": [
+          "Mutation of Plan 032 artifacts or results",
+          "Producer prompt revision",
+          "New archival case acquisition",
+          "Population accuracy or historical-truth claims"
+        ]
+      },
+      "inputs": [
+        {
+          "kind": "evaluation_result",
+          "id": "plan032-archival-v10",
+          "revision": "readout:e36f52cc6898bc00c7aca2aa0cdb49a62797c48c1615e83b63640a74c45a23e9"
+        },
+        {
+          "kind": "design",
+          "id": "plan033-preregistration",
+          "revision": "1"
+        }
+      ],
+      "outputs": [
+        "Typed audit runner and focused tests",
+        "Immutable per-unit reviewer and adjudicator artifacts",
+        "Deterministic decision readout with exact hashes",
+        "Independent eval-decision sign-off"
+      ],
+      "dependencies": [],
+      "conflict_surfaces": [
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "docs/plans/33_independent-source-silence-non-admission-audit.md",
+          "access": "write"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "scripts/run_source_silence_non_admission_audit.py",
+          "access": "write"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "tests/test_run_source_silence_non_admission_audit.py",
+          "access": "write"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/prompts/source_silence_non_admission_audit.yaml",
+          "access": "write"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "pt/schemas.py",
+          "access": "write"
+        },
+        {
+          "kind": "data",
+          "target": "process_tracing/calibrations/source_silence/plan033_non_admission_audit_v1",
+          "access": "exclusive"
+        }
+      ],
+      "acceptance": [
+        {
+          "id": "plan033-ac-custody",
+          "criterion": "The runner reconstructs exactly all 11 frozen Plan 032 units and rejects any result, source, packet, evidence, or membership drift before dispatch.",
+          "evidence_required": ["focused_test_output", "immutable_manifest"],
+          "negative_control": "A deliberately mutated source or hash fails before any LLM call."
+        },
+        {
+          "id": "plan033-ac-independence",
+          "criterion": "First-pass reviewers are blinded to producer extractability and prior diagnosis, and every proposed missed candidate or disagreement receives independent adjudication.",
+          "evidence_required": ["rendered_prompt_hashes", "per_unit_judgments", "adjudication_readout"]
+        },
+        {
+          "id": "plan033-ac-controls",
+          "criterion": "The retained Plan 028 positive and Plan 029 restraint controls receive their expected dispositions.",
+          "evidence_required": ["control_readout"],
+          "negative_control": "Indiscriminate promotion of the Brumaire restraint control invalidates the run."
+        },
+        {
+          "id": "plan033-ac-authentic",
+          "criterion": "One authentic Luna Medium run covers all 11 units through the shared client under the aggregate cap with complete trace custody.",
+          "evidence_required": ["observed_run", "trace_summary", "artifact_hashes"]
+        },
+        {
+          "id": "plan033-ac-decision",
+          "criterion": "The deterministic decision follows final per-unit adjudications and receives a fresh independent eval-decision sign-off.",
+          "evidence_required": ["reproduced_readout", "independent_signoff"]
+        }
+      ],
+      "readiness": {
+        "status": "ready",
+        "required_approval_types": [],
+        "approvals": [],
+        "failed_guards": []
+      },
+      "claim_policy": {
+        "eligibility_rule": "One active registry claimant may implement and execute the preregistered Plan 33 audit without changing frozen Plan 032 inputs.",
+        "lease_policy": "renewable",
+        "lease_duration_minutes": 720,
+        "max_active_per_claimant": 1
+      },
+      "status": "ready",
+      "record_version": 1,
+      "created_at": "2026-08-06T00:00:00Z",
+      "updated_at": "2026-08-06T00:00:00Z"
+    }
+  ]
+}

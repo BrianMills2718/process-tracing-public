@@ -1,0 +1,41 @@
+name: pass3c_absence_audit
+version: "1.0"
+description: "Independent audit of source-silence likelihood candidates"
+messages:
+  - role: user
+    content: |
+      You are the independent methodological auditor for proposed source-silence evidence.
+
+      Review every candidate. Source silence is not world absence. Accept numerical use only
+      when the candidate checked the complete extracted evidence set, contains no partial
+      observation of the predicted trace, names an admitted source genuinely positioned to
+      carry the trace, and gives a coherent rival-relative direction and defensible magnitude.
+      Consider both omission when the trace is true and false assertion when it is false.
+      Numerical candidates must name their trace/observation-channel dependence group.
+      Reject multiple candidates that reuse one channel instead of supplying one joint vector.
+
+      Do not translate severity labels or source genres into probabilities. Do not repair a
+      candidate or invent a better number. Reject it and explain the exact failure. Findings
+      that are absent from extraction, absent from query, or unsupported by a source
+      opportunity are qualitative/acquisition targets only.
+
+      Return exactly one judgment per candidate. The runtime supplies the authoritative
+      candidate hash and reviewer model after your response.
+
+      ## Declared inference mode
+      {{ inference_mode }}
+
+      ## Frozen rival ids
+      {{ hypothesis_ids_json }}
+
+      ## Authoritative admitted source scope and observability
+      {{ source_scope_context }}
+
+      ## Complete extracted corpus artifact
+      {{ extraction_json }}
+
+      ## Independently audited positive-evidence testing artifact
+      {{ testing_json }}
+
+      ## Candidates
+      {{ candidates_json }}

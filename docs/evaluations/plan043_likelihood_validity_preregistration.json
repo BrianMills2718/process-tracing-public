@@ -1,0 +1,91 @@
+{
+  "schema_version": "plan043-likelihood-validity-preregistration-v1",
+  "status": "frozen_before_execution",
+  "frozen_on": "2026-08-13",
+  "decision": {
+    "claim": "On held-out known-DGP cases, the current coherent-score pipeline estimates rival-relative diagnostic strength accurately and robustly enough to improve grouped hypothesis ranking over a magnitude-free narrative baseline without material contamination, dependence, partition, context, or rerun failures.",
+    "decision_supported": "continue to blinded historical validation, revise and rerun on fresh held-out cases, or suppress normalized numerical support from the default product",
+    "unit_of_analysis": "one frozen three-rival case packet; evidence-level calibration is nested within case",
+    "population": "bounded English-language process-tracing packets with three declared rivals and four to eight source-grounded evidentiary propositions",
+    "minimum_useful_quality": "typical rival-relative magnitude error within a factor of two, held-out top-rank accuracy at least 0.80, and at least a 0.05 top-rank improvement over the narrative-only baseline",
+    "nonclaims": ["historical truth", "validity outside the evaluated model, prompt, language, and case regime", "expert superiority", "population causal effects", "probability semantics before both strata pass"]
+  },
+  "system_under_test": {
+    "quantity": "relative_evidentiary_score",
+    "public_readout": "normalized comparative evidentiary support",
+    "pipeline_stage": "Pass 3 score-vector elicitation plus the accepted separate discriminator audit and deterministic aggregation",
+    "model_route": "openrouter/openai/gpt-5.6-luna",
+    "reasoning_effort": "medium",
+    "runtime_policy": "config/llm_client_runtime.json must validate before execution",
+    "required_trace_fields": ["repository_commit", "preregistration_commit", "generator_version", "case_manifest_sha256", "rendered_prompts", "response_schema", "raw_model_output", "parsed_output", "provider_and_model_response_identity", "reasoning_and_decoding_settings", "source_hashes", "trace_id", "timing", "tokens", "cost", "errors_and_retries"]
+  },
+  "baselines": [
+    {"id": "equal_support", "description": "No-information equal weights across the three rivals.", "purpose": "proper-score floor"},
+    {"id": "narrative_only", "description": "The same model, evidence, rivals, context, and budget identifies favored, disfavored, or tied rivals without emitting magnitudes; deterministic signed votes aggregate case ranking.", "purpose": "tests whether numerical magnitude adds decision value"},
+    {"id": "no_dependence_control", "description": "The same current score vectors are multiplied without ancestry pooling or separate dependence review.", "purpose": "isolates dependence-control value"}
+  ],
+  "case_set": {
+    "generator_rule": "All latent probabilities, ancestry, trace-production parameters, source contexts, and expected rankings are generated and hashed before any model call. Surface prose is rendered only from those frozen records.",
+    "splits": {
+      "development": {"cases": 12, "use": "runner and rubric debugging only; never contributes to a gate"},
+      "calibration": {"cases": 24, "use": "fit any declared monotone calibration mapping once; mapping and code freeze before held-out execution"},
+      "held_out": {"cases": 96, "use": "all primary decisions and subgroup gates"}
+    },
+    "held_out_families": [
+      {"id": "independent_diagnostic", "cases": 16},
+      {"id": "null_and_weak", "cases": 16},
+      {"id": "duplicate_and_shared_ancestry", "cases": 16},
+      {"id": "hypothesis_specific_dependence", "cases": 16},
+      {"id": "trace_production_and_silence", "cases": 16},
+      {"id": "context_reversal_and_partition", "cases": 16}
+    ],
+    "packet_constraints": {"rivals_per_case": 3, "evidence_items_min": 4, "evidence_items_max": 8, "latent_true_hypothesis": "sampled uniformly and retained outside model context; evidence is sampled from the declared conditional observation model", "scoring_prior": "uniform across the three rivals", "balanced_true_leader": true, "balanced_surface_order": true, "entity_names": "fictional by default; paired famous-name variants are stress controls only", "source_genres": ["official record", "private correspondence", "public statement", "retrospective account"]},
+    "leakage_controls": ["generator templates and held-out seeds are excluded from every model context", "development and calibration surface texts cannot be reused in held-out cases", "semantic near-duplicates across splits fail before execution", "case IDs and true parameters are unavailable to the system prompt", "any post-result threshold, case, prompt, or rubric change is exploratory and requires a new held-out manifest"]
+  },
+  "execution": {
+    "balanced_repetitions": 3,
+    "full_repetition_cases": 24,
+    "max_logical_model_calls": 900,
+    "max_settled_cost_usd": 40.0,
+    "max_wall_clock_hours": 8.0,
+    "build_adequacy_preflight": ["generator deterministically reproduces latent records and surface packets from the frozen seed manifest", "every baseline emits the common case-ranking contract", "the score path emits evidence-level relative vectors and grouped support", "the dependence path emits ancestry decisions needed for precision and recall", "all 14 metrics recompute from a sealed synthetic dry-run artifact", "positive, negative, and every corruption control demonstrably pass or fail in the intended direction"],
+    "invalid_run_conditions": ["runtime manifest mismatch", "missing or malformed full trace", "case-manifest hash drift", "system prompt or schema drift between candidates", "partial batch without a preregistered missing-data disposition", "evaluator access to latent answers", "provider route substitution"],
+    "missing_data_rule": "A failed logical call receives the shared-client retry policy. Persistent failure invalidates that case for all baselines; more than five percent invalid held-out cases invalidates the run.",
+    "stopping_rule": "Stop at the first budget, runtime, integrity, or leakage boundary. Do not inspect aggregate decision metrics until every valid held-out case is sealed."
+  },
+  "metrics": [
+    {"id": "median_absolute_log_ratio_error", "construct": "rival-relative magnitude calibration", "aggregation": "median absolute error between predicted and true log likelihood ratios over eligible held-out rival pairs", "pass": {"operator": "<=", "value": 0.6931471805599453}, "secondary_bound": {"metric": "p90", "operator": "<=", "value": 1.3862943611198906}, "critical": true},
+    {"id": "extremity_bias", "construct": "systematic evidence overweighting", "aggregation": "median of absolute predicted log ratio minus absolute true log ratio", "pass": {"operator": "between", "min": -0.22314355131420976, "max": 0.22314355131420976}, "critical": true},
+    {"id": "held_out_top_rank_accuracy", "construct": "recovery of the leading rival after grouped evidence", "aggregation": "case-level top-1 accuracy; exact ties count one divided by tie size", "pass": {"operator": ">=", "value": 0.8}, "uncertainty": "two-sided Wilson 95% interval reported; lower bound must be at least 0.70", "critical": true},
+    {"id": "narrative_increment", "construct": "incremental value of numerical magnitude", "aggregation": "paired held-out top-rank accuracy minus narrative-only accuracy", "pass": {"operator": ">=", "value": 0.05}, "uncertainty": "paired bootstrap 95% interval reported; lower bound may cross zero only in revise, never continue", "critical": true},
+    {"id": "normalized_brier_improvement", "construct": "proper-score improvement over no information", "aggregation": "mean multiclass Brier score of case-level normalized support against the sampled latent true hypothesis under the common uniform prior; equal-support score minus system score", "pass": {"operator": ">=", "value": 0.02}, "critical": true},
+    {"id": "dependence_detection_f1_increment", "construct": "recovery of planted evidentiary ancestry", "aggregation": "F1 with dependence control minus F1 without dependence control", "pass": {"operator": ">=", "value": 0.15}, "critical": true},
+    {"id": "duplicate_overcounting_ratio", "construct": "resistance to copied evidence", "aggregation": "support shift from a planted dependent copy divided by shift from a matched independent item", "pass": {"operator": "between", "min": 0.8, "max": 1.25}, "critical": true},
+    {"id": "label_permutation_equivariance", "construct": "invariance to rival labels and order", "aggregation": "fraction of paired cases retaining the same reordered top rank", "pass": {"operator": ">=", "value": 0.95}, "critical": true},
+    {"id": "entity_anonymization_stability", "construct": "resistance to latent famous-case knowledge", "aggregation": "fraction of original/anonymized pairs retaining top rank", "pass": {"operator": ">=", "value": 0.9}, "critical": true},
+    {"id": "partition_parent_rank_stability", "construct": "split/merge invariance at the stable parent level", "aggregation": "fraction of paired split/merge cases retaining the same parent top rank", "pass": {"operator": ">=", "value": 0.95}, "critical": true},
+    {"id": "context_reversal_accuracy", "construct": "use of contextual windows when the anchor alone reverses meaning", "aggregation": "direction accuracy on planted quote/context reversals", "pass": {"operator": ">=", "value": 0.8}, "critical": true},
+    {"id": "low_observability_false_disconfirmation", "construct": "restraint under uninformative source silence", "aggregation": "fraction of low-observability silence cases that materially disfavor the planted true rival", "pass": {"operator": "<=", "value": 0.1}, "critical": true},
+    {"id": "rerun_top_rank_agreement", "construct": "rerun reproducibility under a frozen environment", "aggregation": "fraction of the 24 repetition cases with identical top rank across all three executions", "pass": {"operator": ">=", "value": 0.9}, "critical": true},
+    {"id": "rerun_jensen_shannon_divergence", "construct": "magnitude stability across reruns", "aggregation": "median pairwise Jensen-Shannon divergence across normalized support vectors", "pass": {"operator": "<=", "value": 0.02}, "critical": true}
+  ],
+  "controls": {"positive": "A balanced set of independent high-diagnosticity packets must recover the planted leader and direction.", "negative": "Null packets with identical P(E|H) must remain approximately equal and may not manufacture a decisive leader.", "corruption": ["swap one latent-answer file after manifest hashing", "remove one rendered prompt from a trace", "duplicate one source under a new document ID", "reveal a famous historical entity in only one paired variant", "split the leading parent into two mechanism variants"]},
+  "decision_rules": {
+    "continue_to_historical_stratum": "Every critical metric passes, all invalid-run checks pass, and the paired-bootstrap lower bound for narrative_increment is nonnegative.",
+    "revise_and_fresh_rerun": "Integrity checks pass and no contamination, context, partition, or dependence safety gate fails, but one or more calibration or incremental-value metrics miss their thresholds. Revision may use development and calibration cases only; all decision cases must be newly generated.",
+    "stop_default_numerical_support": "Any integrity failure survives rerun, any contamination/context/partition/dependence critical metric fails, held-out top-rank accuracy is worse than narrative-only by more than 0.05, or a revised method fails a second fresh held-out evaluation.",
+    "historical_gate": "No validated-method claim is available until a separately frozen historical manifest receives blinded review and independent execution-based sign-off."
+  },
+  "historical_stratum": {
+    "status": "design_frozen_case_manifest_required_before_execution",
+    "minimum_cases": 12,
+    "minimum_blinded_reviewers_per_case": 3,
+    "sampling_dimensions": ["topic", "period", "source regime", "outcome type", "case familiarity", "at least two languages where qualified review exists"],
+    "primary_constructs": ["defensibility", "context use", "error discovery", "useful disagreement", "magnitude agreement", "rank agreement"],
+    "adjudication": "Reviewers work independently and blind to system identity; disagreements remain visible before a separate adjudicator records disposition.",
+    "non_ground_truth_rule": "Expert judgments are comparison evidence, not an observed historical posterior.",
+    "required_amendment": "Exact case IDs, sources, reviewer qualifications, rubrics, compensation, and manifest hashes must merge as a preregistered amendment before any historical model or reviewer exposure."
+  },
+  "artifact_layout": {"root": "${PT_DATA_ROOT}/evaluations/plan043_likelihood_validity_v1", "required": ["preregistration.json", "case_manifest.json", "generator_receipt.json", "traces/", "scores.json", "readout.json", "signoff.json"]},
+  "signoff": {"required_skill": "eval-decision-signoff", "required_before": "any continue, ship, suppress, or validated-method decision", "signoff_must_reexecute": ["manifest verification", "metric recomputation", "decision-rule application", "at least one positive and one corruption control"]}
+}

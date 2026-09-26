@@ -1,0 +1,119 @@
+{
+  "units": [
+    {
+      "schema_version": "1.0",
+      "record_type": "work_unit",
+      "id": "plan034-acquire-high-opportunity-cases",
+      "initiative_id": "process-tracing-source-silence-calibration",
+      "goal_id": "exercise-real-archive-numerical-source-silence-admission",
+      "design_revision": "plan034-preregistered-v1",
+      "spec_revision": "plan034-high-opportunity-cases@1",
+      "title": "Acquire and validate three high-opportunity formal-record cases",
+      "class": "research",
+      "objective": "Acquire reproducible bounded corpora for the preregistered FOMC, Senate, and UN Security Council cases without changing their rivals, tests, or source-opportunity limits.",
+      "profile": "standard",
+      "execution_class": "independently_executable",
+      "claimability": "not_applicable",
+      "authorization_mode": "registry_claim",
+      "scope": {
+        "included": [
+          "Official-source acquisition for the three Plan 034 packets",
+          "Bounded PDF or page extraction with exact source markers",
+          "Raw, extracted, contract, and corpus hash custody",
+          "Focused provider-free corruption and reproducibility checks"
+        ],
+        "excluded": [
+          "Governed semantic model exposure or paid evaluation",
+          "Changes to frozen rivals, predictions, decision rules, or source classes",
+          "Private-source expansion",
+          "Producer revision or broader source-silence claim"
+        ]
+      },
+      "inputs": [
+        {
+          "kind": "design",
+          "id": "plan034-preregistration",
+          "revision": "commit-to-be-recorded-before-acquisition"
+        },
+        {
+          "kind": "source_catalog",
+          "id": "official-fomc-senate-un-catalogs",
+          "revision": "reviewed-2026-08-06"
+        }
+      ],
+      "outputs": [
+        "Deterministic acquisition runner and focused tests",
+        "Three marker-complete bounded corpora",
+        "Immutable acquisition manifest with exact preregistration commit and hashes",
+        "Acquisition readout licensing or blocking a separate evaluation plan"
+      ],
+      "dependencies": [],
+      "conflict_surfaces": [
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "scripts/acquire_high_opportunity_source_silence_cases.py",
+          "access": "write"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "tests/test_acquire_high_opportunity_source_silence_cases.py",
+          "access": "write"
+        },
+        {
+          "kind": "repository_path",
+          "repository": "BrianMills2718/process_tracing",
+          "target": "input_text/archival_validation/plan034",
+          "access": "write"
+        },
+        {
+          "kind": "data",
+          "target": "process_tracing/acquisition/plan034-high-opportunity-cases",
+          "access": "exclusive"
+        }
+      ],
+      "acceptance": [
+        {
+          "id": "plan034-ac-preregistration-custody",
+          "criterion": "The immutable manifest records the pushed preregistration commit and exact packet, theory, inference-design, and graph hashes before any focal source is acquired.",
+          "evidence_required": ["git_revision", "immutable_manifest", "contract_hashes"],
+          "negative_control": "A changed contract or unpushed revision blocks acquisition."
+        },
+        {
+          "id": "plan034-ac-source-custody",
+          "criterion": "Every acquired official source has an exact locator, retrieval time, raw hash, extracted hash, bounded pages or document symbol, and unique source marker.",
+          "evidence_required": ["acquisition_manifest", "source_inventory", "focused_test_output"],
+          "negative_control": "A missing, duplicate, or changed source marker fails before corpus acceptance."
+        },
+        {
+          "id": "plan034-ac-opportunity-boundary",
+          "criterion": "The assembled corpora contain the declared formal records while retaining explicit private, informal, partial-observation, and transcription limits.",
+          "evidence_required": ["packet_validation", "corpus_inventory", "acquisition_readout"]
+        },
+        {
+          "id": "plan034-ac-no-model-exposure",
+          "criterion": "No governed semantic model call occurs during acquisition and the later evaluation remains separately preregistered.",
+          "evidence_required": ["trace_inventory", "acquisition_manifest"],
+          "negative_control": "Any focal-corpus semantic trace predating the successor evaluation invalidates held-out model custody."
+        }
+      ],
+      "readiness": {
+        "status": "ready",
+        "required_approval_types": [],
+        "approvals": [],
+        "failed_guards": []
+      },
+      "claim_policy": {
+        "eligibility_rule": "One active registry claimant may acquire and validate only the frozen Plan 034 sources after the preregistration commit is pushed.",
+        "lease_policy": "renewable",
+        "lease_duration_minutes": 720,
+        "max_active_per_claimant": 1
+      },
+      "status": "accepted",
+      "record_version": 2,
+      "created_at": "2026-08-06T00:00:00Z",
+      "updated_at": "2026-08-07T03:37:58Z"
+    }
+  ]
+}

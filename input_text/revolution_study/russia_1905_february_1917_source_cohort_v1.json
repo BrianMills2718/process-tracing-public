@@ -1,0 +1,332 @@
+{
+  "schema_version": "revolution-ncase-source-cohort-specification/v1",
+  "study_id": "revolution_ten_case_mvp_v1",
+  "cohort_id": "russia_1905_february_1917_source_cohort_v1",
+  "ncase_study_sha256": "f53738a4fbf188eafc635a9e9bca8fa3eafc14f32829ef9ffd943f533098a0b1",
+  "accepted_selection_sha256": "ccfa0e91b8a79180314b03bed26e444d7e1bb3972495b5962749fc53e9b86a47",
+  "frozen_at": "2026-08-14T04:00:00Z",
+  "expectation": {
+    "expectation_id": "coercive_cohesion_and_authority_displacement",
+    "proposition": "Mass mobilization becomes revolutionary transformation only when incumbent coercive and governing authority fractures far enough to permit sovereign displacement; concession followed by coercive recovery can instead contain a challenge without restoring the prior institutional equilibrium unchanged.",
+    "mechanism_candidates": [
+      "mass mobilization widens through strikes, demonstrations, and challenger coordination",
+      "rank-and-file mutiny or command defection disables incumbent coercive enforcement",
+      "elite and institutional defection converts street challenge into sovereign displacement",
+      "concession, repression, and organizational survival after 1905 alter later mobilization and coercive response"
+    ],
+    "rival_expectations": [
+      "war exhaustion and supply breakdown may independently collapse authority without substantial organizational learning from 1905",
+      "elite abandonment of the monarch may be sufficient even if mass and military mobilization are consequences rather than causes",
+      "the 1905 endpoint may reflect coercive recovery and selective concession without supplying a causal pathway to February 1917"
+    ],
+    "scope_conditions": [
+      "two bounded challenges to national sovereign authority within the late imperial Russian state",
+      "case-local appraisal that prevents later 1917 knowledge from becoming confirmatory evidence for 1905",
+      "explicit treatment of shared institutions, actors, organizations, and historiography as dependence"
+    ],
+    "observable_contrast": "Trace mobilization, coercive command and defection, elite action, concessions, and authority claims inside each episode; then compare why the 1905 challenge ended with constrained autocratic recovery while February 1917 ended with abdication and rival successor institutions, without treating the cases as independent replications."
+  },
+  "shared_constructs": [
+    "bounded sovereign-authority displacement",
+    "incumbent coercive cohesion, command fracture, and rank-and-file defection",
+    "mass mobilization and challenger coordination",
+    "elite and institutional defection",
+    "concession, repression, organizational survival, and temporal dependence"
+  ],
+  "shared_questions": [
+    "How did coercive command, cohesion, and defection change across mobilization, concession, repression, mutiny, and abdication?",
+    "How did concessions, repression, and organizational learning after 1905 shape the opportunity structure and sequence observed in February 1917?",
+    "Which exact traces distinguish mass mobilization, elite defection, military breakdown, and institutional concession in the two episodes?"
+  ],
+  "asymmetry_policy": "Compare shared constructs and sequences rather than equal document counts. The 1905 packet spans a long empire-wide episode and retrospective participant reconstruction, while the February packet concentrates on a compressed capital crisis and later documentary editions; retain differences in observation, translation, survival, and retrospective knowledge.",
+  "stopping_policy": "Do not freeze either CaseTrace until all four source roles are represented or explicitly unavailable, pivotal propositions resolve to exact retained text plus contextual criticism, both episode endpoints are directly anchored, shared evidentiary ancestry is recorded, and no absence claim is inferred from source silence.",
+  "non_claims": [
+    "The cases form a dependent same-polity temporal comparison, not independent replication.",
+    "The design does not presume that 1905 was a deterministic rehearsal for February 1917.",
+    "Four represented source roles do not establish corpus completeness, equal observability, or source independence.",
+    "The source plan freezes candidates rather than evidence; admission requires later assessment and exact passage binding.",
+    "This cohort cannot estimate an outcome effect, license a ten-case theory, or validate numerical likelihood judgments."
+  ],
+  "cases": [
+    {
+      "case_id": "case_79dc55f30d6425331536",
+      "need_id": "ru1905_coercion_concession_endpoint",
+      "focal_need": {
+        "need_id": "ru1905_coercion_concession_endpoint",
+        "case_id": "case_79dc55f30d6425331536",
+        "priority": "high",
+        "source_class": "event_chronology",
+        "inferential_question": "What sequence connects Bloody Sunday, mass strikes, soviet formation and military mutinies, the October Manifesto, armed repression, and the June 1907 dissolution of the Second Duma, and which mechanisms prevented durable sovereign displacement?",
+        "diagnostic_value": "The trace must distinguish mobilization and provisional dual-power claims from the incumbent's retained coercive capacity, selective concessions, and later institutional retrenchment without defining failure solely from the endpoint.",
+        "source_risks": [
+          "The long 1905-1907 boundary contains geographically dispersed movements and multiple forms of contention that may not form one mechanism chain.",
+          "Participant accounts revised after 1917 can project later revolutionary categories backward onto 1905.",
+          "Official concessions and retrospective scholarship may share canonical documentary translations and narrative ancestry."
+        ],
+        "stop_when": "All four roles are assessed, concession and coercive recovery have exact anchors, the endpoint is evidenced inside the boundary, and any claimed link to February 1917 is reserved for later cross-case qualification."
+      },
+      "expected_trace_production": [
+        "Official claims about restoring order, granting civil liberties, and the lawful role of the Duma.",
+        "Participant evidence about strike coordination, soviet authority claims, mutiny, and the limits of challenger coercive capacity.",
+        "Near-contemporaneous foreign observation of strikes, troop behavior, repression, and uncertainty.",
+        "Scholarly reconstruction of why widespread mutiny remained fragmented amid effective repression."
+      ],
+      "inclusion_rules": [
+        "Retain direct locators whose exact text bears on mobilization, coercive behavior, institutional concession, or the bounded 1907 endpoint.",
+        "Admit only after authorship, audience, purpose, competence, temporal proximity, translation, edition, and dependence are criticized."
+      ],
+      "exclusion_rules": [
+        "Do not admit Wikipedia, unattributed quotation pages, or modern summaries without a named author and edition.",
+        "Do not treat a post-1917 participant interpretation as independent evidence that 1905 necessarily caused 1917."
+      ],
+      "candidate_sources": [
+        {
+          "source_id": "ru1905_october_manifesto",
+          "case_id": "case_79dc55f30d6425331536",
+          "need_id": "ru1905_coercion_concession_endpoint",
+          "work_id": "ru1905_work_october_manifesto",
+          "title": "Manifesto of 17 October 1905",
+          "author_or_originator": "Nicholas II and the imperial Russian government",
+          "publisher": "University of North Carolina at Greensboro course archive, reproducing the Internet Modern History Sourcebook text",
+          "publication_date": "1905-10-17 Old Style; electronic documentary reproduction date not stated",
+          "language": "English translation from Russian",
+          "source_role": "incumbent_official",
+          "source_genre": "imperial manifesto reproduced in a university teaching archive",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://home.uncg.edu/~jwjones/russia/378readings/octmanifesto.html",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "October Manifesto 1905 full text university archive",
+          "discovery_result_url": "https://home.uncg.edu/~jwjones/russia/378readings/octmanifesto.html",
+          "access_and_license": "Public university-hosted teaching page; retained for research citation and exact-source audit subject to the page and underlying edition terms.",
+          "translation_lineage": "English sourcebook translation; the page does not identify the translator or collate the text against the Russian promulgation, so wording must not bear more weight than the official institutional commitments it records.",
+          "expected_trace_production": "The incumbent's public response to unrest, including promised civil liberties, widened Duma participation, legislative confirmation, and an accompanying demand for restored order.",
+          "known_pre_acquisition_limits": [
+            "A public manifesto records formal concessions and legitimation claims, not private intent, enforcement capacity, or implementation.",
+            "The electronic page gives limited edition and translation provenance."
+          ]
+        },
+        {
+          "source_id": "ru1905_trotsky_account",
+          "case_id": "case_79dc55f30d6425331536",
+          "need_id": "ru1905_coercion_concession_endpoint",
+          "work_id": "ru1905_work_trotsky_1905",
+          "title": "1905",
+          "author_or_originator": "Leon Trotsky",
+          "publisher": "Marxists Internet Archive, reproducing the Vintage English edition",
+          "publication_date": "Written 1907-1909; revised full Russian edition 1922; electronic edition 2006",
+          "language": "English translation from Russian",
+          "source_role": "challenger_participant",
+          "source_genre": "participant analytical history and political memoir",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://www.marxists.org/archive/trotsky/1907/1905/index.htm",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "Leon Trotsky 1905 participant account full text edition",
+          "discovery_result_url": "https://www.marxists.org/archive/trotsky/1907/1905/index.htm",
+          "access_and_license": "Public archival transcription made available with edition permission; retained for research citation under archive and edition terms.",
+          "translation_lineage": "English translation by Anya Bostock from a revised Russian text; the index links chapter files and identifies the edition, but the original Russian is not co-retained.",
+          "expected_trace_production": "A leading Petersburg Soviet participant's reconstruction of strike coordination, soviet formation, the manifesto, coercive limits, arrests, and defeat.",
+          "known_pre_acquisition_limits": [
+            "The work is openly partisan and combines contemporaneous writing with revisions made after the events and after 1917.",
+            "Its Petersburg-centered account cannot represent the empire-wide episode or independently establish causal links to 1917."
+          ]
+        },
+        {
+          "source_id": "ru1905_nevinson_dawn",
+          "case_id": "case_79dc55f30d6425331536",
+          "need_id": "ru1905_coercion_concession_endpoint",
+          "work_id": "ru1905_work_nevinson_dawn",
+          "title": "The Dawn in Russia: Scenes in the Russian Revolution",
+          "author_or_originator": "Henry Woodd Nevinson",
+          "publisher": "Project Gutenberg, from the 1906 Harper and Brothers edition",
+          "publication_date": "1906; Project Gutenberg electronic edition 2023, updated 2024",
+          "language": "English",
+          "source_role": "external_observer",
+          "source_genre": "near-contemporaneous foreign correspondent eyewitness account",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://www.gutenberg.org/cache/epub/69996/pg69996-images.html",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "Henry Nevinson Dawn in Russia 1906 full text",
+          "discovery_result_url": "https://www.gutenberg.org/ebooks/69996",
+          "access_and_license": "Public-domain book distributed under the Project Gutenberg license in the United States.",
+          "translation_lineage": "English-language 1906 publication transcribed from Internet Archive scans; quoted Russian speech and documents were translated or mediated by Nevinson and his sources.",
+          "expected_trace_production": "Near-contemporaneous observations of strike committees, soldiers and Cossacks, the Moscow uprising, repression, institutional concessions, and the observer's uncertainty.",
+          "known_pre_acquisition_limits": [
+            "Nevinson observed selected places and periods and also relied on reports, interpreters, and political interlocutors.",
+            "His liberal sympathies and dramatic published narrative shape selection and interpretation."
+          ]
+        },
+        {
+          "source_id": "ru1905_bushnell_mutiny",
+          "case_id": "case_79dc55f30d6425331536",
+          "need_id": "ru1905_coercion_concession_endpoint",
+          "work_id": "ru1905_work_bushnell_mutiny",
+          "title": "Mutiny amid Repression: Russian Soldiers in the Revolution of 1905-1906",
+          "author_or_originator": "John Bushnell",
+          "publisher": "Indiana University Press Open Indiana",
+          "publication_date": "1985; open electronic edition current",
+          "language": "English, using translated and Russian archival sources",
+          "source_role": "scholarly_historiography",
+          "source_genre": "scholarly monograph based on military, party, and archival sources",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://publish.iupress.indiana.edu/read/mutiny-amid-repression-russian-soldiers-in-the-revolution-of-1905-1906/section/7fb8bcb8-533a-4903-9bc8-aede21369fd7",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "open access scholarly Russian soldiers mutiny repression 1905 1906",
+          "discovery_result_url": "https://publish.iupress.indiana.edu/read/mutiny-amid-repression-russian-soldiers-in-the-revolution-of-1905-1906/section/7fb8bcb8-533a-4903-9bc8-aede21369fd7",
+          "access_and_license": "Publicly readable university-press electronic edition; retained for research citation and exact-source audit subject to Indiana University Press terms.",
+          "translation_lineage": "English scholarly synthesis drawing on Russian archival and printed materials; translations and paraphrases remain the author's unless otherwise identified in the retained text.",
+          "expected_trace_production": "A source-critical account of the incidence, fragmentation, and repression of military mutiny and how retained troop cohesion constrained revolutionary success.",
+          "known_pre_acquisition_limits": [
+            "The monograph's military focus cannot alone adjudicate elite, worker, peasant, and institutional mechanisms.",
+            "Its archival interpretations may overlap with primary materials or later scholarship admitted elsewhere in the packet."
+          ]
+        }
+      ],
+      "source_role_dispositions": [
+        {"source_role": "incumbent_official", "disposition": "candidate_supplied", "source_ids": ["ru1905_october_manifesto"], "rationale": "The October Manifesto records the incumbent's formal concession and order-restoration claim."},
+        {"source_role": "challenger_participant", "disposition": "candidate_supplied", "source_ids": ["ru1905_trotsky_account"], "rationale": "Trotsky supplies an explicitly partisan participant reconstruction of soviet organization and defeat."},
+        {"source_role": "external_observer", "disposition": "candidate_supplied", "source_ids": ["ru1905_nevinson_dawn"], "rationale": "Nevinson supplies near-contemporaneous foreign observation with visible limits of access and report."},
+        {"source_role": "scholarly_historiography", "disposition": "candidate_supplied", "source_ids": ["ru1905_bushnell_mutiny"], "rationale": "Bushnell directly tests military mutiny, retained cohesion, and repression using archival research."}
+      ]
+    },
+    {
+      "case_id": "case_6102c81eae146d4f1bf2",
+      "need_id": "ru1917_mutiny_abdication_authority",
+      "focal_need": {
+        "need_id": "ru1917_mutiny_abdication_authority",
+        "case_id": "case_6102c81eae146d4f1bf2",
+        "priority": "high",
+        "source_class": "event_chronology",
+        "inferential_question": "What sequence connects strikes and demonstrations, Petrograd garrison mutiny, command and elite fracture, abdication, and the formation of the Provisional Government alongside the Soviet, and which evidence shows more than temporal inheritance from 1905?",
+        "diagnostic_value": "The trace must distinguish mass, military, elite, and organizational mechanisms in the compressed collapse of imperial authority while keeping the post-abdication dual-power arrangement analytically separate.",
+        "source_risks": [
+          "Memoirs and documentary editions written after October 1917 may read the February outcome through later party conflict.",
+          "Capital-centered sources can understate front, provincial, peasant, and nationality dynamics.",
+          "Order No. 1, abdication, and elite memoirs are famous documents with heavy historiographical reuse and dependence."
+        ],
+        "stop_when": "All four roles are assessed, garrison defection and abdication have exact contextual anchors, successor authority claims are separated, and any 1905 linkage is supported by direct evidence or left unresolved."
+      },
+      "expected_trace_production": [
+        "The outgoing monarch's formal disposition of sovereign authority at the episode endpoint.",
+        "Soldier and soviet claims that reallocated obedience, weapons control, and political authority.",
+        "Foreign diplomatic observation of elite warning, street collapse, abdication, and uncertainty.",
+        "Scholarly adjudication of spontaneous mass action versus organized socialist agency."
+      ],
+      "inclusion_rules": [
+        "Retain direct locators whose exact text bears on demonstrations, garrison mutiny, command or elite defection, abdication, and immediate successor authority.",
+        "Admit only after old-style/new-style dates, authorship, audience, purpose, access, retrospective position, translation, and dependence are explicit."
+      ],
+      "exclusion_rules": [
+        "Do not use October 1917 outcomes to settle what actors or mechanisms produced the February collapse.",
+        "Do not infer broad army, empire, or popular behavior solely from Petrograd institutions or memoirs."
+      ],
+      "candidate_sources": [
+        {
+          "source_id": "ru1917_nicholas_abdication",
+          "case_id": "case_6102c81eae146d4f1bf2",
+          "need_id": "ru1917_mutiny_abdication_authority",
+          "work_id": "ru1917_work_nicholas_abdication",
+          "title": "Abdication Manifesto",
+          "author_or_originator": "Nicholas II",
+          "publisher": "Seventeen Moments in Soviet History, University of Illinois",
+          "publication_date": "1917-03-02 Old Style; English documentary edition published 1927",
+          "language": "English translation from Russian",
+          "source_role": "incumbent_official",
+          "source_genre": "imperial abdication manifesto in a university documentary project",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://seventeenmoments.web.illinois.edu/1917-2/february-revolution/february-revolution-texts/abdication-manifesto/",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "Nicholas II abdication manifesto 1917 university primary source",
+          "discovery_result_url": "https://seventeenmoments.web.illinois.edu/1917-2/february-revolution/february-revolution-texts/abdication-manifesto/",
+          "access_and_license": "Public university documentary page; retained for research citation and exact-source audit subject to project and edition terms.",
+          "translation_lineage": "English text from Frank Golder, ed., Documents of Russian History, 1914-1917 (1927); the Russian original is not co-retained in this candidate.",
+          "expected_trace_production": "The outgoing monarch's formal statement transferring the throne after acknowledging domestic disturbance and military exigency.",
+          "known_pre_acquisition_limits": [
+            "A formal endpoint document does not reveal the full coercive, elite, or communicative process that made abdication necessary.",
+            "The wording was produced under acute constraint and is mediated through a later English documentary edition."
+          ]
+        },
+        {
+          "source_id": "ru1917_petrograd_order_one",
+          "case_id": "case_6102c81eae146d4f1bf2",
+          "need_id": "ru1917_mutiny_abdication_authority",
+          "work_id": "ru1917_work_petrograd_order_one",
+          "title": "Order No. 1 of the Petrograd Soviet of Workers' and Soldiers' Deputies",
+          "author_or_originator": "Petrograd Soviet of Workers' and Soldiers' Deputies",
+          "publisher": "Marxists Internet Archive, reproducing a Soviet documentary edition",
+          "publication_date": "1917-03-01 Old Style; source edition 1988; electronic edition 2005",
+          "language": "English translation from Russian",
+          "source_role": "challenger_participant",
+          "source_genre": "revolutionary representative body's public order to the Petrograd garrison",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://www.marxists.org/history/ussr/government/1917/03/01.htm",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "Petrograd Soviet Order No 1 full text edition",
+          "discovery_result_url": "https://www.marxists.org/history/ussr/government/1917/03/01.htm",
+          "access_and_license": "Public-domain documentary transcription according to the archive page.",
+          "translation_lineage": "Unknown English translator, reproduced from a 1988 Soviet illustrated history; the Russian original and initial Izvestiia printing are not co-retained.",
+          "expected_trace_production": "A contemporaneous attempt to institutionalize soldier committees, political subordination to the Soviet, weapons control, and altered officer-soldier relations after garrison mutiny.",
+          "known_pre_acquisition_limits": [
+            "The order's promulgation and content do not by themselves establish uniform compliance or its causal role in the preceding mutiny.",
+            "The late Soviet edition and unknown translation create provenance and wording limits."
+          ]
+        },
+        {
+          "source_id": "ru1917_buchanan_mission",
+          "case_id": "case_6102c81eae146d4f1bf2",
+          "need_id": "ru1917_mutiny_abdication_authority",
+          "work_id": "ru1917_work_buchanan_mission",
+          "title": "My Mission to Russia and Other Diplomatic Memories, Volume II",
+          "author_or_originator": "Sir George Buchanan",
+          "publisher": "Cassell and Company; digitized by the Internet Archive",
+          "publication_date": "1923",
+          "language": "English",
+          "source_role": "external_observer",
+          "source_genre": "British ambassador's retrospective diplomatic memoir",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://archive.org/download/mymissiontorussi02buch/mymissiontorussi02buch.pdf",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "George Buchanan My Mission to Russia volume 2 archive February 1917",
+          "discovery_result_url": "https://archive.org/details/mymissiontorussi02buch",
+          "access_and_license": "Public-domain 1923 volume digitized from a library copy and publicly downloadable through Internet Archive.",
+          "translation_lineage": "English-language memoir; reported Russian dialogue, documents, and conversations are translated or paraphrased by Buchanan without a co-retained original-language record.",
+          "expected_trace_production": "A foreign diplomat's account of warnings to Nicholas II, elite and governmental disintegration, street conditions, abdication, and Allied perceptions.",
+          "known_pre_acquisition_limits": [
+            "The memoir was published six years later and is shaped by diplomatic self-presentation and retrospective knowledge.",
+            "Buchanan had elite access but limited direct observation of workers, soldiers, and many street events."
+          ]
+        },
+        {
+          "source_id": "ru1917_melancon_agency",
+          "case_id": "case_6102c81eae146d4f1bf2",
+          "need_id": "ru1917_mutiny_abdication_authority",
+          "work_id": "ru1917_work_melancon_agency",
+          "title": "Rethinking Russia's February Revolution: Anonymous Spontaneity or Socialist Agency?",
+          "author_or_originator": "Michael Melancon",
+          "publisher": "The Carl Beck Papers in Russian and East European Studies, University of Pittsburgh",
+          "publication_date": "2000",
+          "language": "English, using translated and Russian primary materials",
+          "source_role": "scholarly_historiography",
+          "source_genre": "peer-reviewed scholarly paper with archival and historiographical analysis",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://carlbeckpapers.pitt.edu/ojs/cbp/article/view/115/116",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "February Revolution socialist agency garrison mutiny open scholarly PDF",
+          "discovery_result_url": "https://carlbeckpapers.pitt.edu/ojs/cbp/article/view/115",
+          "access_and_license": "Public university journal PDF under the publication's stated noncommercial no-derivatives terms.",
+          "translation_lineage": "English scholarly analysis drawing on Russian archival, memoir, police, party, and printed sources; translations and paraphrases remain author-mediated unless specifically identified.",
+          "expected_trace_production": "An explicit rival interpretation of anonymous spontaneity versus coordinated socialist agency across strikes, demonstrations, and garrison revolt.",
+          "known_pre_acquisition_limits": [
+            "The paper deliberately foregrounds socialist agency and must be assessed against rival explanations rather than treated as a neutral synthesis.",
+            "Its evidence may overlap with participant memoirs and documentary editions used elsewhere in the packet."
+          ]
+        }
+      ],
+      "source_role_dispositions": [
+        {"source_role": "incumbent_official", "disposition": "candidate_supplied", "source_ids": ["ru1917_nicholas_abdication"], "rationale": "Nicholas II's manifesto directly anchors the displacement of imperial authority."},
+        {"source_role": "challenger_participant", "disposition": "candidate_supplied", "source_ids": ["ru1917_petrograd_order_one"], "rationale": "Order No. 1 records a revolutionary institution's immediate attempt to reorganize garrison authority."},
+        {"source_role": "external_observer", "disposition": "candidate_supplied", "source_ids": ["ru1917_buchanan_mission"], "rationale": "Buchanan provides elite diplomatic access and external observation with explicit retrospective limits."},
+        {"source_role": "scholarly_historiography", "disposition": "candidate_supplied", "source_ids": ["ru1917_melancon_agency"], "rationale": "Melancon directly contests spontaneous-collapse and organized-agency interpretations using archival research."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+Use these pre-specified frameworks to formulate rival explanations of the
+United States Senate's 25 May 1965 invocation of cloture on S. 1564. Treat the
+frameworks as theory, not evidence. They may interact; compare their proximate
+importance without treating normalized support as truth probability.
+
+Framework 1: bipartisan substantive coalition. Agreement on the bill's text,
+amendments, and guarantees assembled a cross-party supermajority. This predicts
+formal cross-party sponsorship, negotiated provisions, amendment commitments,
+or floor statements tying cloture to the accepted substantive package.
+
+Framework 2: presidential and party-leadership coordination. Executive and
+Senate leaders assembled and enforced the votes needed to end debate. This
+predicts formal leadership motions or public appeals, but the decisive private
+calls, whip counts, and caucus commitments remain outside formal-record
+opportunity.
+
+Framework 3: movement and public-pressure mobilization. Selma, movement action,
+media attention, and constituency response made continued obstruction
+politically untenable. This predicts floor statements explicitly connecting
+the cloture decision to public mobilization, democratic legitimacy, or
+electoral pressure.
+
+Pre-specified opportunity tests:
+
+1. Formal coalition and substantive-bargain traces should appear in the
+   Congressional Record if senators stated them on the floor.
+2. The cloture filing and 70-30 roll call should appear in Senate procedural
+   records and the Congressional Record.
+3. Missing private whip activity, presidential contacts, caucus bargains, or
+   movement strategy is never numerical source silence in this packet.
+

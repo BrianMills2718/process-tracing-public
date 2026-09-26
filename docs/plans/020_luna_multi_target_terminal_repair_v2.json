@@ -1,0 +1,95 @@
+{
+  "schema_version": "terminal-repair-plan-v1",
+  "directives": [
+    {
+      "target_kind": "stage",
+      "target_id": "s8",
+      "accepted_statement": "The corpus separately records the deputy roundup, a later proposal, and the decree abolishing the Directory and installing provisional consuls.",
+      "forbidden_statement": "After deputies were rounded up, a reduced session abolished the Directory.",
+      "required_disposition": "Represent the roundup, later proposal, and decree as distinct observed moments; do not attribute the decree itself to a reduced session unless the accepted evidence directly does so.",
+      "evidence_ids": ["c03_evi_roundup_and_commission", "c03_evi_chazal_executive_commission", "c03_evi_directory_abolished_consuls"],
+      "prediction_ids": []
+    },
+    {
+      "target_kind": "stage",
+      "target_id": "s11",
+      "accepted_statement": "The corpus records disappointing plebiscite returns that Lucien effectively doubled, followed by later consolidation evidence.",
+      "forbidden_statement": "The regime achieved plebiscitary validation.",
+      "required_disposition": "Describe the reported returns and manipulation without calling them validation; keep any later consolidation claim tied to its own accepted evidence.",
+      "evidence_ids": ["c04_evi_consulate_initially_insecure", "c04_evi_lucien_doubled_returns", "c04_evi_legitimacy_built_after_coup"],
+      "prediction_ids": []
+    },
+    {
+      "target_kind": "stage",
+      "target_id": "personalist_reshaping",
+      "accepted_statement": "The corpus directly reports that Bonaparte reshaped the project in a more personalist direction.",
+      "forbidden_statement": "Whether Bonaparte converted the project is unresolved.",
+      "required_disposition": "Represent the reported later personalist reshaping in an explicit observed stage; do not require the old edge e2 or describe the reported conversion as untested.",
+      "evidence_ids": ["c04_evi_coup_within_coup"],
+      "prediction_ids": ["pred_h2_02"]
+    },
+    {
+      "target_kind": "transition",
+      "target_id": "e4",
+      "accepted_statement": "The corpus separately observes emergency relocation and military command followed by executive containment and Barras's resignation.",
+      "forbidden_statement": "The sequence is observed without identifying the supported sequence.",
+      "required_disposition": "Name and cite the exact observed endpoints and order, or mark the link unresolved; never assert an unspecified observed sequence without evidence IDs.",
+      "evidence_ids": ["c02_evi_command_created_freedom_to_act", "c02_evi_directory_opposition_neutralized", "c02_evi_directory_lost_executive_body"],
+      "prediction_ids": []
+    },
+    {
+      "target_kind": "transition",
+      "target_id": "e11",
+      "accepted_statement": "The corpus records pre-coup planning and Bonaparte's later reshaping of the project.",
+      "forbidden_statement": "The corpus does not test continuity of civilian control or Bonapartist conversion.",
+      "required_disposition": "Keep any desired future test about civilian-control continuity in missing_test only; do not describe Bonapartist conversion as untested because the accepted evidence reports it.",
+      "evidence_ids": ["c02_evi_coup_planned_at_bonaparte_apartment", "c04_evi_coup_within_coup"],
+      "prediction_ids": []
+    },
+    {
+      "target_kind": "stage",
+      "target_id": "executive_neutralization_split",
+      "accepted_statement": "The corpus separately records Moreau's containment of Gohier and Moulin and Barras's resignation with the resulting loss of the Directory's executive body.",
+      "forbidden_statement": "One stage conflates executive containment and Barras's separate resignation.",
+      "required_disposition": "Represent containment and resignation or executive vacancy as distinct observed stages while preserving their exact evidence grounding.",
+      "evidence_ids": ["c02_evi_directory_opposition_neutralized", "c02_evi_directory_lost_executive_body"],
+      "prediction_ids": ["pred_h2_03", "pred_h3_02"]
+    },
+    {
+      "target_kind": "stage",
+      "target_id": "military_mobilization_perimeter",
+      "accepted_statement": "The corpus directly records pre-positioned generals and a coercive military perimeter before or alongside the emergency setting.",
+      "forbidden_statement": "The mechanism omits the directly observed military mobilization and strategic perimeter.",
+      "required_disposition": "Add a distinct observed mobilization and perimeter stage between conspiracy planning and the emergency relocation or split the emergency stage so this observed content remains explicit.",
+      "evidence_ids": ["c02_evi_prepositioned_generals", "c02_evi_coercive_perimeter"],
+      "prediction_ids": ["pred_h2_01", "pred_h2_03", "pred_h3_02"]
+    },
+    {
+      "target_kind": "stage",
+      "target_id": "republican_restoration_proclamation",
+      "accepted_statement": "The corpus directly records a republican-restoration proclamation and its public constitutional framing between the decree and the Year VIII settlement.",
+      "forbidden_statement": "The mechanism omits the distinct republican-restoration proclamation stage.",
+      "required_disposition": "Add a distinct observed proclamation stage between the decree and constitutional settlement without treating official justification as independent causal proof.",
+      "evidence_ids": ["c03_evi_constitutional_republican_language", "c03_evi_reestablished_republic_promise"],
+      "prediction_ids": ["pred_h1_02", "pred_h3_03"]
+    },
+    {
+      "target_kind": "synthesis",
+      "target_id": "verdict_h3",
+      "accepted_statement": "The accepted evidence records pre-coup revision planning and later constitutional design.",
+      "forbidden_statement": "Those projects were not reducible to institutional breakdown.",
+      "required_disposition": "Report the observed planning and design without inferring that they are incompatible with or irreducible to the rival institutional-breakdown explanation.",
+      "evidence_ids": ["c04_evi_sieyes_voluntary_revision_plan", "c03_evi_filtered_citizenship_lists", "c03_evi_senate_selection_power", "c03_evi_elite_self_reproduction", "c03_evi_legislative_deliberation_limits"],
+      "prediction_ids": []
+    },
+    {
+      "target_kind": "synthesis",
+      "target_id": "comparative",
+      "accepted_statement": "The Bayesian artifact records substantial residual comparative support, and the accepted diagnostic artifacts record the realized discriminators and verdict inputs.",
+      "forbidden_statement": "No hypothesis passes the positive-support gate when that gate is not a supplied review artifact.",
+      "required_disposition": "State only the supplied comparative-support values, diagnostic findings, and calibrated verdict labels; do not name an unavailable positive-support gate result.",
+      "evidence_ids": [],
+      "prediction_ids": []
+    }
+  ]
+}

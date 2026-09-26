@@ -1,0 +1,309 @@
+{
+  "schema_version": "revolution-ncase-source-packet-specification/v1",
+  "study_id": "revolution_ten_case_mvp_v1",
+  "cohort_id": "russia_1905_february_1917_source_cohort_v1",
+  "design_id": "russia_1905_february_1917_complete_source_packets_v1",
+  "ncase_study_sha256": "f53738a4fbf188eafc635a9e9bca8fa3eafc14f32829ef9ffd943f533098a0b1",
+  "accepted_selection_sha256": "ccfa0e91b8a79180314b03bed26e444d7e1bb3972495b5962749fc53e9b86a47",
+  "upstream_source_manifest_sha256": "6ee5b653b2b147d75a24ee90bf499401ee05ed9b5277a004bb42630a5df929f4",
+  "frozen_at": "2026-08-14T05:00:00Z",
+  "shared_constructs": [
+    "bounded sovereign-authority displacement",
+    "incumbent coercive cohesion, command fracture, and rank-and-file defection",
+    "mass mobilization and challenger coordination",
+    "elite and institutional defection",
+    "concession, repression, organizational survival, and temporal dependence"
+  ],
+  "shared_questions": [
+    "How did coercive command, cohesion, and defection change across mobilization, concession, repression, mutiny, and abdication?",
+    "How did concessions, repression, and organizational learning after 1905 shape the opportunity structure and sequence observed in February 1917?",
+    "Which exact traces distinguish mass mobilization, elite defection, military breakdown, and institutional concession in the two episodes?"
+  ],
+  "asymmetry_policy": "Repair the exact gaps observed by the first source review rather than equalizing document counts. The 1905 supplement prioritizes substantive participant and military analysis plus the June 1907 endpoint; the February supplement prioritizes a military-elite counter-interpretation plus explicit disposition of the September boundary.",
+  "stopping_policy": "Stop when the inherited opening need plus both targeted needs per case have exact admitted or source-limited dispositions, the 1905 participant, military, and endpoint gaps are directly reviewed, the February military-elite counter-perspective and formal endpoint are reviewed, and a separate reviewer licenses only bounded source-conditional tracing or names the remaining block.",
+  "non_claims": [
+    "Targeted gap repair does not establish archive completeness, equal observability, or historical truth.",
+    "Trace readiness licenses only a bounded source-conditional CaseTrace and does not require every causal link to be resolved.",
+    "Repeated editions, translations, cited archives, and shared works are not independent corroboration.",
+    "The supplement does not establish that 1905 caused or taught February 1917, nor that the cases are independent replications."
+  ],
+  "needs": [
+    {
+      "case_id": "case_79dc55f30d6425331536",
+      "need_id": "ru1905_participant_military_substance",
+      "focal_need": {
+        "need_id": "ru1905_participant_military_substance",
+        "case_id": "case_79dc55f30d6425331536",
+        "priority": "high",
+        "source_class": "retrospective_interview_or_memoir",
+        "inferential_question": "What substantive participant and scholarly evidence bears on soviet organization, military mutiny, retained troop cohesion, armed defeat, and the limits of coercive defection in 1905-1906?",
+        "diagnostic_value": "The first review deferred the participant and military works because their retained locators exposed only index or interface material; substantive text is required before coercive recovery or challenger weakness can enter a trace.",
+        "source_risks": [
+          "Trotsky revised his participant account after 1917 and explicitly interpreted 1905 through a later revolutionary framework.",
+          "Bushnell's chapter is a later scholarly argument drawing on party and military archives rather than an independent event witness.",
+          "The two works address overlapping military and revolutionary narratives and cannot be counted as independent corroboration."
+        ],
+        "stop_when": "Exact substantive passages disposition soviet organization, mutiny, retained coercive capacity, and defeat, while retrospective interpretation and shared evidentiary ancestry remain explicit."
+      },
+      "expected_trace_production": [
+        "Participant reconstruction of strike coordination, soviet claims, armed resistance, arrest, and defeat.",
+        "Scholarly analysis of why extensive military mutiny did not eliminate the regime's capacity to repress civilian revolution."
+      ],
+      "inclusion_rules": [
+        "Retain full or chapter-level substantive text rather than tables of contents or metadata pages.",
+        "Admit only exact passages that bear directly on organization, coercive cohesion or defection, repression, or the bounded defeat sequence."
+      ],
+      "exclusion_rules": [
+        "Do not use post-1917 retrospective language as proof that 1905 necessarily rehearsed 1917.",
+        "Do not infer army-wide loyalty or mutiny incidence from isolated examples without the author's stated sampling and source limits."
+      ],
+      "candidate_sources": [
+        {
+          "source_id": "ru1905_trotsky_full_pdf",
+          "case_id": "case_79dc55f30d6425331536",
+          "need_id": "ru1905_participant_military_substance",
+          "work_id": "ru1905_work_trotsky_1905",
+          "title": "1905",
+          "author_or_originator": "Leon Trotsky",
+          "publisher": "Marxists Internet Archive, reproducing the Vintage English edition",
+          "publication_date": "Written 1907-1909; revised full Russian edition 1922; electronic PDF current",
+          "language": "English translation from Russian",
+          "source_role": "challenger_participant",
+          "source_genre": "participant analytical history and political memoir, complete PDF",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://www.marxists.org/archive/trotsky/1907/1905/1905.pdf",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "Leon Trotsky 1905 complete PDF participant account",
+          "discovery_result_url": "https://www.marxists.org/archive/trotsky/1907/1905/1905.pdf",
+          "access_and_license": "Public PDF made available with edition permission; retained for research citation under archive and edition terms.",
+          "translation_lineage": "English translation by Anya Bostock from a revised Russian text; the original Russian is not co-retained.",
+          "expected_trace_production": "Substantive chapters on the October strike, creation and arrest of the Soviet, military revolt, December fighting, and defeat.",
+          "known_pre_acquisition_limits": [
+            "The text is partisan and combines near-contemporaneous material with later revision and interpretation.",
+            "This is the same work as the deferred index locator in the opening packet and must not be counted twice."
+          ]
+        },
+        {
+          "source_id": "ru1905_bushnell_openedition_chapter",
+          "case_id": "case_79dc55f30d6425331536",
+          "need_id": "ru1905_participant_military_substance",
+          "work_id": "ru1905_work_bushnell_mutiny",
+          "title": "The Dull-Witted Muzhik in Uniform: Why Did He Smash the Revolution?",
+          "author_or_originator": "John Bushnell",
+          "publisher": "Éditions de la Sorbonne, OpenEdition Books",
+          "publication_date": "Scholarly chapter republished electronically in 2023",
+          "language": "English, using Russian archival and printed sources",
+          "source_role": "scholarly_historiography",
+          "source_genre": "scholarly chapter on military mutiny, discipline, and repression",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://books.openedition.org/psorbonne/122925",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "John Bushnell 1905 why soldiers smashed revolution open chapter",
+          "discovery_result_url": "https://books.openedition.org/psorbonne/122925",
+          "access_and_license": "Publicly readable OpenEdition scholarly chapter; retained for research citation subject to publisher terms.",
+          "translation_lineage": "English scholarly analysis using Russian party, military, and archival materials; translations and paraphrases remain author-mediated.",
+          "expected_trace_production": "A direct argument about the extent of mutiny, the regime's continuing ability to deploy troops, and why military rebellion did not produce general coercive collapse.",
+          "known_pre_acquisition_limits": [
+            "The chapter advances a focused interpretation of the military dimension rather than a full case history.",
+            "It derives from the same Bushnell research program as the deferred Open Indiana locator and must not be counted as an independent work."
+          ]
+        }
+      ],
+      "source_role_dispositions": [
+        {"source_role": "incumbent_official", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "Incumbent formal claims remain in the inherited opening packet and the endpoint need."},
+        {"source_role": "challenger_participant", "disposition": "candidate_supplied", "source_ids": ["ru1905_trotsky_full_pdf"], "rationale": "The complete PDF repairs the prior index-only participant locator."},
+        {"source_role": "external_observer", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "Nevinson remains admitted in the inherited opening packet."},
+        {"source_role": "scholarly_historiography", "disposition": "candidate_supplied", "source_ids": ["ru1905_bushnell_openedition_chapter"], "rationale": "The chapter repairs the prior interface-only scholarly locator."}
+      ]
+    },
+    {
+      "case_id": "case_79dc55f30d6425331536",
+      "need_id": "ru1905_june_1907_endpoint",
+      "focal_need": {
+        "need_id": "ru1905_june_1907_endpoint",
+        "case_id": "case_79dc55f30d6425331536",
+        "priority": "high",
+        "source_class": "contemporaneous_official_record",
+        "inferential_question": "How did the imperial government formally dissolve the Second Duma and alter representation at the June 1907 endpoint?",
+        "diagnostic_value": "The first review could not directly anchor the stated endpoint, leaving any claim of constrained autocratic recovery incomplete.",
+        "source_risks": [
+          "An official manifesto justifies the government's action and cannot establish public acceptance or effective implementation by itself.",
+          "The Russian-language institutional transcription requires translation-aware appraisal.",
+          "The formal June endpoint may compress the uneven suppression and institutional changes of 1905-1907."
+        ],
+        "stop_when": "The dissolution, electoral alteration, and continuing official claim to the October settlement have exact anchors, with implementation and broader response left bounded."
+      },
+      "expected_trace_production": [
+        "The incumbent's formal dissolution of the Second Duma and justification for changing representation.",
+        "An explicit claim that the October 1905 rights remained while the electoral mechanism was revised by executive authority."
+      ],
+      "inclusion_rules": [
+        "Retain a direct institutional transcription of the June 1907 manifesto.",
+        "Admit the text as an official authority claim and legal act, not as proof of uncontested restoration."
+      ],
+      "exclusion_rules": [
+        "Do not infer compliance, popular consent, or complete coercive pacification from promulgation alone.",
+        "Do not treat the endpoint document as evidence that every challenge had ceased across the empire."
+      ],
+      "candidate_sources": [
+        {
+          "source_id": "ru1905_second_duma_dissolution",
+          "case_id": "case_79dc55f30d6425331536",
+          "need_id": "ru1905_june_1907_endpoint",
+          "work_id": "ru1905_work_second_duma_dissolution",
+          "title": "Manifesto of 3 June 1907 on the Dissolution of the Second State Duma",
+          "author_or_originator": "Nicholas II and the imperial Russian government",
+          "publisher": "Legislative Duma of Tomsk Oblast",
+          "publication_date": "1907-06-03 Old Style",
+          "language": "Russian",
+          "source_role": "incumbent_official",
+          "source_genre": "imperial manifesto transcribed by a regional legislative institution",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://duma.tomsk.ru/document/view/896",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "Manifesto 3 June 1907 dissolution Second Duma full text",
+          "discovery_result_url": "https://duma.tomsk.ru/document/view/896",
+          "access_and_license": "Public Russian legislative-institution page retained for research citation and exact-source audit subject to site terms.",
+          "translation_lineage": "Russian transcription; no English translation is supplied, and any English rendering in analysis must be identified as model-assisted rather than source text.",
+          "expected_trace_production": "The formal dissolution of the Second Duma, the incumbent's allegations against deputies, and the unilateral alteration of electoral representation.",
+          "known_pre_acquisition_limits": [
+            "The transcription has not been collated against the original promulgated print or manuscript.",
+            "The official justification cannot establish the factual truth of allegations against deputies or actual regime capacity."
+          ]
+        }
+      ],
+      "source_role_dispositions": [
+        {"source_role": "incumbent_official", "disposition": "candidate_supplied", "source_ids": ["ru1905_second_duma_dissolution"], "rationale": "The manifesto directly anchors the formal endpoint."},
+        {"source_role": "challenger_participant", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "Challenger interpretation remains in the participant-substance need and inherited packet."},
+        {"source_role": "external_observer", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "External observation remains in the inherited Nevinson packet."},
+        {"source_role": "scholarly_historiography", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "Scholarly endpoint interpretation is not relabeled as an official record."}
+      ]
+    },
+    {
+      "case_id": "case_6102c81eae146d4f1bf2",
+      "need_id": "ru1917_military_elite_counterperspective",
+      "focal_need": {
+        "need_id": "ru1917_military_elite_counterperspective",
+        "case_id": "case_6102c81eae146d4f1bf2",
+        "priority": "high",
+        "source_class": "scholarly_case_study",
+        "inferential_question": "How does a military-elite account of command withdrawal and fear of front collapse qualify the inherited emphasis on socialist coordination and mass agency?",
+        "diagnostic_value": "The first review admitted a deliberately revisionist socialist-agency interpretation but lacked a substantive scholarly counter-perspective on military leadership and elite arbitration.",
+        "source_risks": [
+          "A civil-military relations framework may privilege formal command decisions over rank-and-file and street action.",
+          "The chapter spans all of 1917 and later conflict, so only the February analysis is in scope for this need.",
+          "Its primary-source base may overlap with Buchanan and canonical command records in the inherited packet."
+        ],
+        "stop_when": "Exact passages disposition military high-command withdrawal, elite arbitration, rank-and-file defection, and their relation to mass action without declaring one mechanism decisive by framing alone."
+      },
+      "expected_trace_production": [
+        "A scholarly account of the military leadership's refusal to sustain Nicholas II and its war-related rationale.",
+        "Explicit differentiation between high-command action, Petrograd garrison mutiny, mass mobilization, and Duma initiative."
+      ],
+      "inclusion_rules": [
+        "Retain the February-specific portion of a scholarly civil-military analysis with identified author, publisher, and edition.",
+        "Admit only claims anchored to the chapter's stated evidence and preserve overlap with inherited sources."
+      ],
+      "exclusion_rules": [
+        "Do not let a high-command framework erase rank-and-file, worker, socialist, or supply-crisis mechanisms.",
+        "Do not use later 1917 developments as causes of the February collapse."
+      ],
+      "candidate_sources": [
+        {
+          "source_id": "ru1917_taylor_army_revolution",
+          "case_id": "case_6102c81eae146d4f1bf2",
+          "need_id": "ru1917_military_elite_counterperspective",
+          "work_id": "ru1917_work_taylor_army_revolution",
+          "title": "The Army and the Revolution, 1917",
+          "author_or_originator": "Brian D. Taylor",
+          "publisher": "Cambridge University Press",
+          "publication_date": "2003; online 2010",
+          "language": "English, using translated and Russian sources",
+          "source_role": "scholarly_historiography",
+          "source_genre": "scholarly book chapter on civil-military relations",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F6C453E81BB01743DC8105EAB90911E4/9780511615719c3_p64-137_CBO.pdf/the-army-and-the-revolution-1917.pdf",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "Cambridge The Army and the Revolution 1917 Brian Taylor February chapter PDF",
+          "discovery_result_url": "https://www.cambridge.org/core/books/politics-and-the-russian-army/army-and-the-revolution-1917/F6C453E81BB01743DC8105EAB90911E4",
+          "access_and_license": "Publicly accessible Cambridge Core chapter PDF retained for research citation under publisher terms.",
+          "translation_lineage": "English scholarly analysis using Russian and translated primary sources; translations and paraphrases remain author-mediated unless cited otherwise.",
+          "expected_trace_production": "A military-elite mechanism account of high-command refusal, fear of revolutionary spread to the front, garrison disintegration, and abdication.",
+          "known_pre_acquisition_limits": [
+            "The civil-military framework is a theoretical selection that may underweight nonmilitary causal processes.",
+            "The chapter's evidence may overlap with Buchanan, command correspondence, and other canonical accounts already in the packet."
+          ]
+        }
+      ],
+      "source_role_dispositions": [
+        {"source_role": "incumbent_official", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "The abdication manifesto remains in the inherited packet."},
+        {"source_role": "challenger_participant", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "Order No. 1 remains in the inherited packet."},
+        {"source_role": "external_observer", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "Buchanan remains in the inherited packet."},
+        {"source_role": "scholarly_historiography", "disposition": "candidate_supplied", "source_ids": ["ru1917_taylor_army_revolution"], "rationale": "Taylor supplies the missing military-elite counter-perspective to the inherited socialist-agency interpretation."}
+      ]
+    },
+    {
+      "case_id": "case_6102c81eae146d4f1bf2",
+      "need_id": "ru1917_september_boundary_endpoint",
+      "focal_need": {
+        "need_id": "ru1917_september_boundary_endpoint",
+        "case_id": "case_6102c81eae146d4f1bf2",
+        "priority": "high",
+        "source_class": "contemporaneous_official_record",
+        "inferential_question": "What formal authority claim marks the study's September 1917 endpoint, and how should it be separated from the February abdication and immediate formation of dual power?",
+        "diagnostic_value": "The first review found the February collapse well anchored but the inventory's September endpoint unanchored; explicit endpoint evidence is needed to avoid silently treating a later republic proclamation as part of the February mechanism.",
+        "source_risks": [
+          "The September proclamation followed the Kornilov crisis and may belong to a later mechanism rather than the February collapse.",
+          "A formal declaration does not establish uncontested authority, effective control, or popular acceptance.",
+          "The retained Russian transcription lacks a paired English documentary edition."
+        ],
+        "stop_when": "The September republic proclamation has an exact anchor and is explicitly classified as endpoint context or as evidence that the current case boundary aggregates a later authority transition."
+      },
+      "expected_trace_production": [
+        "The Provisional Government's formal proclamation of Russia as a republic after the Kornilov crisis.",
+        "Language about restoring state order, concentrating executive authority, and preserving military capacity."
+      ],
+      "inclusion_rules": [
+        "Retain a direct legal-document transcription with date and signatories.",
+        "Use the proclamation to audit the study boundary, not to fill missing February causal transitions."
+      ],
+      "exclusion_rules": [
+        "Do not infer that republican proclamation completed or stabilized the February transformation.",
+        "Do not read the Kornilov crisis or September institutional response backward as a cause of abdication."
+      ],
+      "candidate_sources": [
+        {
+          "source_id": "ru1917_republic_proclamation",
+          "case_id": "case_6102c81eae146d4f1bf2",
+          "need_id": "ru1917_september_boundary_endpoint",
+          "work_id": "ru1917_work_republic_proclamation",
+          "title": "Resolution Proclaiming Russia a Republic",
+          "author_or_originator": "Russian Provisional Government; signed by Alexander Kerensky and Alexander Zarudny",
+          "publisher": "Garant constitutional-history collection",
+          "publication_date": "1917-09-01 Old Style (1917-09-14 New Style)",
+          "language": "Russian",
+          "source_role": "incumbent_official",
+          "source_genre": "provisional-government legal proclamation in an institutional legal database",
+          "source_use": "case_evidence_candidate",
+          "requested_url": "https://constitution.garant.ru/history/act1600-1918/5203/",
+          "discovery_method": "analyst_reviewed_direct_locator",
+          "discovery_query": "Russian Provisional Government September 1917 proclamation republic full text",
+          "discovery_result_url": "https://constitution.garant.ru/history/act1600-1918/5203/",
+          "access_and_license": "Public legal-history transcription retained for research citation and exact-source audit subject to Garant terms.",
+          "translation_lineage": "Russian transcription; no English translation is supplied, and any analytical translation must be labeled as model-assisted.",
+          "expected_trace_production": "The Provisional Government's formal republic claim and its stated response to disrupted order and military capacity after the Kornilov crisis.",
+          "known_pre_acquisition_limits": [
+            "The legal database transcription has not been collated against the signed original or official gazette printing.",
+            "The proclamation is later endpoint context and cannot establish the mechanism of the February collapse."
+          ]
+        }
+      ],
+      "source_role_dispositions": [
+        {"source_role": "incumbent_official", "disposition": "candidate_supplied", "source_ids": ["ru1917_republic_proclamation"], "rationale": "The legal proclamation directly anchors the study's stated September endpoint."},
+        {"source_role": "challenger_participant", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "The inherited Order No. 1 anchors immediate revolutionary authority, not the September endpoint."},
+        {"source_role": "external_observer", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "External observation remains in the inherited packet and is not relabeled as legal endpoint evidence."},
+        {"source_role": "scholarly_historiography", "disposition": "deferred_to_later_need", "source_ids": [], "rationale": "Taylor supplies the counter-perspective need; this need remains a formal boundary audit."}
+      ]
+    }
+  ]
+}

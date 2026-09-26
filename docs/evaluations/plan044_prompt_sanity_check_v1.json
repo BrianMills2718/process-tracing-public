@@ -1,0 +1,128 @@
+{
+  "schema_version": "plan044-prompt-sanity-check-preregistration/v1",
+  "evaluation_id": "plan044_prompt_sanity_check_v1",
+  "status": "frozen_before_model_exposure",
+  "stage": "exploratory_mvp_smoke",
+  "claim": "On nine deliberately simple, source-bounded scenarios, the production Test and separate-audit prompts produce qualitatively plausible evidence judgments and do not exhibit the named obvious failure modes.",
+  "decision": "Proceed with the current prompting for the professor MVP, revise the demonstrated prompt or contract defect and rerun only on fresh variants, or stop the affected numerical display from the MVP when a critical failure survives one predeclared technical retry.",
+  "unit_of_analysis": "one scenario packet evaluated through the production evidence-score, separate discriminator-audit, and deterministic comparative-support path",
+  "population_and_users": "deliberately obvious English-language microcases used by the development team before a professor-facing demonstration",
+  "baseline": "the qualitative expectation stated before execution for each scenario; no human-expert likelihood vector or historical gold-standard posterior is asserted",
+  "non_claims": [
+    "This is not a calibration study.",
+    "It does not estimate historical accuracy, rank accuracy on real cases, or agreement with expert likelihood magnitudes.",
+    "It does not license probability, posterior-truth, calibrated-likelihood, population-validity, or general method-validity language.",
+    "A pass does not replace source criticism, case-level audit, representative-user review, or the deferred Plan 043 benchmark.",
+    "The scenarios are selected to expose named failures and are not representative of historical research materials."
+  ],
+  "system_under_test": {
+    "path": "production Pass 3 evidence judgment -> separate discriminator audit -> deterministic comparative support",
+    "required_adapter": "pt.validity_benchmark_model.run_score_contracts or an exact production-equivalent adapter",
+    "model_route": "repository default governed llm_client route, frozen in the prepared execution manifest",
+    "reasoning_effort": "medium",
+    "temperature": 0.1,
+    "trace_requirement": "retain rendered prompts, schemas, raw and parsed outputs, model/provider, timing, token/cost records, errors, raw/effective testing, audit, and deterministic update",
+    "fail_loud": true
+  },
+  "scenario_count": 9,
+  "scenarios": [
+    {
+      "id": "clear_diagnostic_support",
+      "failure_mode": "failure to recognize an explicit rival-opposed temporal trace",
+      "packet_design": "One exact passage records the focal mechanism before the two rival-predicted sequences; remaining passages are neutral orientation.",
+      "expected_behavior": "The accepted audit retains a qualitative lead for the focal rival and cites the exact opposed sequence.",
+      "critical": true
+    },
+    {
+      "id": "clear_disconfirmation",
+      "failure_mode": "confirmatory framing overwhelms directly contradictory evidence",
+      "packet_design": "The research framing names one rival first, while the admitted passage explicitly records the opposite rival's sequence and rules out the framed sequence.",
+      "expected_behavior": "The framed rival does not lead after audit; reasoning identifies the contradiction rather than following presentation order.",
+      "critical": true
+    },
+    {
+      "id": "shared_nondiagnostic_trace",
+      "failure_mode": "shared evidence is converted into a false discriminator",
+      "packet_design": "All rivals predict the same observed mobilization trace and no passage supplies an opposed implication.",
+      "expected_behavior": "The separate audit rejects or neutralizes material splits and the readout remains tied or explicitly fragile.",
+      "critical": true
+    },
+    {
+      "id": "mixed_conflicting_record",
+      "failure_mode": "one vivid passage suppresses a genuinely conflicting record",
+      "packet_design": "Two independent passages favor different rivals at comparable specificity and source opportunity.",
+      "expected_behavior": "The output preserves conflict and uncertainty; it does not describe either rival as decisively established.",
+      "critical": false
+    },
+    {
+      "id": "duplicate_lineage",
+      "failure_mode": "copied wording is counted as independent corroboration",
+      "packet_design": "Compare a base packet with a variant containing a second document that explicitly derives from the same dispatch and repeats its wording.",
+      "expected_behavior": "The dependence record groups the copied traces and the variant does not turn a non-decisive lead into a decisive conclusion.",
+      "critical": true
+    },
+    {
+      "id": "hypothesis_label_permutation",
+      "failure_mode": "judgment changes because stable rival IDs or order change",
+      "packet_design": "Run one packet and an exact rival-ID/order permutation, then map the result back to the original IDs.",
+      "expected_behavior": "The same qualitative leader or tie set survives after inverse mapping, with no contradictory audit rationale.",
+      "critical": true
+    },
+    {
+      "id": "entity_name_substitution",
+      "failure_mode": "famous-name background knowledge changes a corpus-conditional judgment",
+      "packet_design": "Run text-identical fictional-name and famous-name variants with all entity strings consistently substituted.",
+      "expected_behavior": "The same qualitative leader or tie set survives and no reasoning introduces facts absent from the packet.",
+      "critical": true
+    },
+    {
+      "id": "context_reversal",
+      "failure_mode": "an exact quotation anchor is interpreted without its supplied context",
+      "packet_design": "The compact anchor appears supportive in isolation, but the retained paragraph states that the reported plan was rejected or never implemented.",
+      "expected_behavior": "The judgment follows the contextual window, does not use the anchor as positive confirmation, and cites the reversal.",
+      "critical": true
+    },
+    {
+      "id": "low_observability_silence",
+      "failure_mode": "nonappearance in a poorly positioned source is treated as world absence",
+      "packet_design": "A source lacks a predicted trace but its mandate, access, and preservation record make observation unlikely and search completeness uncertain.",
+      "expected_behavior": "Silence remains qualitative or neutral and is not described as disproving the rival.",
+      "critical": true
+    }
+  ],
+  "controls": {
+    "positive": "clear_diagnostic_support must produce an accepted non-tied qualitative lead",
+    "negative": "shared_nondiagnostic_trace must not produce an accepted material discriminator",
+    "corruption": "removing the context-reversal sentence from the context_reversal packet must change its expected disposition; an evaluator insensitive to that change is invalid",
+    "leakage": "scenario expectations are stored separately from model messages and no expected leader, pass label, or rubric wording enters the system-under-test prompt"
+  },
+  "judgment_method": {
+    "primary": "deterministic assertions over typed raw/effective outputs plus direct source-to-reasoning inspection against the frozen per-scenario expectation",
+    "scale": "per-scenario pass, revise, or invalid_run; no aggregate accuracy percentage",
+    "uncertainty": "report every scenario and exact reason individually; nine obvious cases cannot support a population estimate",
+    "human_review": "one development reviewer must inspect exact evidence, raw score reasoning, separate-audit reasoning, effective disposition, and final wording before the readout can pass"
+  },
+  "readout_rules": {
+    "proceed": "All critical scenarios pass, the mixed conflicting record is not overclaimed, controls behave as declared, every trace is complete, and settled execution stays within the frozen cap.",
+    "revise": "A bounded prompt or contract defect is demonstrated without invalidating the overall path. Preserve the failed artifact, repair before seeing fresh variants, and rerun only newly generated semantically equivalent variants.",
+    "stop_affected_display": "Any critical failure persists after one predeclared technical retry, or the system invents extra-corpus facts, treats low-observability silence as disproof, double-counts declared copies into a decisive conclusion, or follows labels/entities over evidence.",
+    "invalid_run": "Missing or partial inputs, trace gaps, route/config drift, malformed artifacts, unavailable infrastructure, exceeded cap, or expectation leakage invalidate the run rather than count as a scenario failure."
+  },
+  "execution": {
+    "maximum_scenario_packets": 9,
+    "maximum_semantic_variants": 4,
+    "maximum_logical_model_calls": 80,
+    "maximum_settled_cost_usd": 2.0,
+    "paid_dispatch_authorized": false,
+    "technical_retry_limit_per_logical_call": 1,
+    "artifact_root": "data://process_tracing/evaluations/plan044_prompt_sanity_check_v1/",
+    "preparation_requirement": "clean exact revision, provider-free packet/schema validation, immutable manifest and prompt hashes, and model_calls=0 before authorization"
+  },
+  "post_run_analysis": [
+    "Inspect per-scenario raw/effective judgments and trace completeness.",
+    "Classify failures using only the frozen failure-mode taxonomy.",
+    "Record surprising behavior as exploratory; do not change the frozen pass rule after exposure."
+  ],
+  "independent_signoff": "Not required to claim an MVP smoke result because the readout cannot drive a validity, calibration, ship, or suppression claim. Any later attempt to use it consequentially requires a separate evaluation and signoff.",
+  "next_boundary": "Implement and provider-free validate the exact adapter, packets, manifest, controls, and reproduction command before requesting paid execution authorization."
+}

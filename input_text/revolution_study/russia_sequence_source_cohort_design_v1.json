@@ -1,0 +1,174 @@
+{
+  "schema_version": "revolution-ncase-source-cohort-design/v1",
+  "design_id": "russia_sequence_source_cohort_design_v1",
+  "status": "accepted_reversible_design",
+  "frozen_at": "2026-08-14T12:00:00Z",
+  "study_id": "revolution_ten_case_mvp_v1",
+  "base_ncase_study": {
+    "data_uri": "data://revolution_study/v1/ncase_studies/plan044_adoption_v2/study.json",
+    "file_sha256": "463eab2e197b3a7ad1eb3439a37db556bafd808ed579487b95dbf30f6a1b2334",
+    "semantic_sha256": "ce139c81aa89adbe82abb51ceceb1681864cb5ddfd193670e1bdb852321cbb6b"
+  },
+  "accepted_selection_semantic_sha256": "ccfa0e91b8a79180314b03bed26e444d7e1bb3972495b5962749fc53e9b86a47",
+  "cohort": {
+    "cohort_id": "russia_sequence_source_cohort_v1",
+    "execution_order": 2,
+    "case_ids": [
+      "case_6102c81eae146d4f1bf2",
+      "case_79dc55f30d6425331536"
+    ],
+    "episode_names": [
+      "February Revolution",
+      "Russian Revolution of 1905"
+    ],
+    "rationale": "This cohort closes the accepted same-polity temporal comparison block. It tests how inherited institutions, organizations, coercive structures, and source lineages change interpretation between a provisional non-transformation and a later transformation without treating the episodes as independent replications.",
+    "important_alternative": "An Iran-East Germany cohort would broaden geography and source regimes sooner, but it would not complete a predeclared focused comparison block and would defer the study's strongest dependence-aware sequence test.",
+    "shared_questions": [
+      "How did mass mobilization, incumbent coercive cohesion, military defection, elite action, concession, and institutional transfer unfold within each bounded episode?",
+      "Which organizations, actors, institutional reforms, memories, and source traditions connect 1905-1907 to February 1917, and how does that dependence limit comparison?",
+      "Why did the 1905 challenge end in restored autocratic authority despite concession, while the February episode displaced the monarchy, without treating the observed endpoints as proof of one necessary cause?",
+      "How do producer role, language, translation, retrospective editing, access, survival, and shared archival ancestry change what each trace can support?"
+    ],
+    "case_questions": {
+      "case_6102c81eae146d4f1bf2": [
+        "Which sequence connects strikes and demonstrations, garrison mutiny, Duma action, Soviet formation, command breakdown, and Nicholas II's abdication between 8 March and 14 September 1917?",
+        "Does the accepted February endpoint require separating monarchical displacement from the later Provisional Government crisis and republic declaration?"
+      ],
+      "case_79dc55f30d6425331536": [
+        "Across January 1905 to June 1907, which sequences connect petition, repression, strikes, soviet organization, military unrest, the October Manifesto, parliamentary concession, and coercive restoration?",
+        "Does the long 1905-1907 boundary combine distinct challenge and restoration phases that must remain separate in the trace?"
+      ]
+    },
+    "required_source_roles": [
+      "incumbent_official",
+      "challenger_participant",
+      "external_observer",
+      "scholarly_historiography"
+    ],
+    "asymmetry_policy": "Compare shared constructs and sequence questions, not document counts. The 1905-1907 record and February 1917 record differ in duration, censorship, institutional producers, later revolutionary reuse, translation, and archival survival. Shared actors or later documentary editions create dependence rather than corroborating replications.",
+    "stopping_rule": "Freeze no CaseTrace until all four analytical roles are represented or explicitly unavailable, pivotal claims have compact exact anchors plus contextual windows and full source criticism, the long episode boundaries are dispositioned, cross-episode ancestry is recorded, and unresolved transitions remain visible rather than being supplied from historical background knowledge."
+  },
+  "candidate_source_sets": [
+    {
+      "case_id": "case_6102c81eae146d4f1bf2",
+      "episode_name": "February Revolution",
+      "candidates": [
+        {
+          "source_id": "feb1917_nicholas_abdication_manifesto",
+          "source_role": "incumbent_official",
+          "title": "Abdication Manifesto",
+          "author_or_originator": "Nicholas II",
+          "requested_url": "https://seventeenmoments.web.illinois.edu/1917-2/february-revolution/february-revolution-texts/abdication-manifesto/",
+          "publisher_or_custodian": "University of Illinois, Seventeen Moments in Soviet History",
+          "language_and_lineage": "English transcription from Frank Golder, ed., Documents of Russian History, 1914-1917 (1927), citing Izvestiia komiteta petrogradskikh zhurnalistov, 3 March 1917; comparison with the Russian archival text remains required.",
+          "expected_trace": "The monarch's stated reasons, war framing, transfer claim, and exact abdication endpoint.",
+          "pre_admission_limits": "A public legal act does not reveal all private deliberation, command capacity, or the causal weight of popular and military action."
+        },
+        {
+          "source_id": "feb1917_petrograd_soviet_order_one",
+          "source_role": "challenger_participant",
+          "title": "Order No. 1 of the Petrograd Soviet of Workers' and Soldiers' Deputies",
+          "author_or_originator": "Petrograd Soviet of Workers' and Soldiers' Deputies",
+          "requested_url": "https://www.marxists.org/history/ussr/government/1917/03/01.htm",
+          "publisher_or_custodian": "Marxists Internet Archive",
+          "language_and_lineage": "English transcription from a 1988 Soviet documentary history; translator is unidentified and an original Russian edition must be sought before strong wording claims.",
+          "expected_trace": "Formal claims over political obedience, elected soldier committees, weapons control, and relations between the garrison, Soviet, and Duma Military Commission.",
+          "pre_admission_limits": "The order records a normative institutional claim, not automatic compliance throughout the army or proof that it caused abdication."
+        },
+        {
+          "source_id": "feb1917_frus_francis_telegram",
+          "source_role": "external_observer",
+          "title": "Ambassador Francis to the Secretary of State, 17 March 1917",
+          "author_or_originator": "David R. Francis, United States Ambassador to Russia",
+          "requested_url": "https://history.state.gov/historicaldocuments/frus1917/d1449",
+          "publisher_or_custodian": "United States Department of State, Office of the Historian",
+          "language_and_lineage": "English diplomatic telegram in the official Foreign Relations of the United States documentary series.",
+          "expected_trace": "Near-contemporaneous reporting on bread riots, strikes, garrison alignment, street conflict, Duma action, and emerging authority.",
+          "pre_admission_limits": "The telegram compresses fast-moving events and combines embassy observation with reports; it is not a neutral or complete citywide record."
+        },
+        {
+          "source_id": "feb1917_bradley_historiography",
+          "source_role": "scholarly_historiography",
+          "title": "The February Revolution",
+          "author_or_originator": "Joseph Bradley",
+          "requested_url": "https://www.tandfonline.com/doi/full/10.1080/10611983.2017.1326247",
+          "publisher_or_custodian": "Russian Studies in History / Taylor & Francis",
+          "language_and_lineage": "English open-access scholarly review article published in 2017.",
+          "expected_trace": "A historiographical map of post-Soviet interpretations, source expansion, contingency, war, institutions, and the boundaries of February.",
+          "pre_admission_limits": "A review of scholarship is interpretive orientation and rival development; its conclusions are not independent event traces."
+        }
+      ]
+    },
+    {
+      "case_id": "case_79dc55f30d6425331536",
+      "episode_name": "Russian Revolution of 1905",
+      "candidates": [
+        {
+          "source_id": "ru1905_october_manifesto",
+          "source_role": "incumbent_official",
+          "title": "Manifesto of 17 October 1905",
+          "author_or_originator": "Nicholas II",
+          "requested_url": "https://home.uncg.edu/~jwjones/russia/378readings/octmanifesto.html",
+          "publisher_or_custodian": "University of North Carolina at Greensboro mirror of the Internet Modern History Sourcebook",
+          "language_and_lineage": "English translation citing Polnoe sobranie zakonov Rossiiskoi Imperii, third series, volume XXV/I, no. 26803; original Russian comparison remains required.",
+          "expected_trace": "The incumbent's public diagnosis of unrest and promised civil, electoral, and legislative concessions.",
+          "pre_admission_limits": "A manifesto records official commitments and pacification strategy, not implementation, sincerity, or coercive capacity."
+        },
+        {
+          "source_id": "ru1905_gapon_workers_petition",
+          "source_role": "challenger_participant",
+          "title": "The St. Petersburg Workmen's Petition to the Tsar, January 22, 1905",
+          "author_or_originator": "Georgy Gapon and the Assembly of Russian Factory Workers of St. Petersburg",
+          "requested_url": "https://en.wikisource.org/wiki/The_St._Petersburg_workmen%27s_petition_to_the_Tsar%2C_January_22%2C_1905",
+          "publisher_or_custodian": "Wikisource transcription of a public-domain English text",
+          "language_and_lineage": "English transcription with incomplete edition and translation lineage; an institutional or original-language edition must replace or corroborate it before admission.",
+          "expected_trace": "Challenger grievances, representation demands, labor demands, and the petitioners' declared relationship to the monarch immediately before Bloody Sunday.",
+          "pre_admission_limits": "This locator is discovery-grade until edition and translation custody are recovered; the petition does not itself establish participant consensus or subsequent mobilization."
+        },
+        {
+          "source_id": "ru1905_frus_mccormick_telegram",
+          "source_role": "external_observer",
+          "title": "Ambassador McCormick to the Secretary of State, 23 January 1905",
+          "author_or_originator": "Robert S. McCormick, United States Ambassador to Russia",
+          "requested_url": "https://history.state.gov/historicaldocuments/frus1905/d784",
+          "publisher_or_custodian": "United States Department of State, Office of the Historian",
+          "language_and_lineage": "English paraphrased diplomatic telegram in the official Foreign Relations of the United States series.",
+          "expected_trace": "Near-contemporaneous reporting on crowd intent, coercive deployment, firing, casualties, and the ambassador's stated uncertainty and eyewitness dependence.",
+          "pre_admission_limits": "The published text is a paraphrase and explicitly relies in part on an unnamed eyewitness; it cannot establish complete casualty or command facts."
+        },
+        {
+          "source_id": "ru1905_loc_country_study",
+          "source_role": "scholarly_historiography",
+          "title": "Russia: A Country Study",
+          "author_or_originator": "Federal Research Division, Library of Congress, edited by Glenn E. Curtis",
+          "requested_url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/ru/russiacountrystu00curt/russiacountrystu00curt.pdf",
+          "publisher_or_custodian": "Library of Congress",
+          "language_and_lineage": "English government research synthesis with a documented bibliography.",
+          "expected_trace": "A bounded synthesis of Bloody Sunday, war, strikes, agrarian disorder, military mutiny, soviet formation, the October Manifesto, constitutional change, and restoration.",
+          "pre_admission_limits": "This broad secondary synthesis is orientation and source discovery until its causal propositions are checked against specialist historiography and primary records."
+        }
+      ]
+    }
+  ],
+  "adoption_contract_delta": {
+    "current_limitation": "revolution-ncase-study-adoption-specification/v1 hard-codes first_source_cohort and completed_first_cohort_trace, so it cannot adopt a second frozen cohort without a successor contract.",
+    "recommended_change": "Add a backward-compatible v2 adoption specification with source_cohorts and completed_cohort_traces lists, require unique execution_order and disjoint case membership, and compile the successor study with both Russian cases in source_cohort_frozen state while preserving every existing v1 hash.",
+    "negative_control": "Reject a second cohort that changes the accepted selection, drops or rewrites an existing trace, reuses a case already assigned to another cohort, or labels same-polity cases as independent replications.",
+    "reset_boundary": "If any candidate locator fails retrieval or custody, preserve this design and use the existing hash-bound same-role replacement contract; do not change cohort membership or the accepted ten-case selection."
+  },
+  "external_call_budget": {
+    "current_model_calls": 0,
+    "current_retrieval_calls": 0,
+    "next_canary": "Compile and adopt the second cohort provider-free, then retrieve one exact source per role with receipt-bound checkpoints before any semantic assessment.",
+    "paid_semantic_execution": "not_authorized",
+    "cost_and_latency": "measure from the first exact assessment canary before freezing a full-call cap",
+    "resume_identity": "accepted study hash + cohort design hash + source locator + retrieval receipt + model/runtime binding"
+  },
+  "non_claims": [
+    "The cohort is a same-polity sequence comparison, not an independent matched pair or effect estimate.",
+    "Candidate locators are not admitted evidence and do not establish source adequacy.",
+    "Four analytical roles do not imply corpus completeness, equal observability, or source independence.",
+    "The provisional endpoints do not prove that the same mechanism caused different outcomes.",
+    "No numerical calibration or historical-validity claim follows from this design."
+  ]
+}
